@@ -6,15 +6,17 @@ using Lumina.Text.ReadOnly;
 
 namespace GatherBuddy.Utility;
 
-public readonly struct MultiString(string en, string de, string fr, string jp)
+public readonly struct MultiString(string en, string de, string fr, string jp, string zhCn, string zhTw)
 {
     public static string ParseSeStringLumina(ReadOnlySeString? luminaString)
         => luminaString?.ExtractText() ?? string.Empty;
 
-    public readonly string English  = en;
-    public readonly string German   = de;
-    public readonly string French   = fr;
-    public readonly string Japanese = jp;
+    public readonly string English            = en;
+    public readonly string German             = de;
+    public readonly string French             = fr;
+    public readonly string Japanese           = jp;
+    public readonly string ChineseSimplified  = zhCn;
+    public readonly string ChineseTraditional = zhTw;
 
     public string this[ClientLanguage lang]
         => Name(lang);
@@ -23,36 +25,67 @@ public readonly struct MultiString(string en, string de, string fr, string jp)
         => Name(ClientLanguage.English);
 
     public string ToWholeString()
-        => $"{English}|{German}|{French}|{Japanese}";
-
+        => $"{English}|{German}|{French}|{Japanese}|{ChineseSimplified}|{ChineseTraditional}";
 
     public static MultiString FromPlaceName(IDataManager gameData, uint id)
     {
-        var en = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.English).GetRowOrDefault(id)?.Name);
-        var de = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.German).GetRowOrDefault(id)?.Name);
-        var fr = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.French).GetRowOrDefault(id)?.Name);
-        var jp = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.Japanese).GetRowOrDefault(id)?.Name);
-        return new MultiString(en, de, fr, jp);
+        var en   = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.English).GetRowOrDefault(id)?.Name);
+        var de   = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.German).GetRowOrDefault(id)?.Name);
+        var fr   = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.French).GetRowOrDefault(id)?.Name);
+        var jp   = ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(ClientLanguage.Japanese).GetRowOrDefault(id)?.Name);
+        var zhCn = TryGetPlaceName(gameData, id, ClientLanguage.ChineseSimplified);
+        var zhTw = TryGetPlaceName(gameData, id, ClientLanguage.ChineseTraditional);
+        return new MultiString(en, de, fr, jp, zhCn, zhTw);
     }
 
     public static MultiString FromItem(IDataManager gameData, uint id)
     {
-        var en = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.English).GetRowOrDefault(id)?.Name);
-        var de = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.German).GetRowOrDefault(id)?.Name);
-        var fr = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.French).GetRowOrDefault(id)?.Name);
-        var jp = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.Japanese).GetRowOrDefault(id)?.Name);
-        return new MultiString(en, de, fr, jp);
+        var en   = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.English).GetRowOrDefault(id)?.Name);
+        var de   = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.German).GetRowOrDefault(id)?.Name);
+        var fr   = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.French).GetRowOrDefault(id)?.Name);
+        var jp   = ParseSeStringLumina(gameData.GetExcelSheet<Item>(ClientLanguage.Japanese).GetRowOrDefault(id)?.Name);
+        var zhCn = TryGetItemName(gameData, id, ClientLanguage.ChineseSimplified);
+        var zhTw = TryGetItemName(gameData, id, ClientLanguage.ChineseTraditional);
+        return new MultiString(en, de, fr, jp, zhCn, zhTw);
+    }
+
+    private static string TryGetPlaceName(IDataManager gameData, uint id, ClientLanguage language)
+    {
+        try
+        {
+            return ParseSeStringLumina(gameData.GetExcelSheet<PlaceName>(language).GetRowOrDefault(id)?.Name);
+        }
+        catch (Exception)
+        {
+            // Regional clients do not necessarily ship every optional language sheet.
+            return string.Empty;
+        }
+    }
+
+    private static string TryGetItemName(IDataManager gameData, uint id, ClientLanguage language)
+    {
+        try
+        {
+            return ParseSeStringLumina(gameData.GetExcelSheet<Item>(language).GetRowOrDefault(id)?.Name);
+        }
+        catch (Exception)
+        {
+            // Regional clients do not necessarily ship every optional language sheet.
+            return string.Empty;
+        }
     }
 
     private string Name(ClientLanguage lang)
         => lang switch
         {
-            ClientLanguage.English  => English,
-            ClientLanguage.German   => German,
-            ClientLanguage.Japanese => Japanese,
-            ClientLanguage.French   => French,
-            _                       => throw new ArgumentException(),
+            ClientLanguage.English            => English,
+            ClientLanguage.German             => German,
+            ClientLanguage.Japanese           => Japanese,
+            ClientLanguage.French             => French,
+            ClientLanguage.ChineseSimplified  => string.IsNullOrEmpty(ChineseSimplified) ? English : ChineseSimplified,
+            ClientLanguage.ChineseTraditional => string.IsNullOrEmpty(ChineseTraditional) ? English : ChineseTraditional,
+            _                                 => English,
         };
 
-    public static readonly MultiString Empty = new(string.Empty, string.Empty, string.Empty, string.Empty);
+    public static readonly MultiString Empty = new(string.Empty, string.Empty, string.Empty, string.Empty, string.Empty, string.Empty);
 }

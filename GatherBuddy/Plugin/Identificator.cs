@@ -20,10 +20,13 @@ public class Identificator
         var languages = new[]
         {
             GatherBuddy.Language,
-            (ClientLanguage)(((int)GatherBuddy.Language + 1) % 4),
-            (ClientLanguage)(((int)GatherBuddy.Language + 2) % 4),
-            (ClientLanguage)(((int)GatherBuddy.Language + 3) % 4),
-        };
+            ClientLanguage.ChineseTraditional,
+            ClientLanguage.ChineseSimplified,
+            ClientLanguage.English,
+            ClientLanguage.German,
+            ClientLanguage.French,
+            ClientLanguage.Japanese,
+        }.Distinct().ToArray();
 
         _gatherableFromLanguage = languages.Select(CreateGatherableDictionary).ToArray();
         _fishFromLanguage       = languages.Select(CreateFishDictionary).ToArray();
@@ -34,6 +37,9 @@ public class Identificator
         var dict = new Dictionary<string, Gatherable>(_data.Gatherables.Count);
         foreach (var (gatherable, name) in _data.Gatherables.Values.Select(g => (g, g.Name[l].ToLowerInvariant())))
         {
+            if (name.Length == 0)
+                continue;
+
             if (!dict.TryAdd(name, gatherable))
             {
                 for (var i = 2; i < 10; ++i)
@@ -52,6 +58,9 @@ public class Identificator
         var dict = new Dictionary<string, Fish>(_data.Fishes.Count);
         foreach (var (fish, name) in _data.Fishes.Values.Select(f => (f, f.Name[l].ToLowerInvariant())))
         {
+            if (name.Length == 0)
+                continue;
+
             if (!dict.TryAdd(name, fish))
             {
                 for (var i = 2; i < 10; ++i)
