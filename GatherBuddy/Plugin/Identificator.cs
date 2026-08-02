@@ -21,7 +21,6 @@ public class Identificator
         {
             GatherBuddy.Language,
             ClientLanguage.ChineseTraditional,
-            ClientLanguage.ChineseSimplified,
             ClientLanguage.English,
             ClientLanguage.German,
             ClientLanguage.French,
