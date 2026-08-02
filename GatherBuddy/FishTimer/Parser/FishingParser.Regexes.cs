@@ -21,8 +21,11 @@ public partial class FishingParser
                 ClientLanguage.English  => English.Value,
                 ClientLanguage.German   => German.Value,
                 ClientLanguage.French   => French.Value,
-                ClientLanguage.Japanese => Japanese.Value,
-                _                       => throw new InvalidEnumArgumentException(),
+                ClientLanguage.Japanese          => Japanese.Value,
+                // Taiwan system-message samples are required before adding reliable localized regexes.
+                // Falling back keeps the parser optional and, most importantly, does not block plugin startup.
+                ClientLanguage.TraditionalChinese => English.Value,
+                _                                => throw new InvalidEnumArgumentException(),
             };
         }
 
