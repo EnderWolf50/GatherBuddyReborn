@@ -20,7 +20,7 @@ public class Identificator
         var languages = new[]
         {
             GatherBuddy.Language,
-            ClientLanguage.ChineseTraditional,
+            ClientLanguage.TraditionalChinese,
             ClientLanguage.English,
             ClientLanguage.German,
             ClientLanguage.French,

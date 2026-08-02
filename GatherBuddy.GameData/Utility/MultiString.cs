@@ -21,7 +21,7 @@ public readonly struct MultiString(string en, string de, string fr, string jp, s
         ClientLanguage.German,
         ClientLanguage.French,
         ClientLanguage.Japanese,
-        ClientLanguage.ChineseTraditional,
+        ClientLanguage.TraditionalChinese,
     ];
 
     private static readonly ConditionalWeakTable<IDataManager, ItemNameSheets> ItemSheetCache = new();
@@ -49,7 +49,7 @@ public readonly struct MultiString(string en, string de, string fr, string jp, s
             sheets.GetName(id, ClientLanguage.German),
             sheets.GetName(id, ClientLanguage.French),
             sheets.GetName(id, ClientLanguage.Japanese),
-            sheets.GetName(id, ClientLanguage.ChineseTraditional));
+            sheets.GetName(id, ClientLanguage.TraditionalChinese));
     }
 
     public string this[ClientLanguage language]
@@ -59,7 +59,7 @@ public readonly struct MultiString(string en, string de, string fr, string jp, s
             ClientLanguage.German             => German,
             ClientLanguage.Japanese           => Japanese,
             ClientLanguage.French             => French,
-            ClientLanguage.ChineseTraditional => string.IsNullOrEmpty(ChineseTraditional) ? English : ChineseTraditional,
+            ClientLanguage.TraditionalChinese => string.IsNullOrEmpty(ChineseTraditional) ? English : ChineseTraditional,
             _                                 => throw new ArgumentException($"Unsupported client language: {language}.", nameof(language)),
         };
 
