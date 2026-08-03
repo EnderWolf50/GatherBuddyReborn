@@ -232,41 +232,47 @@ namespace GatherBuddy.AutoGather
 
             SetupAutoHookForFishing(target);
 
-            var bait = GetCorrectBaitId(target);
-            if (bait == 0)
+            var useAutoHook = GatherBuddy.Config.AutoGatherConfig.UseAutoHook;
+            var currentBait = GatherBuddy.CurrentBait.Current;
+            if (FishingBaitPolicy.ShouldLetGatherBuddySelectBait(useAutoHook, AutoHook.Enabled, currentBait))
             {
-                Communicator.Print($"No bait found in inventory. Auto-fishing cannot continue.");
-                AbortAutoGather();
-            }
-
-            if (bait != GatherBuddy.CurrentBait.Current)
-            {
-                var switchResult = GatherBuddy.CurrentBait.ChangeBait(bait);
-                switch (switchResult)
+                var bait = GetCorrectBaitId(target);
+                if (bait == 0)
                 {
-                    case CurrentBait.ChangeBaitReturn.InvalidBait:
-                        Svc.Log.Error("Invalid bait selected: " + bait);
-                        AbortAutoGather();
-                        break;
-                    case CurrentBait.ChangeBaitReturn.NotInInventory:
-                        Communicator.Print(
-                            $"Bait '{target.Fish!.InitialBait.Name}' for fish '{target.Fish!.Name[GatherBuddy.Language]}' not in inventory. Auto-fishing cannot continue.");
-                        AbortAutoGather();
-                        break;
-                    case CurrentBait.ChangeBaitReturn.Success:
-                    case CurrentBait.ChangeBaitReturn.AlreadyEquipped:
-                        break;
-                    case CurrentBait.ChangeBaitReturn.UnknownError:
-                        Svc.Log.Error("Unknown error when switching bait. Auto-gather cannot continue.");
-                        AbortAutoGather();
-                        break;
+                    Communicator.Print($"No bait found in inventory. Auto-fishing cannot continue.");
+                    AbortAutoGather();
+                    return;
                 }
 
-                TaskManager.DelayNext(1000);
-                return;
+                if (bait != currentBait)
+                {
+                    var switchResult = GatherBuddy.CurrentBait.ChangeBait(bait);
+                    switch (switchResult)
+                    {
+                        case CurrentBait.ChangeBaitReturn.InvalidBait:
+                            Svc.Log.Error("Invalid bait selected: " + bait);
+                            AbortAutoGather();
+                            break;
+                        case CurrentBait.ChangeBaitReturn.NotInInventory:
+                            Communicator.Print(
+                                $"Bait '{target.Fish!.InitialBait.Name}' for fish '{target.Fish!.Name[GatherBuddy.Language]}' not in inventory. Auto-fishing cannot continue.");
+                            AbortAutoGather();
+                            break;
+                        case CurrentBait.ChangeBaitReturn.Success:
+                        case CurrentBait.ChangeBaitReturn.AlreadyEquipped:
+                            break;
+                        case CurrentBait.ChangeBaitReturn.UnknownError:
+                            Svc.Log.Error("Unknown error when switching bait. Auto-gather cannot continue.");
+                            AbortAutoGather();
+                            break;
+                    }
+
+                    TaskManager.DelayNext(1000);
+                    return;
+                }
             }
 
-            if (GatherBuddy.Config.AutoGatherConfig.UseAutoHook && AutoHook.Enabled)
+            if (useAutoHook && AutoHook.Enabled)
             {
                 var hasSnagStatus = Player.Status.Any(s => s.StatusId == 761);
                 var needsSnagging = target.Fish?.Snagging == Snagging.Required;

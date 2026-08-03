@@ -19,7 +19,8 @@ namespace GatherBuddy.AutoGather
             "collectability of",
             "収集価値",
             "Sammlerwert",
-            "Valeur de collection"
+            "Valeur de collection",
+            "收藏價值"
         ];
 
         private unsafe bool HandleFishingCollectable()

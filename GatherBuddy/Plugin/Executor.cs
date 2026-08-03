@@ -8,6 +8,7 @@ using Dalamud.Game.Text.SeStringHandling;
 using FFXIVClientStructs.FFXIV.Client.Game.UI;
 using FFXIVClientStructs.FFXIV.Client.Game;
 using FFXIVClientStructs.FFXIV.Client.UI.Agent;
+using GatherBuddy.AutoGather;
 using GatherBuddy.Classes;
 using GatherBuddy.Enums;
 using UmbralNodes = GatherBuddy.Data.UmbralNodes;
@@ -258,7 +259,11 @@ public class Executor
 
             _commandManager.Execute($"/gearset change \"{set}\"");
 
-            if (_item is Fish fish)
+            if (_item is Fish fish
+             && FishingBaitPolicy.ShouldLetGatherBuddySelectBait(
+                    GatherBuddy.Config.AutoGatherConfig.UseAutoHook,
+                    AutoHook.Enabled,
+                    GatherBuddy.CurrentBait.Current))
                 GatherBuddy.CurrentBait.ChangeBait(fish.InitialBait.Id);
 
             Dalamud.Framework.Update -= DoGearChangeOnArrival;
