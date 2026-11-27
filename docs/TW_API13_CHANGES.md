@@ -54,30 +54,23 @@ Seven local commits (`git log HEAD --not --remotes`) plus uncommitted edits. Com
 
 The plugin is `GatherBuddy/GatherBuddy.csproj`. The other projects are `GatherBuddy.GameData/` (Lumina game data and localized names), `GatherBuddy.Models/` (shared models), `GatherBuddy.Levenshtein/` (string matching), and the bundled `OtterGui/` and `ECommons/`. `$DALAMUD_HOME` must point at the Taiwan Dalamud API 13.
 
+Build command, run from the repository root:
+
 ```bash
-dotnet restore GatherBuddy/GatherBuddy.csproj --locked-mode \
-	"-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
-
-dotnet build GatherBuddy/GatherBuddy.csproj -c Release --no-restore \
-	"-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
+dotnet restore GatherBuddy/GatherBuddy.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build GatherBuddy/GatherBuddy.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
 ```
 
-Last recorded build (record dated 2026-08-03): `Build succeeded.`, 0 errors. The current package, `GatherBuddy/bin/Release/GatherBuddyReborn/latest.zip`, has `DalamudApiLevel` 13 and `AssemblyVersion` 7.2.2.4. Its timestamp is 2026-08-04 15:11, after the uncommitted edits (15:05 to 15:07), so it likely includes them. The manifest must stay at API 13 on this branch.
+Last verified build: 2026-11-27, commit `2400ac34d`:
 
-Deploy: copy the Release output to `<deployRoot>/GatherBuddyReborn` without the `Release/GatherBuddyReborn` package folder, which would nest a duplicate, and verify every file by SHA-256. The last deploy verified 18 files.
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 7.2.2.4.
+- Package: `GatherBuddy/bin/Release/GatherBuddyReborn/latest.zip`.
+- `latest.zip` SHA-256: `9563d21439d4970d67ec9444933cc9963c7bac133fecfe1e4b0e606801b447bc`.
 
-Focused checks that passed:
+The manifest must stay at API 13 on this branch. This build supersedes the earlier build record dated 2026-08-03.
 
-```text
-TRADITIONAL_CHINESE_COLLECTABLE_DIALOG=PASS
-PARSED_COLLECTABILITY=581
-FISHING_BAIT_POLICY=PASS
-READY_STATE_POLICY_WIRED=PASS
-ARRIVAL_POLICY_WIRED=PASS
-AD_HOC_FISHING_BAIT_VERIFY=PASS
-```
-
-The bait checks cover all four policy combinations and both wired paths. The AutoGig check confirms that fishing and spearfishing read the right JSON preset collection and that the GatherBuddy and AutoHook IPC endpoint names match. A build proves source compatibility with the API 13 assemblies only. Traditional Chinese UI text, addon layout, AutoHook IPC timing, and real button presses need the game.
+Deploy: copy the Release output to `<deployRoot>/GatherBuddyReborn` without the `Release/GatherBuddyReborn` package folder, which would nest a duplicate, and verify every file by SHA-256. An earlier deploy (date not recorded) verified 18 files; none was made on 2026-11-27. `<deployRoot>` is the machine's plugin collection folder, recorded in the home repo's gitignored `.local/dalamud.json`.
 
 ## Runtime verification
 
