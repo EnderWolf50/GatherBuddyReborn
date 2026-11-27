@@ -58,6 +58,7 @@ public partial class AutoGather
                 AutoHook.SetPluginState?.Invoke(true);
                 AutoHook.SetAutoStartFishing?.Invoke(true); 
             }
+            _autoHookSetupComplete = true;
             Svc.Log.Verbose($"[AutoGather] Re-enabled existing AutoHook preset '{_currentAutoHookPresetName}'");
             return;
         }
@@ -93,14 +94,14 @@ public partial class AutoGather
 
             if (GatherBuddy.Config.AutoGatherConfig.UseExistingAutoHookPresets)
             {
-                var userPresetName = FindAutoHookPreset(fishId.ToString());
+                var userPresetName = FindAutoHookPreset(fishId.ToString(), presetFish.IsSpearFish);
                 if (userPresetName != null)
                 {
                     presetName = userPresetName;
                     isUserPreset = true;
 
                     Svc.Log.Information($"[AutoGather] Found user preset '{presetName}' for {fishName}");
-                    AutoHook.SetPreset?.Invoke(presetName);
+                    SelectAutoHookPreset(presetName, presetFish.IsSpearFish);
                 }
                 else
                 {
@@ -141,7 +142,7 @@ public partial class AutoGather
                     return;
                 }
                 
-                AutoHook.SetPreset?.Invoke(presetName);
+                SelectAutoHookPreset(presetName, presetFish.IsSpearFish);
             }
 
             _currentAutoHookTarget = target;
@@ -192,6 +193,9 @@ public partial class AutoGather
 
         try
         {
+            var isSpearfishing = _currentAutoHookTarget.HasValue
+                && _currentAutoHookTarget.Value.Fish?.IsSpearFish == true;
+
             if (_currentAutoHookPresetName != null)
             {
                 if (_isCurrentPresetUserOwned)
@@ -200,8 +204,11 @@ public partial class AutoGather
                 }
                 else
                 {
-                    AutoHook.SetPreset?.Invoke(_currentAutoHookPresetName);
-                    AutoHook.DeleteSelectedPreset?.Invoke();
+                    SelectAutoHookPreset(_currentAutoHookPresetName, isSpearfishing);
+                    if (isSpearfishing)
+                        AutoHook.DeleteSelectedAutogigPreset?.Invoke();
+                    else
+                        AutoHook.DeleteSelectedPreset?.Invoke();
                     Svc.Log.Debug($"[AutoGather] Deleted GBR-generated preset '{_currentAutoHookPresetName}'");
                 }
             }
@@ -228,7 +235,15 @@ public partial class AutoGather
         }
     }
 
-    private string? FindAutoHookPreset(string fishId)
+    private static void SelectAutoHookPreset(string presetName, bool isSpearfishing)
+    {
+        if (isSpearfishing)
+            AutoHook.SetPresetAutogig?.Invoke(presetName);
+        else
+            AutoHook.SetPreset?.Invoke(presetName);
+    }
+
+    private string? FindAutoHookPreset(string fishId, bool isSpearfishing)
     {
         try
         {
@@ -246,25 +261,13 @@ public partial class AutoGather
 
             var json = File.ReadAllText(configPath);
             var config = JObject.Parse(json);
+            var presetName = AutoHookPresetLookup.FindPresetName(config, fishId, isSpearfishing);
+            if (presetName != null)
+                Svc.Log.Debug($"[AutoGather] Found matching preset in config: {presetName}");
+            else
+                Svc.Log.Debug($"[AutoGather] No matching {(isSpearfishing ? "AutoGig" : "hook")} preset found for {fishId}");
 
-            var customPresets = config["HookPresets"]?["CustomPresets"] as JArray;
-            if (customPresets == null)
-            {
-                Svc.Log.Debug("[AutoGather] No CustomPresets found in AutoHook config");
-                return null;
-            }
-
-            foreach (var preset in customPresets)
-            {
-                var presetName = preset?["PresetName"]?.ToString();
-                if (presetName != null && presetName.Equals(fishId, StringComparison.Ordinal))
-                {
-                    Svc.Log.Debug($"[AutoGather] Found matching preset in config: {presetName}");
-                    return presetName;
-                }
-            }
-
-            return null;
+            return presetName;
         }
         catch (Exception ex)
         {

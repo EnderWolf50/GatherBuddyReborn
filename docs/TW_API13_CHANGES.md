@@ -1,311 +1,98 @@
-# GatherBuddyReborn 台灣 API 13 修改紀錄
+# GatherBuddyReborn Taiwan API 13 maintenance
 
-本文件記錄以官方 GatherBuddyReborn 為基礎，針對台灣 Dalamud API 13、繁體中文客戶端、釣魚訊息、收藏品確認，以及 AutoHook 魚餌協調所做的修改。
+## Lineage
 
-> 最後整理：2026-08-03 18:20:42 +0800
-> 官方 repository：<https://github.com/FFXIV-CombatReborn/GatherBuddyReborn>
-> API 13 官方基準：`f77e7a4442f76fa60ef30ac87aa201e81bf8f158`
-> 維護分支：`api13`
+- Upstream: <https://github.com/FFXIV-CombatReborn/GatherBuddyReborn> (remote `origin`, default branch `main`). GatherBuddyReborn automates MIN and BTN gathering, fishing, resource queues, and route movement through vnavmesh, with optional integrations such as AutoHook.
+- Base: `f77e7a4442f76fa60ef30ac87aa201e81bf8f158`, committed 2025-12-15 ("Merge pull request #470 from FFXIV-CombatReborn/TeleportFixing"), two commits after tag `7.3.8.14`.
+- Last API 13 revision: `git log f77e7a44..origin/main -G'Dalamud.NET.Sdk|DalamudApiLevel'` first finds `8e8b489a` "Update for 7.4" (2025-12-18), which moves `Dalamud.NET.Sdk` from 13.1.0 to 14.0.0. `8e8b489a` is the next first-parent commit after the base.
+- Compared against: none. The branch continues the official history and uses no third-party fork as its base.
 
-## 1. 原始碼與建置基礎
+## Changes
 
-本分支直接延續官方 repository 歷史，沒有使用第三方 fork 作為交付基礎。
+Seven local commits (`git log HEAD --not --remotes`) plus uncommitted edits. Commits are listed oldest first where a path has several.
 
-建置使用官方 `Dalamud.NET.Sdk`，並以 `$DALAMUD_HOME` 指向台灣版 Dalamud API 13 安裝環境：
+- `Directory.Build.props`, `GatherBuddy/GatherBuddy.csproj`, `GatherBuddy.GameData/GatherBuddy.GameData.csproj`, `GatherBuddy.Levenshtein/GatherBuddy.Levenshtein.csproj`, `GatherBuddy/packages.lock.json`: no net change. `18ebe661` switched to `Dalamud.CN.NET.Sdk/13.1.0` with `Use_Dalamud_CN`. `bd1ce703` restored the official `Dalamud.NET.Sdk`, which builds against the Taiwan API 13 Dalamud without a CN SDK.
+- `GatherBuddy.GameData/Utility/MultiString.cs`: loads Traditional Chinese item names (`18ebe661`). When a regional client lacks an optional language sheet, it catches only the expected Lumina sheet exceptions and caches the miss, so it probes each missing sheet once instead of once per item (`ad0a3bee`). An unknown `ClientLanguage` still fails fast. `e1006437` switched it to `ClientLanguage.TraditionalChinese`.
+- `GatherBuddy/Plugin/Identificator.cs`: builds name dictionaries for an explicit language list that includes `ClientLanguage.TraditionalChinese` instead of rotating through four languages, and skips empty names (`18ebe661`, `ad0a3bee`). `e1006437` switched it to `TraditionalChinese`.
+- `GatherBuddy.GameData/GameData.cs`: reads the `IKDRoute` sheet in the client language instead of forcing English, which a regional client may not ship (`18ebe661`).
+- `GatherBuddy/FishTimer/FishRecorder.Record.cs`: uses the language-independent `BaseParam` row IDs 72 (Gathering) and 73 (Perception) as constants instead of looking them up in an English sheet (`18ebe661`).
+- `GatherBuddy/FishTimer/Parser/FishingParser.Regexes.cs`: `505942a6` stopped `TraditionalChinese` from blocking parser initialization, with a fallback until Taiwan samples existed. `7912b735` added the full Traditional Chinese parser from real Taiwan client messages. Patterns, all with `RegexOptions.Compiled | RegexOptions.NonBacktracking | RegexOptions.ExplicitCapture`:
+	- Cast, with spot name: `在(?<FishingSpot>.+)甩出了魚線開始釣魚。`
+	- Undiscovered spot: `未發現的釣場`
+	- Mooch: `開始利用上鉤的.+嘗試以小釣大`
+	- New spot discovered, with spot name: `將新釣場「(?<FishingSpot>.+)」記錄到了釣魚筆記中！`
+- `GatherBuddy/AutoGather/AutoGather.FishingCollectable.cs`: adds `收藏價值` to `CollectablePatterns` (`d983fe07`). Upstream matched only the English, Japanese, German, and French collectability text, so it ignored the Traditional Chinese `SelectYesno` dialog at the first step. Taiwan client sample:
+
+	```text
+	確定要將下列道具收為收藏品嗎？
+	收藏價值：581
+
+	收藏品無法交易，也無法在市場上出售。
+
+	靈岩之劍
+	```
+
+	The existing flow then runs unchanged. It requires `AutoCollectablesFishing`, waits for a ready `SelectYesno`, reads the item name from `AtkValues[15]` without SeIcon characters, finds the collectable in the Lumina `Item` sheet, and parses the first number in the text (581 above). It presses Yes when that value meets `CollectablesShopRefine.LowCollectability` and No otherwise. Without a `CollectablesShopItem`, it accepts aetherial-reducible fish and `WKSItemInfo` cosmic exploration fish.
+- `GatherBuddy/AutoGather/FishingBaitPolicy.cs`: new `ShouldLetGatherBuddySelectBait(bool useAutoHook, bool autoHookAvailable, uint currentBait)`, true when AutoHook is unused, AutoHook is unavailable, or the current bait ID is 0 (`d983fe07`). Upstream picked bait from `target.Fish.InitialBait`, tried the Versatile Lure (item `29717`) when that bait was missing, and called `CurrentBait.ChangeBait()` even with an active AutoHook preset. That overrode the bait the user's preset wanted.
+
+	| Uses AutoHook | AutoHook available | Current bait | GatherBuddy |
+	| --- | --- | --- | --- |
+	| Yes | Yes | Not 0 | Skips its own bait choice and `ChangeBait()`. AutoHook owns the bait. |
+	| Yes | Yes | 0 | Runs its fallback so the line is never baitless. |
+	| No | Any | Any | Keeps its built-in bait choice. |
+	| Yes | No | Any | Keeps its built-in bait choice. |
+
+- `GatherBuddy/AutoGather/AutoGather.Actions.cs`: applies the bait policy on the ready-to-cast path at `FishingState.None` or `FishingState.PoleReady` (`d983fe07`). When the fallback finds no bait, it now returns right after `AbortAutoGather()` instead of continuing that AutoHook start.
+- `GatherBuddy/Plugin/Executor.cs`: applies the bait policy on the gear change after teleport arrival, which had the same override (`d983fe07`).
+- `GatherBuddy/AutoHookIntegration/AutoHookPresetLookup.cs` (new, uncommitted): finds a preset by name in AutoHook's config JSON, in `HookPresets.CustomPresets` for fishing and in `AutoGigConfig.Presets` for spearfishing. GatherBuddy used to search only `HookPresets.CustomPresets` and use the fishing `SetPreset` and `DeleteSelectedPreset` IPC. So with an AutoGig preset named after the fish's item ID, it still created a new temporary preset each time and could not delete it afterward.
+- `GatherBuddy/AutoGather/AutoGather.AutoHook.cs` (uncommitted): looks presets up through `AutoHookPresetLookup`. For spearfishing it selects an existing or generated preset with `AutoHook.SetPresetAutogig` and deletes a generated one with `AutoHook.DeleteSelectedAutogigPreset`. A user's own preset is selected and never deleted. It sets `_autoHookSetupComplete` when it re-enables an existing preset.
+- `GatherBuddy/AutoGather/AutoGather.cs` (uncommitted): no longer resets `_autoHookSetupComplete` right after the first successful AutoHook setup, which re-sent the AutoGig enable IPC every second.
+- `GatherBuddy/Plugin/IpcSubscribers.cs` (uncommitted): subscribes `AutoHook.SetPresetAutogig(string)` and `AutoHook.DeleteSelectedAutogigPreset()`. The matching AutoHook build must expose both.
+- `AGENTS.md`, `docs/TW_API13_CHANGES.md`: this record (`d983fe07`, uncommitted rewrite). `docs/TRADITIONAL_CHINESE_LOCALIZATION_INVENTORY.md` (untracked) is a separate static inventory of user-visible hard-coded strings that could move to Traditional Chinese resources. See [the localization inventory](TRADITIONAL_CHINESE_LOCALIZATION_INVENTORY.md).
+
+## Build and package
+
+The plugin is `GatherBuddy/GatherBuddy.csproj`. The other projects are `GatherBuddy.GameData/` (Lumina game data and localized names), `GatherBuddy.Models/` (shared models), `GatherBuddy.Levenshtein/` (string matching), and the bundled `OtterGui/` and `ECommons/`. `$DALAMUD_HOME` must point at the Taiwan Dalamud API 13.
 
 ```bash
 dotnet restore GatherBuddy/GatherBuddy.csproj --locked-mode \
-  "-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
+	"-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
 
 dotnet build GatherBuddy/GatherBuddy.csproj -c Release --no-restore \
-  "-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
+	"-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
 ```
 
-不需要：
+Last recorded build (record dated 2026-08-03): `Build succeeded.`, 0 errors. The current package, `GatherBuddy/bin/Release/GatherBuddyReborn/latest.zip`, has `DalamudApiLevel` 13 and `AssemblyVersion` 7.2.2.4. Its timestamp is 2026-08-04 15:11, after the uncommitted edits (15:05 to 15:07), so it likely includes them. The manifest must stay at API 13 on this branch.
 
-- `Dalamud.CN.NET.Sdk`
-- `<Use_Dalamud_CN>true</Use_Dalamud_CN>`
-- 額外的 CN SDK build props
+Deploy: copy the Release output to `<deployRoot>/GatherBuddyReborn` without the `Release/GatherBuddyReborn` package folder, which would nest a duplicate, and verify every file by SHA-256. The last deploy verified 18 files.
 
-相關 commits：
-
-| Commit | 說明 |
-|---|---|
-| `18ebe661` | 最初的 API 13／繁中客戶端適配；其中部分早期作法後來已被後續 commits 修正或取代。 |
-| `bd1ce703` | 恢復使用官方 Dalamud API 13 SDK。 |
-| `ad0a3bee` | 強化區域物品名稱 sheet 載入與 fallback。 |
-| `e1006437` | 改用台灣客戶端實際使用的 `TraditionalChinese` enum。 |
-
-## 2. 繁體中文物品名稱與語言列舉
-
-### 問題
-
-台灣 Dalamud API 13 runtime 實際傳入：
-
-```csharp
-ClientLanguage.TraditionalChinese
-```
-
-而不是先前假設的：
-
-```csharp
-ClientLanguage.ChineseTraditional
-```
-
-兩者是不同的 enum member。使用錯誤 member 時，插件啟動會發生：
-
-```text
-Unsupported client language: TraditionalChinese
-```
-
-### 修正
-
-以下位置改用 `ClientLanguage.TraditionalChinese`：
-
-- `GatherBuddy.GameData/Utility/MultiString.cs`
-- `GatherBuddy/Plugin/Identificator.cs`
-- `GatherBuddy/FishTimer/Parser/FishingParser.Regexes.cs`
-
-`MultiString` 會載入繁中物品名稱；若區域客戶端缺少可選語言 sheet，僅捕捉可預期的 Lumina sheet 例外，並使用 cache 避免每個物品重複探測缺少的 sheet。未知 `ClientLanguage` 仍維持 fail-fast，不會無條件靜默映射成英文。
-
-## 3. 繁體中文釣魚聊天訊息解析
-
-檔案：
-
-```text
-GatherBuddy/FishTimer/Parser/FishingParser.Regexes.cs
-```
-
-相關 commits：
-
-| Commit | 說明 |
-|---|---|
-| `505942a6` | 讓 `TraditionalChinese` 不會阻止釣魚 parser 初始化；在取得台服樣本前暫時 fallback。 |
-| `7912b735` | 使用台服實際訊息加入完整繁中 parser。 |
-
-目前的繁中 patterns：
-
-### 開始釣魚並取得釣場名稱
-
-```regex
-在(?<FishingSpot>.+)甩出了魚線開始釣魚。
-```
-
-### 未發現的釣場
-
-```text
-未發現的釣場
-```
-
-### 以小釣大
-
-```regex
-開始利用上鉤的.+嘗試以小釣大
-```
-
-### 發現新釣場並取得釣場名稱
-
-```regex
-將新釣場「(?<FishingSpot>.+)」記錄到了釣魚筆記中！
-```
-
-這些 patterns 使用：
-
-```csharp
-RegexOptions.Compiled
-| RegexOptions.NonBacktracking
-| RegexOptions.ExplicitCapture
-```
-
-## 4. Auto Collectables 繁中收藏品確認
-
-檔案：
-
-```text
-GatherBuddy/AutoGather/AutoGather.FishingCollectable.cs
-```
-
-狀態：已納入 `api13` 維護分支的台服 patch。
-
-### 台服實際確認視窗樣本
-
-```text
-確定要將下列道具收為收藏品嗎？
-收藏價值：581
-
-收藏品無法交易，也無法在市場上出售。
-
-靈岩之劍
-```
-
-原始程式只辨識英文、日文、德文與法文收藏價值文字，因此繁中視窗會在第一階段被忽略。
-
-已在 `CollectablePatterns` 加入：
-
-```text
-收藏價值
-```
-
-### 現有處理流程
-
-1. 確認 `AutoCollectablesFishing` 已啟用。
-2. 找到並確認 `SelectYesno` addon 已 ready。
-3. 使用 `收藏價值` 辨識繁中收藏品視窗。
-4. 從 `AtkValues[15]` 取得物品名稱並移除 SeIcon 字元。
-5. 在 Lumina `Item` sheet 中尋找收藏品。
-6. 從視窗文字取得第一組數字；上述樣本解析為 `581`。
-7. 讀取 `CollectablesShopRefine.LowCollectability`：
-   - 實際收藏價值達標：按 Yes。
-   - 未達標：按 No。
-8. 沒有 `CollectablesShopItem` 時：
-   - 可精選魚類直接接受。
-   - `WKSItemInfo` 宇宙探索魚類直接接受。
-
-### 已完成驗證
-
-Focused verification 已確認：
+Focused checks that passed:
 
 ```text
 TRADITIONAL_CHINESE_COLLECTABLE_DIALOG=PASS
 PARSED_COLLECTABILITY=581
-```
-
-### 尚需遊戲內驗證
-
-- `AtkValues[15]` 在台服是否穩定提供「靈岩之劍」等繁中物品名稱。
-- 達標時是否實際按下「是」。
-- 未達標時是否實際按下「否」。
-
-## 5. AutoHook 與 GBR 魚餌所有權
-
-相關檔案：
-
-```text
-GatherBuddy/AutoGather/FishingBaitPolicy.cs
-GatherBuddy/AutoGather/AutoGather.Actions.cs
-GatherBuddy/Plugin/Executor.cs
-```
-
-狀態：已納入 `api13` 維護分支的台服 patch。
-
-### 原始行為
-
-即使 GBR 已選擇並啟用 AutoHook preset，GBR 仍會：
-
-1. 根據 `target.Fish.InitialBait` 選餌。
-2. 缺少初始魚餌時嘗試萬能擬餌（Item ID `29717`）。
-3. 呼叫 `CurrentBait.ChangeBait()`。
-
-這可能覆蓋使用者 AutoHook preset 所希望使用的魚餌。相同問題也存在於傳送後切換漁師裝備的路徑。
-
-### 新政策
-
-新增：
-
-```csharp
-FishingBaitPolicy.ShouldLetGatherBuddySelectBait(
-    bool useAutoHook,
-    bool autoHookAvailable,
-    uint currentBait)
-```
-
-規則：
-
-```text
-讓 GBR 選擇魚餌 =
-    沒有使用 AutoHook
-    或 AutoHook 不可用
-    或當前魚餌 ID 為 0
-```
-
-行為表：
-
-| GBR 使用 AutoHook | AutoHook 可用 | 當前魚餌 | GBR 行為 |
-|---:|---:|---:|---|
-| 是 | 是 | 非 `0` | 跳過 GBR 自動選餌與 `ChangeBait()`，交由 AutoHook 管理。 |
-| 是 | 是 | `0` | 執行 GBR fallback，避免完全沒有魚餌。 |
-| 否 | 任意 | 任意 | 保留 GBR 內建選餌。 |
-| 是 | 否 | 任意 | 保留 GBR 內建選餌。 |
-
-政策套用於兩條路徑：
-
-1. 每次釣魚回到 `FishingState.None`／`FishingState.PoleReady` 的準備拋竿流程。
-2. 傳送抵達後切換漁師裝備的流程。
-
-另外，fallback 找不到任何魚餌時，現在會在 `AbortAutoGather()` 後立即返回，不再繼續當次 AutoHook 啟動流程。
-
-### 已完成驗證
-
-Focused verification 已覆蓋四種政策組合，並確認兩條產品路徑皆已接入政策：
-
-```text
 FISHING_BAIT_POLICY=PASS
 READY_STATE_POLICY_WIRED=PASS
 ARRIVAL_POLICY_WIRED=PASS
 AD_HOC_FISHING_BAIT_VERIFY=PASS
 ```
 
-### 尚需遊戲內驗證
+The bait checks cover all four policy combinations and both wired paths. The AutoGig check confirms that fishing and spearfishing read the right JSON preset collection and that the GatherBuddy and AutoHook IPC endpoint names match. A build proves source compatibility with the API 13 assemblies only. Traditional Chinese UI text, addon layout, AutoHook IPC timing, and real button presses need the game.
 
-建議建立一個魚餌與 GBR `InitialBait` 不同的 AutoHook preset，確認：
+## Runtime verification
 
-1. 當前魚餌非 `0` 時，GBR 不會改回內建魚餌。
-2. 當前魚餌為 `0` 時，GBR 只執行一次 fallback。
-3. AutoHook 不可用時，GBR 仍可使用內建魚餌。
-4. 以小釣大、換釣場及換目標魚時沒有額外的換餌競態。
+Confirmed in game:
 
-## 6. 最近建置與封裝驗證
+- With `ClientLanguage.ChineseTraditional`, startup failed with `Unsupported client language: TraditionalChinese`, because the Taiwan API 13 runtime passes `ClientLanguage.TraditionalChinese` (date not recorded).
+- The Traditional Chinese chat patterns and the collectable dialog sample come from the Taiwan client (date not recorded). Whether the patched code then parsed them in game is not recorded.
 
-使用台灣 `$DALAMUD_HOME` 重新執行 Release build：
+Pending:
 
-```text
-Build succeeded.
-0 Error(s)
-```
+- Collectables: `AtkValues[15]` reliably carries the Traditional Chinese item name (for example 靈岩之劍). A value that meets the threshold presses Yes. A value below it presses No.
+- Bait: with an AutoHook preset whose bait differs from GatherBuddy's `InitialBait`, check that GatherBuddy keeps the preset's bait when the current bait is not 0. Check that it runs its fallback once when the current bait is 0. Check that it uses its own bait when AutoHook is unavailable. Check for extra bait-change races during mooching, spot changes, and target fish changes.
+- AutoGig: an existing preset is reused, a generated preset is deleted at the end, and changing the target fish never deletes a user preset.
+- At least one in-game collectable confirmation and one AutoHook bait test before committing.
 
-封裝 manifest：
+## Rebase policy
 
-```text
-DalamudApiLevel: 13
-AssemblyVersion: 7.2.2.4
-```
-
-套件位置：
-
-```text
-GatherBuddy/bin/Release/GatherBuddyReborn/latest.zip
-```
-
-部署位置：
-
-```text
-D:\Games\FFXIV Plugins\GatherBuddyReborn
-```
-
-部署工具已驗證 18 個 Release 檔案的 SHA-256 一致性。
-
-> 編譯成功只證明原始碼與 API 13 組件相容；繁中 UI 文本、addon layout、AutoHook IPC 時序與實際按鈕操作仍必須在遊戲中驗證。
-
-## 7. 台服 patch 涉及的主要檔案
-
-目前台服釣魚與收藏品 patch 涉及：
-
-```text
-GatherBuddy/AutoGather/AutoGather.Actions.cs
-GatherBuddy/AutoGather/AutoGather.FishingCollectable.cs
-GatherBuddy/AutoGather/FishingBaitPolicy.cs
-GatherBuddy/FishTimer/Parser/FishingParser.Regexes.cs
-GatherBuddy/Plugin/Executor.cs
-docs/TW_API13_CHANGES.md
-```
-
-提交前應再次執行：
-
-```bash
-git -c core.whitespace=cr-at-eol diff --check
-
-dotnet build GatherBuddy/GatherBuddy.csproj -c Release --no-restore \
-  "-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
-```
-
-並完成至少一次台服遊戲內收藏品確認及 AutoHook 魚餌測試。
+Keep regional patches small and easy to rebase onto a future official API 14 branch. Take upstream updates only from `origin`. Before committing, rerun `git -c core.whitespace=cr-at-eol diff --check` and the Release build.

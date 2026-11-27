@@ -287,9 +287,15 @@ namespace GatherBuddy.Plugin
         
         [EzIPC("AutoHook.SetPreset", applyPrefix: false)]
         internal static readonly Action<string> SetPreset;
+
+        [EzIPC("AutoHook.SetPresetAutogig", applyPrefix: false)]
+        internal static readonly Action<string> SetPresetAutogig = null!;
         
         [EzIPC("AutoHook.DeleteSelectedPreset", applyPrefix: false)]
         internal static readonly Action DeleteSelectedPreset;
+
+        [EzIPC("AutoHook.DeleteSelectedAutogigPreset", applyPrefix: false)]
+        internal static readonly Action DeleteSelectedAutogigPreset = null!;
     }
 
     internal static class AutoRetainer

@@ -515,7 +515,6 @@ namespace GatherBuddy.AutoGather
                         {
                             SetupAutoHookForFishing(fish.First());
                             _lastAutoHookSetupTime = now;
-                            _autoHookSetupComplete = false;
                         }
                         else if (!_autoHookSetupComplete && (now - _lastAutoHookSetupTime).TotalSeconds >= 1.0)
                         {
