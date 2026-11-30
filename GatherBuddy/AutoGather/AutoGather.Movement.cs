@@ -132,7 +132,7 @@ namespace GatherBuddy.AutoGather
                         // Check perception requirement before interacting with node
                         if (DiscipleOfLand.Perception < targetItem.GatheringData.PerceptionReq)
                         {
-                            Communicator.PrintError($"Insufficient Perception to gather this item. Required: {targetItem.GatheringData.PerceptionReq}, current: {DiscipleOfLand.Perception}");
+                            Communicator.PrintError(Loc.F("Insufficient Perception to gather this item. Required: {0}, current: {1}", targetItem.GatheringData.PerceptionReq, DiscipleOfLand.Perception));
                             AbortAutoGather();
                             return;
                         }
@@ -416,7 +416,7 @@ namespace GatherBuddy.AutoGather
             var aetheryte = FindClosestAetheryte(location);
             if (aetheryte == null)
             {
-                Communicator.PrintError("Couldn't find an attuned aetheryte to teleport to.");
+                Communicator.PrintError(Loc.T("Couldn't find an attuned aetheryte to teleport to."));
                 return false;
             }
 

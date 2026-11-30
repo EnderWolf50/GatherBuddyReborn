@@ -45,7 +45,7 @@ public partial class Interface
         private sealed class ZoneHeader : ColumnString<CachedWeather>
         {
             public ZoneHeader()
-                => Label = "Filter Zone...";
+                => Label = Loc.T("Filter Zone...");
 
             public override float Width
                 => _zoneSize * ImGuiHelpers.GlobalScale;
@@ -167,9 +167,9 @@ public partial class Interface
     private void DrawWeatherTab()
     {
         using var id  = ImRaii.PushId("Weather");
-        using var tab = ImRaii.TabItem("Weather");
-        ImGuiUtil.HoverTooltip("Yes, 'Gloom' is weather.\n"
-          + "See the weather forecast in all zones for the following days, as well as the last one.");
+        using var tab = ImRaii.TabItem(Loc.T("Weather"));
+        ImGuiUtil.HoverTooltip(Loc.T("Yes, 'Gloom' is weather.\n")
+          + Loc.T("See the weather forecast in all zones for the following days, as well as the last one."));
 
         if (!tab)
             return;

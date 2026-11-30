@@ -36,9 +36,9 @@ public static unsafe class Teleporter
             return true;
         }
 
-        Communicator.PrintError("Could not teleport to ",
-            GatherBuddy.GameData.Aetherytes.TryGetValue(aetheryte, out var a) ? a.Name : "Unknown Aetheryte", GatherBuddy.Config.SeColorNames,
-            " not attuned.");
+        Communicator.PrintError(Loc.T("Could not teleport to "),
+            GatherBuddy.GameData.Aetherytes.TryGetValue(aetheryte, out var a) ? a.Name : Loc.T("Unknown Aetheryte"), GatherBuddy.Config.SeColorNames,
+            Loc.T(" not attuned."));
         return false;
     }
 

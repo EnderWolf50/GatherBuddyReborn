@@ -92,6 +92,7 @@ public partial class GatherBuddy : IDalamudPlugin
         try
         {
             Dalamud.Initialize(pluginInterface);
+            Loc.Init(pluginInterface);
             ECommonsMain.Init(pluginInterface, this, Module.DalamudReflector);
             Icons.Init(Dalamud.GameData, Dalamud.Textures);
             Log     = new Logger();
@@ -160,7 +161,7 @@ public partial class GatherBuddy : IDalamudPlugin
             {
                 Log.Error("First Party GatherBuddy detected. Please uninstall it to use this version.");
                 Communicator.PrintError(
-                    "[GatherBuddy Reborn] First Party GatherBuddy detected. Please uninstall it and restart your game to use this version.");
+                    Loc.T("[GatherBuddy Reborn] First Party GatherBuddy detected. Please uninstall it and restart your game to use this version."));
                 break;
             }
         }
@@ -212,6 +213,7 @@ public partial class GatherBuddy : IDalamudPlugin
         Time?.Dispose();
         HttpClient?.Dispose();
         ECommonsMain.Dispose();
+        Loc.Dispose();
     }
 
     // Collect all relevant files for GatherBuddy configuration

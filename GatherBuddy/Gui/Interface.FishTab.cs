@@ -44,12 +44,12 @@ public partial class Interface
                 _globalScale       = ImGuiHelpers.GlobalScale;
                 _caughtColumnWidth = TextWidth(_caughtColumn.Label) / Scale + Table.ArrowWidth;
                 _nameColumnWidth   = (Items.Max(i => TextWidth(i.Data.Name[GatherBuddy.Language])) + ItemSpacing.X + LineIconSize.X) / Scale;
-                _nextUptimeColumnWidth = Math.Max(TextWidth("99:99 Minutes") / Scale,
+                _nextUptimeColumnWidth = Math.Max(TextWidth(Loc.T("99:99 Minutes")) / Scale,
                     TextWidth(_nextUptimeColumn.Label) / Scale + Table.ArrowWidth);
                 _uptimeColumnWidth           = TextWidth("999.9%") / Scale;
                 _baitColumnWidth             = (Items.Max(f => TextWidth(f.Bait.First().Name)) + ItemSpacing.X + LineIconSize.X) / Scale;
                 _closestAetheryteColumnWidth = GatherBuddy.GameData.Aetherytes.Values.Max(a => TextWidth(a.Name)) / Scale;
-                _typeColumnWidth             = TextWidth("Spearfishing") / Scale;
+                _typeColumnWidth             = TextWidth(Loc.T("Spearfishing")) / Scale;
                 _collectibleColumnWidth      = TextWidth(_collectibleColumn.Label) / Scale + Table.ArrowWidth;
                 _patchColumnWidth            = TextWidth(_patchColumn.Label) / Scale + Table.ArrowWidth;
                 _folkloreColumnWidth         = Items.Max(i => TextWidth(i.Data.Folklore)) / Scale;
@@ -75,20 +75,20 @@ public partial class Interface
             GatherBuddy.FishLog.Change             += OnLogChange;
         }
 
-        private static readonly NameColumn        _nameColumn        = new() { Label = "Item Name..." };
-        private static readonly CaughtColumn      _caughtColumn      = new() { Label = "Log" };
-        private static readonly NextUptimeColumn  _nextUptimeColumn  = new() { Label = "Next Uptime" };
-        private static readonly UptimesColumn     _uptimeColumn      = new() { Label = "Up%" };
+        private static readonly NameColumn        _nameColumn        = new() { Label = Loc.T("Item Name...") };
+        private static readonly CaughtColumn      _caughtColumn      = new() { Label = Loc.T("Log") };
+        private static readonly NextUptimeColumn  _nextUptimeColumn  = new() { Label = Loc.T("Next Uptime") };
+        private static readonly UptimesColumn     _uptimeColumn      = new() { Label = Loc.T("Up%") };
         private static readonly BaitColumn        _baitColumn        = new() { Label = "Bait..." };
         private static readonly AetheryteColumn   _aetheryteColumn   = new() { Label = "Aetheryte..." };
-        private static readonly TypeColumn        _typeColumn        = new() { Label = "Fish Type" };
+        private static readonly TypeColumn        _typeColumn        = new() { Label = Loc.T("Fish Type") };
         private static readonly CollectibleColumn _collectibleColumn = new() { Label = "Coll." };
-        private static readonly PatchColumn       _patchColumn       = new() { Label = "Patch" };
+        private static readonly PatchColumn       _patchColumn       = new() { Label = Loc.T("Patch") };
         private static readonly FolkloreColumn    _folkloreColumn    = new() { Label = "Folklore..." };
-        private static readonly BestSpotColumn    _bestSpotColumn    = new() { Label = "Best Spot..." };
-        private static readonly BestZoneColumn    _bestZoneColumn    = new() { Label = "Best Zone..." };
-        private static readonly ItemIdColumn      _itemIdColumn      = new() { Label = "Item Id" };
-        private static readonly FishIdColumn      _fishIdColumn      = new() { Label = "G. Id" };
+        private static readonly BestSpotColumn    _bestSpotColumn    = new() { Label = Loc.T("Best Spot...") };
+        private static readonly BestZoneColumn    _bestZoneColumn    = new() { Label = Loc.T("Best Zone...") };
+        private static readonly ItemIdColumn      _itemIdColumn      = new() { Label = Loc.T("Item Id") };
+        private static readonly FishIdColumn      _fishIdColumn      = new() { Label = Loc.T("G. Id") };
 
         private class FishFilterColumn : ColumnFlags<FishFilter, ExtendedFish>
         {
@@ -168,7 +168,7 @@ public partial class Interface
             {
                 Flags |= ImGuiTableColumnFlags.NoReorder;
                 SetFlags(FishFilter.AlreadyCaught, FishFilter.Uncaught, FishFilter.NotInLog);
-                SetNames("Already Caught", "Uncaught", "Not In Log");
+                SetNames(Loc.T("Already Caught"), Loc.T("Uncaught"), Loc.T("Not In Log"));
             }
 
             public override float Width
@@ -227,7 +227,7 @@ public partial class Interface
             {
                 Flags |= ImGuiTableColumnFlags.DefaultSort;
                 SetFlags(FishFilter.Available, FishFilter.Unavailable, FishFilter.FishDependency);
-                SetNames("Currently Available", "Currently Unavailable", "Dependent On Other Restrictions");
+                SetNames(Loc.T("Currently Available"), Loc.T("Currently Unavailable"), Loc.T("Dependent On Other Restrictions"));
             }
 
             public override float Width
@@ -306,7 +306,7 @@ public partial class Interface
         private sealed class AetheryteColumn : ColumnString<ExtendedFish>
         {
             public override string ToName(ExtendedFish item)
-                => item.Uptime.Item1.ClosestAetheryte?.Name ?? "None";
+                => item.Uptime.Item1.ClosestAetheryte?.Name ?? Loc.T("None");
 
             public override float Width
                 => _closestAetheryteColumnWidth * ImGuiHelpers.GlobalScale;
@@ -316,7 +316,7 @@ public partial class Interface
                 var aetheryte = item.Uptime.Item1.ClosestAetheryte;
                 if (aetheryte == null)
                 {
-                    ImGui.Text("None");
+                    ImGui.Text(Loc.T("None"));
                     return;
                 }
 
@@ -387,7 +387,7 @@ public partial class Interface
             public TypeColumn()
             {
                 SetFlags(FishFilter.SmallFish, FishFilter.BigFish, FishFilter.Spearfishing, FishFilter.OceanFish);
-                SetNames("Regular Fish", "Big Fish", "Spearfishing", "Oceanfishing");
+                SetNames(Loc.T("Regular Fish"), Loc.T("Big Fish"), Loc.T("Spearfishing"), Loc.T("Oceanfishing"));
             }
 
             public override void DrawColumn(ExtendedFish item, int _)
@@ -416,7 +416,7 @@ public partial class Interface
             public CollectibleColumn()
             {
                 SetFlags(FishFilter.Collectible, FishFilter.NotCollectible);
-                SetNames("Collectible", "Not Collectible");
+                SetNames(Loc.T("Collectible"), Loc.T("Not Collectible"));
             }
 
             public override float Width
@@ -461,7 +461,7 @@ public partial class Interface
             public UptimesColumn()
             {
                 SetFlags(FishFilter.TimeDependency, FishFilter.WeatherDependency, FishFilter.NoDependency);
-                SetNames("Dependent on Time of Day", "Dependent on Weather", "No Dependencies");
+                SetNames(Loc.T("Dependent on Time of Day"), Loc.T("Dependent on Weather"), Loc.T("No Dependencies"));
             }
 
             public override float Width
@@ -566,7 +566,7 @@ public partial class Interface
                 => lhs.Data.FishId.CompareTo(rhs.Data.FishId);
 
             public override void DrawColumn(ExtendedFish item, int _)
-                => ImGuiUtil.RightAlign($"{item.Data.FishId}{(item.Data.IsSpearFish ? " (sf)" : string.Empty)}");
+                => ImGuiUtil.RightAlign($"{item.Data.FishId}{(item.Data.IsSpearFish ? Loc.T(" (sf)") : string.Empty)}");
         }
 
 
@@ -600,16 +600,16 @@ public partial class Interface
     private void DrawFishTab()
     {
         using var id  = ImRaii.PushId("Fish");
-        using var tab = ImRaii.TabItem("Fish");
-        ImGuiUtil.HoverTooltip("There are plenty of fish in the sea. And the air. And the sand. And the lava. And space, for some reason.\n"
-          + " Gotta catch'em all!\n"
-          + "Enough information about fish to get you started, and for everything else there's TeamCraft!");
+        using var tab = ImRaii.TabItem(Loc.T("Fish"));
+        ImGuiUtil.HoverTooltip(Loc.T("There are plenty of fish in the sea. And the air. And the sand. And the lava. And space, for some reason.\n")
+          + Loc.T(" Gotta catch'em all!\n")
+          + Loc.T("Enough information about fish to get you started, and for everything else there's TeamCraft!"));
         if (!tab)
             return;
 
         _fishTable.ExtraHeight = GatherBuddy.Config.ShowStatusLine ? ImGui.GetTextLineHeight() : 0;
         _fishTable.Draw(ImGui.GetTextLineHeightWithSpacing());
-        DrawStatusLine(_fishTable, "Fish");
+        DrawStatusLine(_fishTable, Loc.T("Fish"));
         DrawClippy();
     }
 }

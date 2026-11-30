@@ -92,7 +92,7 @@ namespace GatherBuddy.AutoGather.Helpers
                             list.Add(gatherable.Value, (uint)quantity);
                         }
                         _listsManager.AddList(list);
-                        Communicator.Print($"List '{listKvp.Value}' imported successfully!");
+                        Communicator.Print(Loc.F("List '{0}' imported successfully!", listKvp.Value));
                         return true;
                     }
                     return false;

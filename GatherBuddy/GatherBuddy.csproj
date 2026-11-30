@@ -37,6 +37,7 @@
     <EmbeddedResource Include="CustomInfo\node_offsets.json" />
     <None Remove="CustomInfo\honk-sound.wav" />
     <EmbeddedResource Include="CustomInfo\honk-sound.wav" />
+    <EmbeddedResource Include="Localization\zh-TW.json" />
   </ItemGroup>
 
   <ItemGroup>

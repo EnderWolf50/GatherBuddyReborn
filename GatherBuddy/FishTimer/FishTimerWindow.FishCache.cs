@@ -211,7 +211,7 @@ public partial class FishTimerWindow
                 : NextUptime.Start > GatherBuddy.Time.ServerTime
                     ? TimeInterval.DurationString(NextUptime.Start, GatherBuddy.Time.ServerTime, true)
                     : NextUptime.End < GatherBuddy.Time.ServerTime
-                        ? "(ended)"
+                        ? Loc.T("(ended)")
                         : TimeInterval.DurationString(NextUptime.End, GatherBuddy.Time.ServerTime, true);
             var textWidth = timeString is null ? 0 : ImUtf8.CalcTextSize(timeString).X;
 
@@ -276,18 +276,18 @@ public partial class FishTimerWindow
                         
                         if (_fish.MutliHookUpper == _fish.MultiHookLower)
                         {
-                            ImUtf8.Text($"Double Hook for {_fish.MultiHookLower} fish{(_fish.Points > 0 ? $" worth {_fish.Points * _fish.MultiHookLower} points" : "")}");
-                            ImUtf8.Text($"Triple Hook for {2 * _fish.MultiHookLower - 1} fish{(_fish.Points > 0 ? $" worth {_fish.Points * (2 * _fish.MultiHookLower - 1)} points" : "")}"); 
+                            ImUtf8.Text(Loc.F("Double Hook for {0} fish{1}", _fish.MultiHookLower, (_fish.Points > 0 ? Loc.F(" worth {0} points", _fish.Points * _fish.MultiHookLower) : "")));
+                            ImUtf8.Text(Loc.F("Triple Hook for {0} fish{1}", 2 * _fish.MultiHookLower - 1, (_fish.Points > 0 ? Loc.F(" worth {0} points", _fish.Points * (2 * _fish.MultiHookLower - 1)) : "")));
                             //TODO: This formula breaks for Deepmoon Seadragon which triple hooks to 8 instead of 9 as would be expected.
                             //Feels like there should be a more proper solution, but as of right now since there are no 5/9 fish to counter example:
                             //TH=(-3*x^3+9x^2-14x^2+18)/6 does work.
                         }
                         else
                         {
-                            ImUtf8.Text($"Double Hook for {_fish.MultiHookLower}-{_fish.MutliHookUpper} fish" +
-                                $"{(_fish.Points > 0 ? $" worth between {_fish.Points * _fish.MultiHookLower} and {_fish.Points * _fish.MutliHookUpper} points" : "")}");
-                            ImUtf8.Text($"Triple Hook for {2 * _fish.MultiHookLower - 1}-{2 * _fish.MutliHookUpper - 1} fish" +
-                                $"{(_fish.Points > 0 ? $" worth between {_fish.Points * (2 * _fish.MultiHookLower - 1)} and {_fish.Points * (2 * _fish.MutliHookUpper - 1)} points" : "")}");
+                            ImUtf8.Text(Loc.F("Double Hook for {0}-{1} fish", _fish.MultiHookLower, _fish.MutliHookUpper) +
+                                $"{(_fish.Points > 0 ? Loc.F(" worth between {0} and {1} points", _fish.Points * _fish.MultiHookLower, _fish.Points * _fish.MutliHookUpper) : "")}");
+                            ImUtf8.Text(Loc.F("Triple Hook for {0}-{1} fish", 2 * _fish.MultiHookLower - 1, 2 * _fish.MutliHookUpper - 1) +
+                                $"{(_fish.Points > 0 ? Loc.F(" worth between {0} and {1} points", _fish.Points * (2 * _fish.MultiHookLower - 1), _fish.Points * (2 * _fish.MutliHookUpper - 1)) : "")}");
                             //TODO: See above
                         }
 

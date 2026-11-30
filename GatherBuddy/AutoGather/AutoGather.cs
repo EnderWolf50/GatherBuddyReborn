@@ -400,7 +400,7 @@ namespace GatherBuddy.AutoGather
             if (!_homeWorldWarning && !Functions.OnHomeWorld())
             {
                 _homeWorldWarning = true;
-                Communicator.PrintError("You are not on your home world, some items will not be gatherable.");
+                Communicator.PrintError(Loc.T("You are not on your home world, some items will not be gatherable."));
             }
 
             if (DiscipleOfLand.NextTreasureMapAllowance == DateTime.MinValue)
@@ -473,7 +473,7 @@ namespace GatherBuddy.AutoGather
              && !GatherBuddy.Config.AutoGatherConfig.FishDataCollection)
             {
                 Communicator.PrintError(
-                    "You have fish on your auto-gather list but you have not opted in to fishing data collection. Auto-gather cannot continue. Please enable fishing data collection in your configuration options or remove fish from your auto-gather lists.");
+                    Loc.T("You have fish on your auto-gather list but you have not opted in to fishing data collection. Auto-gather cannot continue. Please enable fishing data collection in your configuration options or remove fish from your auto-gather lists."));
                 AbortAutoGather();
                 return;
             }
@@ -557,7 +557,7 @@ namespace GatherBuddy.AutoGather
                 catch (NoCollectableActionsException)
                 {
                     Communicator.PrintError(
-                        "Unable to pick a collectability increasing action to use. Make sure that at least one of the collectable actions is enabled.");
+                        Loc.T("Unable to pick a collectability increasing action to use. Make sure that at least one of the collectable actions is enabled."));
                     AbortAutoGather();
                 }
 
@@ -1529,7 +1529,7 @@ namespace GatherBuddy.AutoGather
             if (!positionData.HasValue)
             {
                 Communicator.PrintError(
-                    $"No position data for fishing spot {fish.FishingSpot.Name}. Auto-Fishing cannot continue. Please, manually fish at least once at {fish.FishingSpot.Name} so GBR can know its location.");
+                    Loc.F("No position data for fishing spot {0}. Auto-Fishing cannot continue. Please, manually fish at least once at {1} so GBR can know its location.", fish.FishingSpot.Name, fish.FishingSpot.Name));
                 AbortAutoGather();
                 return;
             }
@@ -1552,7 +1552,7 @@ namespace GatherBuddy.AutoGather
                 if (!positionData.HasValue)
                 {
                     Communicator.PrintError(
-                        $"No alternate position data for fishing spot {fish.FishingSpot.Name}. Auto-Fishing cannot continue.");
+                        Loc.F("No alternate position data for fishing spot {0}. Auto-Fishing cannot continue.", fish.FishingSpot.Name));
                     AbortAutoGather();
                     return;
                 }
@@ -2082,7 +2082,7 @@ namespace GatherBuddy.AutoGather
             };
             if (level < Actions.Collect.MinLevel)
             {
-                Communicator.PrintError("You've put a collectable on the gathering list, but your level is not high enough to gather it.");
+                Communicator.PrintError(Loc.T("You've put a collectable on the gathering list, but your level is not high enough to gather it."));
                 return false;
             }
 
@@ -2095,7 +2095,7 @@ namespace GatherBuddy.AutoGather
 
             if (questId != 0 && !QuestManager.IsQuestComplete(questId))
             {
-                Communicator.PrintError("You've put a collectable on the gathering list, but you haven't unlocked the collectables.");
+                Communicator.PrintError(Loc.T("You've put a collectable on the gathering list, but you haven't unlocked the collectables."));
                 var sheet      = Dalamud.GameData.GetExcelSheet<Lumina.Excel.Sheets.Quest>()!;
                 var row        = sheet.GetRow(questId)!;
                 var loc        = row.IssuerLocation.Value!;
@@ -2103,7 +2103,7 @@ namespace GatherBuddy.AutoGather
                 var pos        = MapUtil.WorldToMap(new Vector2(loc.X, loc.Z), map);
                 var mapPayload = new MapLinkPayload(loc.Territory.RowId, loc.Map.RowId, pos.X, pos.Y);
                 var text       = new SeStringBuilder();
-                text.AddText("Collectables are unlocked by ")
+                text.AddText(Loc.T("Collectables are unlocked by "))
                     .AddUiForeground(0x0225)
                     .AddUiGlow(0x0226)
                     .AddQuestLink(questId)
@@ -2116,7 +2116,7 @@ namespace GatherBuddy.AutoGather
                     .Add(RawPayload.LinkTerminator)
                     .AddUiGlowOff()
                     .AddUiForegroundOff()
-                    .AddText(" quest, which can be started in ")
+                    .AddText(Loc.T(" quest, which can be started in "))
                     .AddUiForeground(0x0225)
                     .AddUiGlow(0x0226)
                     .Add(mapPayload)
@@ -2148,7 +2148,7 @@ namespace GatherBuddy.AutoGather
             };
             if (string.IsNullOrEmpty(set))
             {
-                Communicator.PrintError($"No gear set for {job} configured.");
+                Communicator.PrintError(Loc.F("No gear set for {0} configured.", job));
                 return false;
             }
 

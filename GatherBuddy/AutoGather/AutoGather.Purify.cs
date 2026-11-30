@@ -20,7 +20,7 @@ namespace GatherBuddy.AutoGather
             {
                 GatherBuddy.Config.AutoGatherConfig.DoReduce = false;
                 Communicator.PrintError(
-                    "[GatherBuddyReborn] Aetherial reduction is enabled, but the relevant quest has not been completed yet. The feature has been disabled.");
+                    Loc.T("[GatherBuddyReborn] Aetherial reduction is enabled, but the relevant quest has not been completed yet. The feature has been disabled."));
                 return false;
             }
 

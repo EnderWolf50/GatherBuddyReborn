@@ -38,13 +38,13 @@ public partial class Interface
         {
             var tmp = oldName;
             ImGui.SetNextItemWidth(SetInputWidth);
-            if (ImGui.InputText($"{jobName} Set", ref tmp, 15) && tmp != oldName)
+            if (ImGui.InputText(Loc.F("{0} Set", jobName), ref tmp, 15) && tmp != oldName)
             {
                 setName(tmp);
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip($"Set the name of your {jobName.ToLowerInvariant()} set. Can also be the numerical id instead.");
+            ImGuiUtil.HoverTooltip(Loc.F("Set the name of your {0} set. Can also be the numerical id instead.", jobName.ToLowerInvariant()));
         }
 
         private static void DrawCheckbox(string label, string description, bool oldValue, Action<bool> setter)
@@ -62,36 +62,36 @@ public partial class Interface
 
         // Auto-Gather Config
         public static void DrawAutoGatherBox()
-            => DrawCheckbox("Enable Gathering Window Interaction (DISABLING THIS IS UNSUPPORTED)",
-                "Toggle whether to automatically gather items. (Disable this for 'nav only mode')",
+            => DrawCheckbox(Loc.T("Enable Gathering Window Interaction (DISABLING THIS IS UNSUPPORTED)"),
+                Loc.T("Toggle whether to automatically gather items. (Disable this for 'nav only mode')"),
                 GatherBuddy.Config.AutoGatherConfig.DoGathering, b => GatherBuddy.Config.AutoGatherConfig.DoGathering = b);
 
         public static void DrawGoHomeBox()
         {
-            DrawCheckbox("Go home when done",                       "Uses the '/li auto' command to take you home when done gathering",
+            DrawCheckbox(Loc.T("Go home when done"),                       Loc.T("Uses the '/li auto' command to take you home when done gathering"),
                 GatherBuddy.Config.AutoGatherConfig.GoHomeWhenDone, b => GatherBuddy.Config.AutoGatherConfig.GoHomeWhenDone = b);
             ImGui.SameLine();
             ImGuiEx.PluginAvailabilityIndicator([new("Lifestream")]);
-            DrawCheckbox("Go home when idle",                       "Uses the '/li auto' command to take you home when waiting for timed nodes",
+            DrawCheckbox(Loc.T("Go home when idle"),                       Loc.T("Uses the '/li auto' command to take you home when waiting for timed nodes"),
                 GatherBuddy.Config.AutoGatherConfig.GoHomeWhenIdle, b => GatherBuddy.Config.AutoGatherConfig.GoHomeWhenIdle = b);
             ImGui.SameLine();
             ImGuiEx.PluginAvailabilityIndicator([new("Lifestream")]);
         }
 
         public static void DrawUseSkillsForFallabckBox()
-            => DrawCheckbox("Use skills for fallback items", "Use skills when gathering items from fallback presets",
+            => DrawCheckbox(Loc.T("Use skills for fallback items"), Loc.T("Use skills when gathering items from fallback presets"),
                 GatherBuddy.Config.AutoGatherConfig.UseSkillsForFallbackItems,
                 b => GatherBuddy.Config.AutoGatherConfig.UseSkillsForFallbackItems = b);
 
         public static void DrawAbandonNodesBox()
-            => DrawCheckbox("Abandon nodes without needed items",
-                "Stop gathering and abandon the node when you have gathered enough items,\n"
-              + "or if the node didn't have any needed items on the first place.",
+            => DrawCheckbox(Loc.T("Abandon nodes without needed items"),
+                Loc.T("Stop gathering and abandon the node when you have gathered enough items,\n")
+              + Loc.T("or if the node didn't have any needed items on the first place."),
                 GatherBuddy.Config.AutoGatherConfig.AbandonNodes, b => GatherBuddy.Config.AutoGatherConfig.AbandonNodes = b);
 
         public static void DrawCheckRetainersBox()
         {
-            DrawCheckbox("Check Retainer Inventories", "Use Allagan Tools to check retainer inventories when doing inventory calculations",
+            DrawCheckbox(Loc.T("Check Retainer Inventories"), Loc.T("Use Allagan Tools to check retainer inventories when doing inventory calculations"),
                 GatherBuddy.Config.AutoGatherConfig.CheckRetainers, b => GatherBuddy.Config.AutoGatherConfig.CheckRetainers = b);
             ImGui.SameLine();
             ImGuiEx.PluginAvailabilityIndicator([new("InventoryTools", "Allagan Tools")]);
@@ -101,7 +101,7 @@ public partial class Interface
         {
             ImGui.SetNextItemWidth(150);
             var volume = GatherBuddy.Config.AutoGatherConfig.SoundPlaybackVolume;
-            if (ImGui.DragInt("Playback Volume", ref volume, 1, 0, 100))
+            if (ImGui.DragInt(Loc.T("Playback Volume"), ref volume, 1, 0, 100))
             {
                 if (volume < 0)
                     volume = 0;
@@ -112,46 +112,46 @@ public partial class Interface
             }
 
             ImGuiUtil.HoverTooltip(
-                "The volume of the sound played when auto-gathering shuts down because your list is complete.\nHold CTRL and click to enter custom value");
+                Loc.T("The volume of the sound played when auto-gathering shuts down because your list is complete.\nHold CTRL and click to enter custom value"));
         }
 
         public static void DrawHonkModeBox()
-            => DrawCheckbox("Play a sound when done gathering", "Play a sound when auto-gathering shuts down because your list is complete",
+            => DrawCheckbox(Loc.T("Play a sound when done gathering"), Loc.T("Play a sound when auto-gathering shuts down because your list is complete"),
                 GatherBuddy.Config.AutoGatherConfig.HonkMode,   b => GatherBuddy.Config.AutoGatherConfig.HonkMode = b);
 
         public static void DrawRepairBox()
-            => DrawCheckbox("Repair gear when needed",        "Repair gear when it is almost broken",
+            => DrawCheckbox(Loc.T("Repair gear when needed"),        Loc.T("Repair gear when it is almost broken"),
                 GatherBuddy.Config.AutoGatherConfig.DoRepair, b => GatherBuddy.Config.AutoGatherConfig.DoRepair = b);
 
         public static void DrawRepairThreshold()
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.RepairThreshold;
-            if (ImGui.DragInt("Repair Threshold", ref tmp, 1, 1, 100))
+            if (ImGui.DragInt(Loc.T("Repair Threshold"), ref tmp, 1, 1, 100))
             {
                 GatherBuddy.Config.AutoGatherConfig.RepairThreshold = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("The percentage of durability at which you will repair your gear.");
+            ImGuiUtil.HoverTooltip(Loc.T("The percentage of durability at which you will repair your gear."));
         }
 
         public static void DrawFishingSpotMinutes()
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.MaxFishingSpotMinutes;
-            if (ImGui.DragInt("Max Fishing Spot Minutes", ref tmp, 1, 1, 40))
+            if (ImGui.DragInt(Loc.T("Max Fishing Spot Minutes"), ref tmp, 1, 1, 40))
             {
                 GatherBuddy.Config.AutoGatherConfig.MaxFishingSpotMinutes = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("The maximum number of minutes you will fish at a fishing spot.");
+            ImGuiUtil.HoverTooltip(Loc.T("The maximum number of minutes you will fish at a fishing spot."));
         }
 
         public static void DrawAutoretainerBox()
         {
-            DrawCheckbox("Wait for AutoRetainer Multi-mode", "Pause GBR automatically when AutoRetainer has retainers to process during Multi-mode",
+            DrawCheckbox(Loc.T("Wait for AutoRetainer Multi-mode"), Loc.T("Pause GBR automatically when AutoRetainer has retainers to process during Multi-mode"),
                 GatherBuddy.Config.AutoGatherConfig.AutoRetainerMultiMode, b => GatherBuddy.Config.AutoGatherConfig.AutoRetainerMultiMode = b);
             ImGui.SameLine();
             ImGuiEx.PluginAvailabilityIndicator([new ImGuiEx.RequiredPluginInfo("AutoRetainer")]);
@@ -161,18 +161,18 @@ public partial class Interface
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.AutoRetainerMultiModeThreshold;
-            if (ImGui.DragInt("AutoRetainer Threshold (Seconds)", ref tmp, 1, 0, 3600))
+            if (ImGui.DragInt(Loc.T("AutoRetainer Threshold (Seconds)"), ref tmp, 1, 0, 3600))
             {
                 GatherBuddy.Config.AutoGatherConfig.AutoRetainerMultiModeThreshold = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("How many seconds before a retainer venture completes GBR should pause and wait for MultiMode.");
+            ImGuiUtil.HoverTooltip(Loc.T("How many seconds before a retainer venture completes GBR should pause and wait for MultiMode."));
         }
 
         public static void DrawAutoretainerTimedNodeDelayBox()
-            => DrawCheckbox("Delay AutoRetainer for timed nodes",
-                "Wait to process retainers until after active/upcoming timed nodes are gathered.",
+            => DrawCheckbox(Loc.T("Delay AutoRetainer for timed nodes"),
+                Loc.T("Wait to process retainers until after active/upcoming timed nodes are gathered."),
                 GatherBuddy.Config.AutoGatherConfig.AutoRetainerDelayForTimedNodes,
                 b => GatherBuddy.Config.AutoGatherConfig.AutoRetainerDelayForTimedNodes = b);
 
@@ -180,7 +180,7 @@ public partial class Interface
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.LifestreamCommand;
-            if (ImGui.InputText("Lifestream Command", ref tmp, 100))
+            if (ImGui.InputText(Loc.T("Lifestream Command"), ref tmp, 100))
             {
                 if (string.IsNullOrEmpty(tmp))
                     tmp = "auto";
@@ -189,76 +189,76 @@ public partial class Interface
             }
 
             ImGuiUtil.HoverTooltip(
-                "The command used when idling or done gathering. DO NOT include '/li'\nBe careful when changing this, GBR does not validate this command!");
+                Loc.T("The command used when idling or done gathering. DO NOT include '/li'\nBe careful when changing this, GBR does not validate this command!"));
         }
 
         public static void DrawFishCollectionBox()
-            => DrawCheckbox("Opt-in to fishing data collection",
-                "With this enabled, whenever you catch a fish the data for that fish will be uploaded to a remote server\n"
-              + "The purpose of this data collection is to allow for a usable auto-fishing feature to be built\n"
-              + "No personal information about you or your character will be collected, only data relevant to the caught fish\n"
-              + "You can opt-out again at any time by simply disabling this checkbox.", GatherBuddy.Config.AutoGatherConfig.FishDataCollection,
+            => DrawCheckbox(Loc.T("Opt-in to fishing data collection"),
+                Loc.T("With this enabled, whenever you catch a fish the data for that fish will be uploaded to a remote server\n")
+              + Loc.T("The purpose of this data collection is to allow for a usable auto-fishing feature to be built\n")
+              + Loc.T("No personal information about you or your character will be collected, only data relevant to the caught fish\n")
+              + Loc.T("You can opt-out again at any time by simply disabling this checkbox."), GatherBuddy.Config.AutoGatherConfig.FishDataCollection,
                 b => GatherBuddy.Config.AutoGatherConfig.FishDataCollection = b);
 
         public static void DrawMaterialExtraction()
-            => DrawCheckbox("Enable materia extraction",
-                "Automatically extract materia from items with a complete spiritbond",
+            => DrawCheckbox(Loc.T("Enable materia extraction"),
+                Loc.T("Automatically extract materia from items with a complete spiritbond"),
                 GatherBuddy.Config.AutoGatherConfig.DoMaterialize,
                 b => GatherBuddy.Config.AutoGatherConfig.DoMaterialize = b);
 
         public static void DrawAetherialReduction()
-            => DrawCheckbox("Enable Aetherial Reduction",
-                "Automatically perform Aetherial Reduction when idling or the inventory is full",
+            => DrawCheckbox(Loc.T("Enable Aetherial Reduction"),
+                Loc.T("Automatically perform Aetherial Reduction when idling or the inventory is full"),
                 GatherBuddy.Config.AutoGatherConfig.DoReduce,
                 b => GatherBuddy.Config.AutoGatherConfig.DoReduce = b);
 
         public static void DrawUseFlagBox()
-            => DrawCheckbox("Disable map marker navigation",            "Whether or not to navigate using map markers (timed nodes only)",
+            => DrawCheckbox(Loc.T("Disable map marker navigation"),            Loc.T("Whether or not to navigate using map markers (timed nodes only)"),
                 GatherBuddy.Config.AutoGatherConfig.DisableFlagPathing, b => GatherBuddy.Config.AutoGatherConfig.DisableFlagPathing = b);
 
         public static void DrawFarNodeFilterDistance()
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.FarNodeFilterDistance;
-            if (ImGui.DragFloat("Far Node Filter Distance", ref tmp, 0.1f, 0.1f, 100f))
+            if (ImGui.DragFloat(Loc.T("Far Node Filter Distance"), ref tmp, 0.1f, 0.1f, 100f))
             {
                 GatherBuddy.Config.AutoGatherConfig.FarNodeFilterDistance = tmp;
                 GatherBuddy.Config.Save();
             }
 
             ImGuiUtil.HoverTooltip(
-                "When looking for non-empty nodes GBR will filter out any nodes that are closer to you than this. Prevents checking nodes you can already see are empty.");
+                Loc.T("When looking for non-empty nodes GBR will filter out any nodes that are closer to you than this. Prevents checking nodes you can already see are empty."));
         }
 
         public static void DrawTimedNodePrecog()
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.TimedNodePrecog;
-            if (ImGui.DragInt("Timed Node Precognition (Seconds)", ref tmp, 1, 0, 600))
+            if (ImGui.DragInt(Loc.T("Timed Node Precognition (Seconds)"), ref tmp, 1, 0, 600))
             {
                 GatherBuddy.Config.AutoGatherConfig.TimedNodePrecog = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("How far in advance of the node actually being up GBR should consider the node to be up");
+            ImGuiUtil.HoverTooltip(Loc.T("How far in advance of the node actually being up GBR should consider the node to be up"));
         }
 
         public static void DrawExecutionDelay()
         {
             ImGui.SetNextItemWidth(150);
             var tmp = (int)GatherBuddy.Config.AutoGatherConfig.ExecutionDelay;
-            if (ImGui.DragInt("Execution delay (Milliseconds)", ref tmp, 1, 0, 1500))
+            if (ImGui.DragInt(Loc.T("Execution delay (Milliseconds)"), ref tmp, 1, 0, 1500))
             {
                 GatherBuddy.Config.AutoGatherConfig.ExecutionDelay = (uint)Math.Min(Math.Max(0, tmp), 10000);
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("Delay executing each action by the specified amount.");
+            ImGuiUtil.HoverTooltip(Loc.T("Delay executing each action by the specified amount."));
         }
 
         public static void DrawUseGivingLandOnCooldown()
-            => DrawCheckbox("Gather any crystals when The Giving Land is off cooldown",
-                "Gather random crystals on any regular node when The Giving Land is avaiable regardles of current target item.",
+            => DrawCheckbox(Loc.T("Gather any crystals when The Giving Land is off cooldown"),
+                Loc.T("Gather random crystals on any regular node when The Giving Land is avaiable regardles of current target item."),
                 GatherBuddy.Config.AutoGatherConfig.UseGivingLandOnCooldown,
                 b => GatherBuddy.Config.AutoGatherConfig.UseGivingLandOnCooldown = b);
 
@@ -266,18 +266,18 @@ public partial class Interface
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.MountUpDistance;
-            if (ImGui.DragFloat("Mount Up Distance", ref tmp, 0.1f, 0.1f, 100f))
+            if (ImGui.DragFloat(Loc.T("Mount Up Distance"), ref tmp, 0.1f, 0.1f, 100f))
             {
                 GatherBuddy.Config.AutoGatherConfig.MountUpDistance = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("The distance at which you will mount up to move to a node.");
+            ImGuiUtil.HoverTooltip(Loc.T("The distance at which you will mount up to move to a node."));
         }
 
         public static void DrawMoveWhileMounting()
-            => DrawCheckbox("Move while mounting up",
-                "Begin pathfinding to the next node while summoning a mount",
+            => DrawCheckbox(Loc.T("Move while mounting up"),
+                Loc.T("Begin pathfinding to the next node while summoning a mount"),
                 GatherBuddy.Config.AutoGatherConfig.MoveWhileMounting,
                 b => GatherBuddy.Config.AutoGatherConfig.MoveWhileMounting = b);
 
@@ -285,34 +285,34 @@ public partial class Interface
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.NavResetCooldown;
-            if (ImGui.DragFloat("Anti-Stuck Cooldown", ref tmp, 0.1f, 0.1f, 10f))
+            if (ImGui.DragFloat(Loc.T("Anti-Stuck Cooldown"), ref tmp, 0.1f, 0.1f, 10f))
             {
                 GatherBuddy.Config.AutoGatherConfig.NavResetCooldown = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("The time in seconds before the navigation system will reset if you are stuck.");
+            ImGuiUtil.HoverTooltip(Loc.T("The time in seconds before the navigation system will reset if you are stuck."));
         }
 
         public static void DrawForceWalkingBox()
-            => DrawCheckbox("Force Walking",                      "Force walking to nodes instead of using mounts.",
+            => DrawCheckbox(Loc.T("Force Walking"),                      Loc.T("Force walking to nodes instead of using mounts."),
                 GatherBuddy.Config.AutoGatherConfig.ForceWalking, b => GatherBuddy.Config.AutoGatherConfig.ForceWalking = b);
 
         public static void DrawUseNavigationBox()
-            => DrawCheckbox("Use vnavmesh Navigation",             "Use vnavmesh Navigation to move your character automatically",
+            => DrawCheckbox(Loc.T("Use vnavmesh Navigation"),             Loc.T("Use vnavmesh Navigation to move your character automatically"),
                 GatherBuddy.Config.AutoGatherConfig.UseNavigation, b => GatherBuddy.Config.AutoGatherConfig.UseNavigation = b);
 
         public static void DrawStuckThreshold()
         {
             ImGui.SetNextItemWidth(150);
             var tmp = GatherBuddy.Config.AutoGatherConfig.NavResetThreshold;
-            if (ImGui.DragFloat("Stuck Threshold", ref tmp, 0.1f, 0.1f, 10f))
+            if (ImGui.DragFloat(Loc.T("Stuck Threshold"), ref tmp, 0.1f, 0.1f, 10f))
             {
                 GatherBuddy.Config.AutoGatherConfig.NavResetThreshold = tmp;
                 GatherBuddy.Config.Save();
             }
 
-            ImGuiUtil.HoverTooltip("The time in seconds before the navigation system will consider you stuck.");
+            ImGuiUtil.HoverTooltip(Loc.T("The time in seconds before the navigation system will consider you stuck."));
         }
 
         public static void DrawSortingMethodCombo()
@@ -320,8 +320,8 @@ public partial class Interface
             var v = GatherBuddy.Config.AutoGatherConfig.SortingMethod;
             ImGui.SetNextItemWidth(150);
 
-            using var combo = ImRaii.Combo("Item Sorting Method", v.ToString());
-            ImGuiUtil.HoverTooltip("What method to use when sorting items internally");
+            using var combo = ImRaii.Combo(Loc.T("Item Sorting Method"), v.ToString());
+            ImGuiUtil.HoverTooltip(Loc.T("What method to use when sorting items internally"));
             if (!combo)
                 return;
 
@@ -340,13 +340,13 @@ public partial class Interface
 
         // General Config
         public static void DrawOpenOnStartBox()
-            => DrawCheckbox("Open Config UI On Start",
-                "Toggle whether the GatherBuddy GUI should be visible after you start the game.",
+            => DrawCheckbox(Loc.T("Open Config UI On Start"),
+                Loc.T("Toggle whether the GatherBuddy GUI should be visible after you start the game."),
                 GatherBuddy.Config.OpenOnStart, b => GatherBuddy.Config.OpenOnStart = b);
 
         public static void DrawLockPositionBox()
-            => DrawCheckbox("Lock Config UI Movement",
-                "Toggle whether the GatherBuddy GUI movement should be locked.",
+            => DrawCheckbox(Loc.T("Lock Config UI Movement"),
+                Loc.T("Toggle whether the GatherBuddy GUI movement should be locked."),
                 GatherBuddy.Config.MainWindowLockPosition, b =>
                 {
                     GatherBuddy.Config.MainWindowLockPosition = b;
@@ -354,8 +354,8 @@ public partial class Interface
                 });
 
         public static void DrawLockResizeBox()
-            => DrawCheckbox("Lock Config UI Size",
-                "Toggle whether the GatherBuddy GUI size should be locked.",
+            => DrawCheckbox(Loc.T("Lock Config UI Size"),
+                Loc.T("Toggle whether the GatherBuddy GUI size should be locked."),
                 GatherBuddy.Config.MainWindowLockResize, b =>
                 {
                     GatherBuddy.Config.MainWindowLockResize = b;
@@ -363,8 +363,8 @@ public partial class Interface
                 });
 
         public static void DrawRespectEscapeBox()
-            => DrawCheckbox("Escape Closes Main Window",
-                "Toggle whether pressing escape while having the main window focused shall close it.",
+            => DrawCheckbox(Loc.T("Escape Closes Main Window"),
+                Loc.T("Toggle whether pressing escape while having the main window focused shall close it."),
                 GatherBuddy.Config.CloseOnEscape, b =>
                 {
                     GatherBuddy.Config.CloseOnEscape = b;
@@ -372,74 +372,74 @@ public partial class Interface
                 });
 
         public static void DrawGearChangeBox()
-            => DrawCheckbox("Enable Gear Change",
-                "Toggle whether to automatically switch gear to the correct job gear for a node.\nUses Miner Set, Botanist Set and Fisher Set.",
+            => DrawCheckbox(Loc.T("Enable Gear Change"),
+                Loc.T("Toggle whether to automatically switch gear to the correct job gear for a node.\nUses Miner Set, Botanist Set and Fisher Set."),
                 GatherBuddy.Config.UseGearChange, b => GatherBuddy.Config.UseGearChange = b);
 
         public static void DrawTeleportBox()
-            => DrawCheckbox("Enable Teleport",
-                "Toggle whether to automatically teleport to a chosen node.",
+            => DrawCheckbox(Loc.T("Enable Teleport"),
+                Loc.T("Toggle whether to automatically teleport to a chosen node."),
                 GatherBuddy.Config.UseTeleport, b => GatherBuddy.Config.UseTeleport = b);
 
         public static void DrawMapOpenBox()
-            => DrawCheckbox("Open Map With Location",
-                "Toggle whether to automatically open the map of the territory of the chosen node with its gathering location highlighted.",
+            => DrawCheckbox(Loc.T("Open Map With Location"),
+                Loc.T("Toggle whether to automatically open the map of the territory of the chosen node with its gathering location highlighted."),
                 GatherBuddy.Config.UseCoordinates, b => GatherBuddy.Config.UseCoordinates = b);
 
         public static void DrawPlaceMarkerBox()
-            => DrawCheckbox("Place Flag Marker on Map",
-                "Toggle whether to automatically set a red flag marker on the approximate location of the chosen node without opening the map.",
+            => DrawCheckbox(Loc.T("Place Flag Marker on Map"),
+                Loc.T("Toggle whether to automatically set a red flag marker on the approximate location of the chosen node without opening the map."),
                 GatherBuddy.Config.UseFlag, b => GatherBuddy.Config.UseFlag = b);
 
         public static void DrawMapMarkerPrintBox()
-            => DrawCheckbox("Print Map Location",
-                "Toggle whether to automatically write a map link to the approximate location of the chosen node to chat.",
+            => DrawCheckbox(Loc.T("Print Map Location"),
+                Loc.T("Toggle whether to automatically write a map link to the approximate location of the chosen node to chat."),
                 GatherBuddy.Config.WriteCoordinates, b => GatherBuddy.Config.WriteCoordinates = b);
 
         public static void DrawPlaceWaymarkBox()
-            => DrawCheckbox("Place Custom Waymarks",
-                "Toggle whether to place custom Waymarks you set manually set up for certain locations.",
+            => DrawCheckbox(Loc.T("Place Custom Waymarks"),
+                Loc.T("Toggle whether to place custom Waymarks you set manually set up for certain locations."),
                 GatherBuddy.Config.PlaceCustomWaymarks, b => GatherBuddy.Config.PlaceCustomWaymarks = b);
 
         public static void DrawPrintUptimesBox()
-            => DrawCheckbox("Print Node Uptimes On Gather",
-                "Print the uptimes of nodes you try to /gather in the chat if they are not always up.",
+            => DrawCheckbox(Loc.T("Print Node Uptimes On Gather"),
+                Loc.T("Print the uptimes of nodes you try to /gather in the chat if they are not always up."),
                 GatherBuddy.Config.PrintUptime, b => GatherBuddy.Config.PrintUptime = b);
 
         public static void DrawSkipTeleportBox()
-            => DrawCheckbox("Skip Nearby Teleports",
-                "Skips teleports if you are in the same map and closer to the target than the selected aetheryte already.",
+            => DrawCheckbox(Loc.T("Skip Nearby Teleports"),
+                Loc.T("Skips teleports if you are in the same map and closer to the target than the selected aetheryte already."),
                 GatherBuddy.Config.SkipTeleportIfClose, b => GatherBuddy.Config.SkipTeleportIfClose = b);
 
         public static void DrawShowStatusLineBox()
-            => DrawCheckbox("Show Status Line",
-                "Show a status line below the gatherables and fish tables.",
+            => DrawCheckbox(Loc.T("Show Status Line"),
+                Loc.T("Show a status line below the gatherables and fish tables."),
                 GatherBuddy.Config.ShowStatusLine, v => GatherBuddy.Config.ShowStatusLine = v);
 
         public static void DrawHideClippyBox()
-            => DrawCheckbox("Hide GatherClippy Button",
-                "Permanently hide the GatherClippy Button in the Gatherables and Fish tabs.",
+            => DrawCheckbox(Loc.T("Hide GatherClippy Button"),
+                Loc.T("Permanently hide the GatherClippy Button in the Gatherables and Fish tabs."),
                 GatherBuddy.Config.HideClippy, v => GatherBuddy.Config.HideClippy = v);
 
         private const string ChatInformationString =
-            "Note that the message only gets printed to your chat log, regardless of the selected channel"
-          + " - other people will not see your 'Say' message.";
+            "請注意，不論選擇哪個頻道，訊息都只會輸出到你的訊息視窗"
+          + "——其他人不會看到你的「說話」訊息。";
 
         public static void DrawPrintTypeSelector()
-            => DrawChatTypeSelector("Chat Type for Messages",
-                "The chat type used to print regular messages issued by GatherBuddy.\n"
+            => DrawChatTypeSelector(Loc.T("Chat Type for Messages"),
+                Loc.T("The chat type used to print regular messages issued by GatherBuddy.\n")
               + ChatInformationString,
                 GatherBuddy.Config.ChatTypeMessage, t => GatherBuddy.Config.ChatTypeMessage = t);
 
         public static void DrawErrorTypeSelector()
-            => DrawChatTypeSelector("Chat Type for Errors",
-                "The chat type used to print error messages issued by GatherBuddy.\n"
+            => DrawChatTypeSelector(Loc.T("Chat Type for Errors"),
+                Loc.T("The chat type used to print error messages issued by GatherBuddy.\n")
               + ChatInformationString,
                 GatherBuddy.Config.ChatTypeError, t => GatherBuddy.Config.ChatTypeError = t);
 
         public static void DrawContextMenuBox()
-            => DrawCheckbox("Add In-Game Context Menus",
-                "Add a 'Gather' entry to in-game right-click context menus for gatherable items.",
+            => DrawCheckbox(Loc.T("Add In-Game Context Menus"),
+                Loc.T("Add a 'Gather' entry to in-game right-click context menus for gatherable items."),
                 GatherBuddy.Config.AddIngameContextMenus, b =>
                 {
                     GatherBuddy.Config.AddIngameContextMenus = b;
@@ -452,17 +452,17 @@ public partial class Interface
         public static void DrawPreferredJobSelect()
         {
             var v       = GatherBuddy.Config.PreferredGatheringType;
-            var current = v == GatheringType.Multiple ? "No Preference" : v.ToString();
+            var current = v == GatheringType.Multiple ? Loc.T("No Preference") : v.ToString();
             ImGui.SetNextItemWidth(SetInputWidth);
-            using var combo = ImRaii.Combo("Preferred Job", current);
+            using var combo = ImRaii.Combo(Loc.T("Preferred Job"), current);
             ImGuiUtil.HoverTooltip(
-                "Choose your job preference when gathering items that can be gathered by miners as well as botanists.\n"
-              + "This effectively turns the regular gather command to /gathermin or /gatherbtn when an item can be gathered by both, "
-              + "ignoring the other options even on successive tries.");
+                Loc.T("Choose your job preference when gathering items that can be gathered by miners as well as botanists.\n")
+              + Loc.T("This effectively turns the regular gather command to /gathermin or /gatherbtn when an item can be gathered by both, ")
+              + Loc.T("ignoring the other options even on successive tries."));
             if (!combo)
                 return;
 
-            if (ImGui.Selectable("No Preference", v == GatheringType.Multiple) && v != GatheringType.Multiple)
+            if (ImGui.Selectable(Loc.T("No Preference"), v == GatheringType.Multiple) && v != GatheringType.Multiple)
             {
                 GatherBuddy.Config.PreferredGatheringType = GatheringType.Multiple;
                 GatherBuddy.Config.Save();
@@ -482,19 +482,19 @@ public partial class Interface
         }
 
         public static void DrawPrintClipboardBox()
-            => DrawCheckbox("Print Clipboard Information",
-                "Print to the chat whenever you save an object to the clipboard. Failures will be printed regardless.",
+            => DrawCheckbox(Loc.T("Print Clipboard Information"),
+                Loc.T("Print to the chat whenever you save an object to the clipboard. Failures will be printed regardless."),
                 GatherBuddy.Config.PrintClipboardMessages, b => GatherBuddy.Config.PrintClipboardMessages = b);
 
         // Weather Tab
         public static void DrawWeatherTabNamesBox()
-            => DrawCheckbox("Show Names in Weather Tab",
-                "Toggle whether to write the names in the table for the weather tab, or just the icons with names on hover.",
+            => DrawCheckbox(Loc.T("Show Names in Weather Tab"),
+                Loc.T("Toggle whether to write the names in the table for the weather tab, or just the icons with names on hover."),
                 GatherBuddy.Config.ShowWeatherNames, b => GatherBuddy.Config.ShowWeatherNames = b);
 
         // Alarms
         public static void DrawAlarmToggle()
-            => DrawCheckbox("Enable Alarms", "Toggle all alarms on or off.", GatherBuddy.Config.AlarmsEnabled,
+            => DrawCheckbox(Loc.T("Enable Alarms"), Loc.T("Toggle all alarms on or off."), GatherBuddy.Config.AlarmsEnabled,
                 b =>
                 {
                     if (b)
@@ -506,11 +506,11 @@ public partial class Interface
         private static bool _gatherDebug = false;
 
         public static void DrawAlarmsInDutyToggle()
-            => DrawCheckbox("Enable Alarms in Duty", "Set whether alarms should trigger while you are bound by a duty.",
+            => DrawCheckbox(Loc.T("Enable Alarms in Duty"), Loc.T("Set whether alarms should trigger while you are bound by a duty."),
                 GatherBuddy.Config.AlarmsInDuty,     b => GatherBuddy.Config.AlarmsInDuty = b);
 
         public static void DrawAlarmsOnlyWhenLoggedInToggle()
-            => DrawCheckbox("Enable Alarms Only In-Game",  "Set whether alarms should trigger while you are not logged into any character.",
+            => DrawCheckbox(Loc.T("Enable Alarms Only In-Game"),  Loc.T("Set whether alarms should trigger while you are not logged into any character."),
                 GatherBuddy.Config.AlarmsOnlyWhenLoggedIn, b => GatherBuddy.Config.AlarmsOnlyWhenLoggedIn = b);
 
         private static void DrawAlarmPicker(string label, string description, Sounds current, Action<Sounds> setter)
@@ -523,65 +523,65 @@ public partial class Interface
         }
 
         public static void DrawWeatherAlarmPicker()
-            => DrawAlarmPicker("Weather Change Alarm", "Choose a sound that is played every 8 Eorzea hours on regular weather changes.",
+            => DrawAlarmPicker(Loc.T("Weather Change Alarm"), Loc.T("Choose a sound that is played every 8 Eorzea hours on regular weather changes."),
                 GatherBuddy.Config.WeatherAlarm,       _plugin.AlarmManager.SetWeatherAlarm);
 
         public static void DrawHourAlarmPicker()
-            => DrawAlarmPicker("Eorzea Hour Change Alarm", "Choose a sound that is played every time the current Eorzea hour changes.",
+            => DrawAlarmPicker(Loc.T("Eorzea Hour Change Alarm"), Loc.T("Choose a sound that is played every time the current Eorzea hour changes."),
                 GatherBuddy.Config.HourAlarm,              _plugin.AlarmManager.SetHourAlarm);
 
         // Fish Timer
         public static void DrawFishTimerBox()
-            => DrawCheckbox("Show Fish Timer",
-                "Toggle whether to show the fish timer window while fishing.",
+            => DrawCheckbox(Loc.T("Show Fish Timer"),
+                Loc.T("Toggle whether to show the fish timer window while fishing."),
                 GatherBuddy.Config.ShowFishTimer, b => GatherBuddy.Config.ShowFishTimer = b);
 
         public static void DrawFishTimerEditBox()
-            => DrawCheckbox("Edit Fish Timer",
-                "Enable editing the fish timer window.",
+            => DrawCheckbox(Loc.T("Edit Fish Timer"),
+                Loc.T("Enable editing the fish timer window."),
                 GatherBuddy.Config.FishTimerEdit, b => GatherBuddy.Config.FishTimerEdit = b);
 
         public static void DrawFishTimerClickthroughBox()
-            => DrawCheckbox("Enable Fish Timer Clickthrough",
-                "Allow clicking through the fish timer and disabling the context menus instead.",
+            => DrawCheckbox(Loc.T("Enable Fish Timer Clickthrough"),
+                Loc.T("Allow clicking through the fish timer and disabling the context menus instead."),
                 GatherBuddy.Config.FishTimerClickthrough, b => GatherBuddy.Config.FishTimerClickthrough = b);
 
         public static void DrawFishTimerHideBox()
-            => DrawCheckbox("Hide Uncaught Fish in Fish Timer",
-                "Hide all fish from the fish timer window that have not been recorded with the given combination of snagging and bait.",
+            => DrawCheckbox(Loc.T("Hide Uncaught Fish in Fish Timer"),
+                Loc.T("Hide all fish from the fish timer window that have not been recorded with the given combination of snagging and bait."),
                 GatherBuddy.Config.HideUncaughtFish, b => GatherBuddy.Config.HideUncaughtFish = b);
 
         public static void DrawFishTimerHideBox2()
-            => DrawCheckbox("Hide Unavailable Fish in Fish Timer",
-                "Hide all fish from the fish timer window that have have known requirements that are unfulfilled, like Fisher's Intuition or Snagging.",
+            => DrawCheckbox(Loc.T("Hide Unavailable Fish in Fish Timer"),
+                Loc.T("Hide all fish from the fish timer window that have have known requirements that are unfulfilled, like Fisher's Intuition or Snagging."),
                 GatherBuddy.Config.HideUnavailableFish, b => GatherBuddy.Config.HideUnavailableFish = b);
 
         public static void DrawFishTimerUptimesBox()
-            => DrawCheckbox("Show Uptimes in Fish Timer",
-                "Show the uptimes for restricted fish in the fish timer window.",
+            => DrawCheckbox(Loc.T("Show Uptimes in Fish Timer"),
+                Loc.T("Show the uptimes for restricted fish in the fish timer window."),
                 GatherBuddy.Config.ShowFishTimerUptimes, b => GatherBuddy.Config.ShowFishTimerUptimes = b);
 
         public static void DrawKeepRecordsBox()
-            => DrawCheckbox("Keep Fish Records",
-                "Store Fish Records on your computer. This is necessary for bite timings for the fish timer window.",
+            => DrawCheckbox(Loc.T("Keep Fish Records"),
+                Loc.T("Store Fish Records on your computer. This is necessary for bite timings for the fish timer window."),
                 GatherBuddy.Config.StoreFishRecords, b => GatherBuddy.Config.StoreFishRecords = b);
 
         public static void DrawShowLocalTimeInRecordsBox()
-            => DrawCheckbox("Use Local Time in Records",
-                "When displaying timestamps in the Fish Records Tab, use local time instead of Unix time.",
+            => DrawCheckbox(Loc.T("Use Local Time in Records"),
+                Loc.T("When displaying timestamps in the Fish Records Tab, use local time instead of Unix time."),
                 GatherBuddy.Config.UseUnixTimeFishRecords, b => GatherBuddy.Config.UseUnixTimeFishRecords = b);
         
         public static void DrawFishTimerScale()
         {
             var value = GatherBuddy.Config.FishTimerScale / 1000f;
             ImGui.SetNextItemWidth(SetInputWidth);
-            var ret = ImGui.DragFloat("Fish Timer Bite Time Scale", ref value, 0.1f, FishRecord.MinBiteTime / 500f,
+            var ret = ImGui.DragFloat(Loc.T("Fish Timer Bite Time Scale"), ref value, 0.1f, FishRecord.MinBiteTime / 500f,
                 FishRecord.MaxBiteTime / 1000f,
-                "%2.3f Seconds");
+                Loc.T("%2.3f Seconds"));
 
-            ImGuiUtil.HoverTooltip("The fishing timer window bite times are scaled to this value.\n"
-              + "If your bite time exceeds the value, the progress bar and bite windows will not be displayed.\n"
-              + "You should probably keep this as high as your highest bite window and as low as possible. About 40 seconds is usually enough.");
+            ImGuiUtil.HoverTooltip(Loc.T("The fishing timer window bite times are scaled to this value.\n")
+              + Loc.T("If your bite time exceeds the value, the progress bar and bite windows will not be displayed.\n")
+              + Loc.T("You should probably keep this as high as your highest bite window and as low as possible. About 40 seconds is usually enough."));
 
             if (!ret)
                 return;
@@ -598,9 +598,9 @@ public partial class Interface
         {
             int value = GatherBuddy.Config.ShowSecondIntervals;
             ImGui.SetNextItemWidth(SetInputWidth);
-            var ret = ImGui.DragInt("Fish Timer Interval Separators", ref value, 0.01f, 0, 16);
-            ImGuiUtil.HoverTooltip("The fishing timer window can show a number of interval lines and corresponding seconds between 0 and 16.\n"
-              + "Set to 0 to turn this feature off.");
+            var ret = ImGui.DragInt(Loc.T("Fish Timer Interval Separators"), ref value, 0.01f, 0, 16);
+            ImGuiUtil.HoverTooltip(Loc.T("The fishing timer window can show a number of interval lines and corresponding seconds between 0 and 16.\n")
+              + Loc.T("Set to 0 to turn this feature off."));
             if (!ret)
                 return;
 
@@ -616,9 +616,9 @@ public partial class Interface
         {
             var value = GatherBuddy.Config.SecondIntervalsRounding;
             ImGui.SetNextItemWidth(SetInputWidth);
-            var ret = ImGui.DragInt("Fish Timer Interval Rounding", ref value, 0.01f, 0, 3);
-            ImGuiUtil.HoverTooltip("Round the displayed second value to this number of digits past the decimal. \n"
-                + "Set to 0 to display only whole numbers.");
+            var ret = ImGui.DragInt(Loc.T("Fish Timer Interval Rounding"), ref value, 0.01f, 0, 3);
+            ImGuiUtil.HoverTooltip(Loc.T("Round the displayed second value to this number of digits past the decimal. \n")
+                + Loc.T("Set to 0 to display only whole numbers."));
             if (!ret)
                 return;
 
@@ -631,77 +631,77 @@ public partial class Interface
         }
 
         public static void DrawHideFishPopupBox()
-            => DrawCheckbox("Hide Catch Popup",
-                "Prevents the popup window that shows you your caught fish and its size, amount and quality from being shown.",
+            => DrawCheckbox(Loc.T("Hide Catch Popup"),
+                Loc.T("Prevents the popup window that shows you your caught fish and its size, amount and quality from being shown."),
                 GatherBuddy.Config.HideFishSizePopup, b => GatherBuddy.Config.HideFishSizePopup = b);
 
         public static void DrawCollectableHintPopupBox()
-            => DrawCheckbox("Show Collectable Hints",
-                "Show if a fish is collectable in the fish timer window.",
+            => DrawCheckbox(Loc.T("Show Collectable Hints"),
+                Loc.T("Show if a fish is collectable in the fish timer window."),
                 GatherBuddy.Config.ShowCollectableHints, b => GatherBuddy.Config.ShowCollectableHints = b);
 
         public static void DrawDoubleHookHintPopupBox()
-            => DrawCheckbox("Show Multi Hook Hints",
-                "Show if a fish can be double or triple hooked in Cosmic Exploration.", // TODO: add ocean fishing when implemented.
+            => DrawCheckbox(Loc.T("Show Multi Hook Hints"),
+                Loc.T("Show if a fish can be double or triple hooked in Cosmic Exploration."), // TODO: add ocean fishing when implemented.
                 GatherBuddy.Config.ShowMultiHookHints, b => GatherBuddy.Config.ShowMultiHookHints = b);
         
         
         // Fish Stats Window
         public static void DrawEnableFishStats()
-            => DrawCheckbox("Enable Fish Stats",
-                "New tab for aggregating and reporting fish stats based on local records. Currently in testing.",
+            => DrawCheckbox(Loc.T("Enable Fish Stats"),
+                Loc.T("New tab for aggregating and reporting fish stats based on local records. Currently in testing."),
                 GatherBuddy.Config.EnableFishStats, b => GatherBuddy.Config.EnableFishStats = b);
         public static void DrawEnableReportTime()  
-            => DrawCheckbox("Copy Time Stats when reporting.",
-                "When copying the report, add min and max times to the report.",
+            => DrawCheckbox(Loc.T("Copy Time Stats when reporting."),
+                Loc.T("When copying the report, add min and max times to the report."),
                 GatherBuddy.Config.EnableReportTime, b => GatherBuddy.Config.EnableReportTime = b);
         public static void DrawEnableReportSize()  
-            => DrawCheckbox("Copy Sizes Stats when reporting.",
-                "When copying the report, add min and max sizes to the report.",
+            => DrawCheckbox(Loc.T("Copy Sizes Stats when reporting."),
+                Loc.T("When copying the report, add min and max sizes to the report."),
                 GatherBuddy.Config.EnableReportSize, b => GatherBuddy.Config.EnableReportSize = b);
         public static void DrawEnableReportMulti() 
-            => DrawCheckbox("Copy Multi Hook Stats when reporting.",
-                "When copying the report, add stats about multi-hook yields to the report.",
+            => DrawCheckbox(Loc.T("Copy Multi Hook Stats when reporting."),
+                Loc.T("When copying the report, add stats about multi-hook yields to the report."),
                 GatherBuddy.Config.EnableReportMulti, b => GatherBuddy.Config.EnableReportMulti = b);
         public static void DrawEnableGraphs()      
-            => DrawCheckbox("Enable Graphs.",
-                "When viewing a fishing spot, enable visualization of fish report data. Extreme Testing!",
+            => DrawCheckbox(Loc.T("Enable Graphs."),
+                Loc.T("When viewing a fishing spot, enable visualization of fish report data. Extreme Testing!"),
                 GatherBuddy.Config.EnableFishStatsGraphs, b => GatherBuddy.Config.EnableFishStatsGraphs = b);
 
         // Spearfishing Helper
         public static void DrawSpearfishHelperBox()
-            => DrawCheckbox("Show Spearfishing Helper",
-                "Toggle whether to show the Spearfishing Helper while spearfishing.",
+            => DrawCheckbox(Loc.T("Show Spearfishing Helper"),
+                Loc.T("Toggle whether to show the Spearfishing Helper while spearfishing."),
                 GatherBuddy.Config.ShowSpearfishHelper, b => GatherBuddy.Config.ShowSpearfishHelper = b);
 
         public static void DrawSpearfishNamesBox()
-            => DrawCheckbox("Show Fish Name Overlay",
-                "Toggle whether to show the identified names of fish in the spearfishing window.",
+            => DrawCheckbox(Loc.T("Show Fish Name Overlay"),
+                Loc.T("Toggle whether to show the identified names of fish in the spearfishing window."),
                 GatherBuddy.Config.ShowSpearfishNames, b => GatherBuddy.Config.ShowSpearfishNames = b);
 
         public static void DrawAvailableSpearfishBox()
-            => DrawCheckbox("Show List of Available Fish",
-                "Toggle whether to show the list of fish available in your current spearfishing spot on the side of the spearfishing window.",
+            => DrawCheckbox(Loc.T("Show List of Available Fish"),
+                Loc.T("Toggle whether to show the list of fish available in your current spearfishing spot on the side of the spearfishing window."),
                 GatherBuddy.Config.ShowAvailableSpearfish, b => GatherBuddy.Config.ShowAvailableSpearfish = b);
 
         public static void DrawSpearfishSpeedBox()
-            => DrawCheckbox("Show Speed of Fish in Overlay",
-                "Toggle whether to show the speed of fish in the spearfishing window in addition to their names.",
+            => DrawCheckbox(Loc.T("Show Speed of Fish in Overlay"),
+                Loc.T("Toggle whether to show the speed of fish in the spearfishing window in addition to their names."),
                 GatherBuddy.Config.ShowSpearfishSpeed, b => GatherBuddy.Config.ShowSpearfishSpeed = b);
 
         public static void DrawSpearfishCenterLineBox()
-            => DrawCheckbox("Show Center Line",
-                "Toggle whether to show a straight line up from the center of the spearfishing gig in the spearfishing window.",
+            => DrawCheckbox(Loc.T("Show Center Line"),
+                Loc.T("Toggle whether to show a straight line up from the center of the spearfishing gig in the spearfishing window."),
                 GatherBuddy.Config.ShowSpearfishCenterLine, b => GatherBuddy.Config.ShowSpearfishCenterLine = b);
 
         public static void DrawSpearfishIconsAsTextBox()
-            => DrawCheckbox("Show Speed and Size as Text",
-                "Toggle whether to show the speed and size of available fish as text instead of icons.",
+            => DrawCheckbox(Loc.T("Show Speed and Size as Text"),
+                Loc.T("Toggle whether to show the speed and size of available fish as text instead of icons."),
                 GatherBuddy.Config.ShowSpearfishListIconsAsText, b => GatherBuddy.Config.ShowSpearfishListIconsAsText = b);
 
         public static void DrawSpearfishFishNameFixed()
-            => DrawCheckbox("Show Fish Names in Fixed Position",
-                "Toggle whether to show the identified names of fish on the moving fish themselves or in a fixed position.",
+            => DrawCheckbox(Loc.T("Show Fish Names in Fixed Position"),
+                Loc.T("Toggle whether to show the identified names of fish on the moving fish themselves or in a fixed position."),
                 GatherBuddy.Config.FixNamesOnPosition, b => GatherBuddy.Config.FixNamesOnPosition = b);
 
         public static void DrawSpearfishFishNamePercentage()
@@ -711,7 +711,7 @@ public partial class Interface
 
             var tmp = (int)GatherBuddy.Config.FixNamesPercentage;
             ImGui.SetNextItemWidth(SetInputWidth);
-            if (!ImGui.DragInt("Fish Name Position Percentage", ref tmp, 0.1f, 0, 100, "%i%%"))
+            if (!ImGui.DragInt(Loc.T("Fish Name Position Percentage"), ref tmp, 0.1f, 0, 100, "%i%%"))
                 return;
 
             tmp = Math.Clamp(tmp, 0, 100);
@@ -724,23 +724,23 @@ public partial class Interface
 
         // Gather Window
         public static void DrawShowGatherWindowBox()
-            => DrawCheckbox("Show Gather Window",
-                "Show a small window with pinned Gatherables and their uptimes.",
+            => DrawCheckbox(Loc.T("Show Gather Window"),
+                Loc.T("Show a small window with pinned Gatherables and their uptimes."),
                 GatherBuddy.Config.ShowGatherWindow, b => GatherBuddy.Config.ShowGatherWindow = b);
 
         public static void DrawGatherWindowAnchorBox()
-            => DrawCheckbox("Anchor Gather Window to Bottom Left",
-                "Lets the Gather Window grow to the top and shrink from the top instead of the bottom.",
+            => DrawCheckbox(Loc.T("Anchor Gather Window to Bottom Left"),
+                Loc.T("Lets the Gather Window grow to the top and shrink from the top instead of the bottom."),
                 GatherBuddy.Config.GatherWindowBottomAnchor, b => GatherBuddy.Config.GatherWindowBottomAnchor = b);
 
         public static void DrawGatherWindowTimersBox()
-            => DrawCheckbox("Show Gather Window Timers",
-                "Show the uptimes for gatherables in the gather window.",
+            => DrawCheckbox(Loc.T("Show Gather Window Timers"),
+                Loc.T("Show the uptimes for gatherables in the gather window."),
                 GatherBuddy.Config.ShowGatherWindowTimers, b => GatherBuddy.Config.ShowGatherWindowTimers = b);
 
         public static void DrawGatherWindowAlarmsBox()
-            => DrawCheckbox("Show Active Alarms in Gather Window",
-                "Additionally show active alarms as a last gather window preset, obeying the regular rules for the window.",
+            => DrawCheckbox(Loc.T("Show Active Alarms in Gather Window"),
+                Loc.T("Additionally show active alarms as a last gather window preset, obeying the regular rules for the window."),
                 GatherBuddy.Config.ShowGatherWindowAlarms, b =>
                 {
                     GatherBuddy.Config.ShowGatherWindowAlarms = b;
@@ -748,56 +748,56 @@ public partial class Interface
                 });
 
         public static void DrawSortGatherWindowBox()
-            => DrawCheckbox("Sort Gather Window by Uptime",
-                "Sort the items selected for the gather window by their uptimes.",
+            => DrawCheckbox(Loc.T("Sort Gather Window by Uptime"),
+                Loc.T("Sort the items selected for the gather window by their uptimes."),
                 GatherBuddy.Config.SortGatherWindowByUptime, b => GatherBuddy.Config.SortGatherWindowByUptime = b);
 
         public static void DrawGatherWindowShowOnlyAvailableBox()
-            => DrawCheckbox("Show Only Available Items",
-                "Show only those items from your gather window setup that are currently available.",
+            => DrawCheckbox(Loc.T("Show Only Available Items"),
+                Loc.T("Show only those items from your gather window setup that are currently available."),
                 GatherBuddy.Config.ShowGatherWindowOnlyAvailable, b => GatherBuddy.Config.ShowGatherWindowOnlyAvailable = b);
 
         public static void DrawHideGatherWindowCompletedItemsBox()
-            => DrawCheckbox("Hide Completed Items",
-                "Hide items that have the required inventory amount present in inventory.",
+            => DrawCheckbox(Loc.T("Hide Completed Items"),
+                Loc.T("Hide items that have the required inventory amount present in inventory."),
                 GatherBuddy.Config.HideGatherWindowCompletedItems, b => GatherBuddy.Config.HideGatherWindowCompletedItems = b);
 
         public static void DrawHideGatherWindowInDutyBox()
-            => DrawCheckbox("Hide Gather Window in Duty",
-                "Hide the gather window when bound by any duty.",
+            => DrawCheckbox(Loc.T("Hide Gather Window in Duty"),
+                Loc.T("Hide the gather window when bound by any duty."),
                 GatherBuddy.Config.HideGatherWindowInDuty, b => GatherBuddy.Config.HideGatherWindowInDuty = b);
 
         public static void DrawGatherWindowHoldKey()
         {
-            DrawCheckbox("Only Show Gather Window if Holding Key",
-                "Only show the gather window if you are holding your selected key.",
+            DrawCheckbox(Loc.T("Only Show Gather Window if Holding Key"),
+                Loc.T("Only show the gather window if you are holding your selected key."),
                 GatherBuddy.Config.OnlyShowGatherWindowHoldingKey, b => GatherBuddy.Config.OnlyShowGatherWindowHoldingKey = b);
 
             if (!GatherBuddy.Config.OnlyShowGatherWindowHoldingKey)
                 return;
 
             ImGui.SetNextItemWidth(SetInputWidth);
-            Widget.KeySelector("Hotkey to Hold", "Set the hotkey to hold to keep the window visible.",
+            Widget.KeySelector(Loc.T("Hotkey to Hold"), Loc.T("Set the hotkey to hold to keep the window visible."),
                 GatherBuddy.Config.GatherWindowHoldKey,
                 k => GatherBuddy.Config.GatherWindowHoldKey = k, Configuration.ValidKeys);
         }
 
         public static void DrawGatherWindowLockBox()
-            => DrawCheckbox("Lock Gather Window Position",
-                "Prevent moving the gather window by dragging it around.",
+            => DrawCheckbox(Loc.T("Lock Gather Window Position"),
+                Loc.T("Prevent moving the gather window by dragging it around."),
                 GatherBuddy.Config.LockGatherWindow, b => GatherBuddy.Config.LockGatherWindow = b);
 
 
         public static void DrawGatherWindowHotkeyInput()
         {
-            if (Widget.ModifiableKeySelector("Hotkey to Open Gather Window", "Set a hotkey to open the Gather Window.", SetInputWidth,
+            if (Widget.ModifiableKeySelector(Loc.T("Hotkey to Open Gather Window"), Loc.T("Set a hotkey to open the Gather Window."), SetInputWidth,
                     GatherBuddy.Config.GatherWindowHotkey, k => GatherBuddy.Config.GatherWindowHotkey = k, Configuration.ValidKeys))
                 GatherBuddy.Config.Save();
         }
 
         public static void DrawMainInterfaceHotkeyInput()
         {
-            if (Widget.ModifiableKeySelector("Hotkey to Open Main Interface", "Set a hotkey to open the main GatherBuddy interface.",
+            if (Widget.ModifiableKeySelector(Loc.T("Hotkey to Open Main Interface"), Loc.T("Set a hotkey to open the main GatherBuddy interface."),
                     SetInputWidth,
                     GatherBuddy.Config.MainInterfaceHotkey, k => GatherBuddy.Config.MainInterfaceHotkey = k, Configuration.ValidKeys))
                 GatherBuddy.Config.Save();
@@ -807,8 +807,8 @@ public partial class Interface
         public static void DrawGatherWindowDeleteModifierInput()
         {
             ImGui.SetNextItemWidth(SetInputWidth);
-            if (Widget.ModifierSelector("Modifier to Delete Items on Right-Click",
-                    "Set the modifier key to be used while right-clicking items in the gather window to delete them.",
+            if (Widget.ModifierSelector(Loc.T("Modifier to Delete Items on Right-Click"),
+                    Loc.T("Set the modifier key to be used while right-clicking items in the gather window to delete them."),
                     GatherBuddy.Config.GatherWindowDeleteModifier, k => GatherBuddy.Config.GatherWindowDeleteModifier = k))
                 GatherBuddy.Config.Save();
         }
@@ -818,18 +818,18 @@ public partial class Interface
         {
             var tmp     = GatherBuddy.Config.AetherytePreference == AetherytePreference.Cost;
             var oldPref = GatherBuddy.Config.AetherytePreference;
-            if (ImGui.RadioButton("Prefer Cheaper Aetherytes", tmp))
+            if (ImGui.RadioButton(Loc.T("Prefer Cheaper Aetherytes"), tmp))
                 GatherBuddy.Config.AetherytePreference = AetherytePreference.Cost;
             var hovered = ImGui.IsItemHovered();
             ImGui.SameLine();
-            if (ImGui.RadioButton("Prefer Less Travel Time", !tmp))
+            if (ImGui.RadioButton(Loc.T("Prefer Less Travel Time"), !tmp))
                 GatherBuddy.Config.AetherytePreference = AetherytePreference.Distance;
             hovered |= ImGui.IsItemHovered();
             if (hovered)
                 ImGui.SetTooltip(
-                    "Specify whether you prefer aetherytes that are closer to your target (less travel time)"
-                  + " or aetherytes that are cheaper to teleport to when scanning through all available nodes for an item."
-                  + " Only matters if the item is not timed and has multiple sources.");
+                    Loc.T("Specify whether you prefer aetherytes that are closer to your target (less travel time)")
+                  + Loc.T(" or aetherytes that are cheaper to teleport to when scanning through all available nodes for an item.")
+                  + Loc.T(" Only matters if the item is not timed and has multiple sources."));
 
             if (oldPref != GatherBuddy.Config.AetherytePreference)
             {
@@ -839,27 +839,27 @@ public partial class Interface
         }
 
         public static void DrawAlarmFormatInput()
-            => DrawFormatInput("Alarm Chat Format",
-                "Keep empty to have no chat output.\nCan replace:\n- {Alarm} with the alarm name in brackets.\n- {Item} with the item link.\n- {Offset} with the alarm offset in seconds.\n- {DurationString} with 'will be up for the next ...' or 'is currently up for ...'.\n- {Location} with the map flag link and location name.",
+            => DrawFormatInput(Loc.T("Alarm Chat Format"),
+                Loc.T("Keep empty to have no chat output.\nCan replace:\n- {Alarm} with the alarm name in brackets.\n- {Item} with the item link.\n- {Offset} with the alarm offset in seconds.\n- {DurationString} with 'will be up for the next ...' or 'is currently up for ...'.\n- {Location} with the map flag link and location name."),
                 GatherBuddy.Config.AlarmFormat, Configuration.DefaultAlarmFormat, s => GatherBuddy.Config.AlarmFormat = s);
 
         public static void DrawIdentifiedGatherableFormatInput()
-            => DrawFormatInput("Identified Gatherable Chat Format",
-                "Keep empty to have no chat output.\nCan replace:\n- {Input} with the entered search text.\n- {Item} with the item link.",
+            => DrawFormatInput(Loc.T("Identified Gatherable Chat Format"),
+                Loc.T("Keep empty to have no chat output.\nCan replace:\n- {Input} with the entered search text.\n- {Item} with the item link."),
                 GatherBuddy.Config.IdentifiedGatherableFormat, Configuration.DefaultIdentifiedGatherableFormat,
                 s => GatherBuddy.Config.IdentifiedGatherableFormat = s);
 
         public static void DrawAlwaysMapsBox()
-            => DrawCheckbox("Always gather maps when available",      "GBR will always grab maps first if it sees one in a node",
+            => DrawCheckbox(Loc.T("Always gather maps when available"),      Loc.T("GBR will always grab maps first if it sees one in a node"),
                 GatherBuddy.Config.AutoGatherConfig.AlwaysGatherMaps, b => GatherBuddy.Config.AutoGatherConfig.AlwaysGatherMaps = b);
 
         public static void DrawUseExistingAutoHookPresetsBox()
         {
-            DrawCheckbox("Use existing AutoHook presets",
-                "Use your own AutoHook presets instead of GBR-generated ones.\n"
-              + "Name your preset using the fish's Item ID (e.g., '46188' for Goldentail).\n"
-              + "Find Fish IDs by hovering over fish in the Fish tab.\n"
-              + "Your presets will never be deleted - only GBR-generated presets are cleaned up.",
+            DrawCheckbox(Loc.T("Use existing AutoHook presets"),
+                Loc.T("Use your own AutoHook presets instead of GBR-generated ones.\n")
+              + Loc.T("Name your preset using the fish's Item ID (e.g., '46188' for Goldentail).\n")
+              + Loc.T("Find Fish IDs by hovering over fish in the Fish tab.\n")
+              + Loc.T("Your presets will never be deleted - only GBR-generated presets are cleaned up."),
                 GatherBuddy.Config.AutoGatherConfig.UseExistingAutoHookPresets,
                 b => GatherBuddy.Config.AutoGatherConfig.UseExistingAutoHookPresets = b);
             ImGui.SameLine();
@@ -868,9 +868,9 @@ public partial class Interface
 
         public static void DrawSurfaceSlapConfig()
         {
-            DrawCheckbox("Enable automatic Surface Slap",
-                "Automatically enable Surface Slap for non-target fish that share the same bite type as your target fish.\n"
-              + "This helps remove unwanted fish to increase catch rates of your target.",
+            DrawCheckbox(Loc.T("Enable automatic Surface Slap"),
+                Loc.T("Automatically enable Surface Slap for non-target fish that share the same bite type as your target fish.\n")
+              + Loc.T("This helps remove unwanted fish to increase catch rates of your target."),
                 GatherBuddy.Config.AutoGatherConfig.EnableSurfaceSlap,
                 b => GatherBuddy.Config.AutoGatherConfig.EnableSurfaceSlap = b);
             
@@ -879,14 +879,14 @@ public partial class Interface
                 ImGui.Indent();
                 
                 var gpAbove = GatherBuddy.Config.AutoGatherConfig.SurfaceSlapGPAbove;
-                if (ImGui.RadioButton("Use Surface Slap when GP is Above", gpAbove))
+                if (ImGui.RadioButton(Loc.T("Use Surface Slap when GP is Above"), gpAbove))
                 {
                     GatherBuddy.Config.AutoGatherConfig.SurfaceSlapGPAbove = true;
                     GatherBuddy.Config.Save();
                 }
                 
                 ImGui.SameLine();
-                if (ImGui.RadioButton("Below", !gpAbove))
+                if (ImGui.RadioButton(Loc.T("Below"), !gpAbove))
                 {
                     GatherBuddy.Config.AutoGatherConfig.SurfaceSlapGPAbove = false;
                     GatherBuddy.Config.Save();
@@ -894,12 +894,12 @@ public partial class Interface
                 
                 var gpThreshold = GatherBuddy.Config.AutoGatherConfig.SurfaceSlapGPThreshold;
                 ImGui.SetNextItemWidth(SetInputWidth);
-                if (ImGui.DragInt("GP Threshold", ref gpThreshold, 1, 0, 10000))
+                if (ImGui.DragInt(Loc.T("GP Threshold"), ref gpThreshold, 1, 0, 10000))
                 {
                     GatherBuddy.Config.AutoGatherConfig.SurfaceSlapGPThreshold = Math.Max(0, gpThreshold);
                     GatherBuddy.Config.Save();
                 }
-                ImGuiUtil.HoverTooltip("Surface Slap will be used when your GP is above/below this threshold.");
+                ImGuiUtil.HoverTooltip(Loc.T("Surface Slap will be used when your GP is above/below this threshold."));
                 
                 ImGui.Unindent();
             }
@@ -907,9 +907,9 @@ public partial class Interface
 
         public static void DrawIdenticalCastConfig()
         {
-            DrawCheckbox("Enable automatic Identical Cast",
-                "Automatically enable Identical Cast for your target fish to increase catch rates.\n"
-              + "Identical Cast improves catch rate when used on the same fishing hole.",
+            DrawCheckbox(Loc.T("Enable automatic Identical Cast"),
+                Loc.T("Automatically enable Identical Cast for your target fish to increase catch rates.\n")
+              + Loc.T("Identical Cast improves catch rate when used on the same fishing hole."),
                 GatherBuddy.Config.AutoGatherConfig.EnableIdenticalCast,
                 b => GatherBuddy.Config.AutoGatherConfig.EnableIdenticalCast = b);
             
@@ -918,14 +918,14 @@ public partial class Interface
                 ImGui.Indent();
                 
                 var gpAbove = GatherBuddy.Config.AutoGatherConfig.IdenticalCastGPAbove;
-                if (ImGui.RadioButton("Use Identical Cast when GP is Above", gpAbove))
+                if (ImGui.RadioButton(Loc.T("Use Identical Cast when GP is Above"), gpAbove))
                 {
                     GatherBuddy.Config.AutoGatherConfig.IdenticalCastGPAbove = true;
                     GatherBuddy.Config.Save();
                 }
                 
                 ImGui.SameLine();
-                if (ImGui.RadioButton("Below##IdenticalCast", !gpAbove))
+                if (ImGui.RadioButton(Loc.T("Below##IdenticalCast"), !gpAbove))
                 {
                     GatherBuddy.Config.AutoGatherConfig.IdenticalCastGPAbove = false;
                     GatherBuddy.Config.Save();
@@ -933,12 +933,12 @@ public partial class Interface
                 
                 var gpThreshold = GatherBuddy.Config.AutoGatherConfig.IdenticalCastGPThreshold;
                 ImGui.SetNextItemWidth(SetInputWidth);
-                if (ImGui.DragInt("GP Threshold##IdenticalCast", ref gpThreshold, 1, 0, 10000))
+                if (ImGui.DragInt(Loc.T("GP Threshold##IdenticalCast"), ref gpThreshold, 1, 0, 10000))
                 {
                     GatherBuddy.Config.AutoGatherConfig.IdenticalCastGPThreshold = Math.Max(0, gpThreshold);
                     GatherBuddy.Config.Save();
                 }
-                ImGuiUtil.HoverTooltip("Identical Cast will be used when your GP is above/below this threshold.");
+                ImGuiUtil.HoverTooltip(Loc.T("Identical Cast will be used when your GP is above/below this threshold."));
                 
                 ImGui.Unindent();
             }
@@ -946,8 +946,8 @@ public partial class Interface
 
         public static void DrawUseHookTimersBox()
         {
-            DrawCheckbox("Use Hook Timers in AutoHook Presets",
-                "Enable bite timer windows in generated AutoHook presets.",
+            DrawCheckbox(Loc.T("Use Hook Timers in AutoHook Presets"),
+                Loc.T("Enable bite timer windows in generated AutoHook presets."),
                 GatherBuddy.Config.AutoGatherConfig.UseHookTimers,
                 b => GatherBuddy.Config.AutoGatherConfig.UseHookTimers = b);
             ImGui.SameLine();
@@ -955,33 +955,33 @@ public partial class Interface
         }
 
         public static void DrawAutoCollectablesFishingBox()
-            => DrawCheckbox("Auto Collectables",
-                "Auto accept/decline collectable fish based on minimum collectability.",
+            => DrawCheckbox(Loc.T("Auto Collectables"),
+                Loc.T("Auto accept/decline collectable fish based on minimum collectability."),
                 GatherBuddy.Config.AutoGatherConfig.AutoCollectablesFishing,
                 b => GatherBuddy.Config.AutoGatherConfig.AutoCollectablesFishing = b);
         
         public static void DrawDiademAutoAetherCannonBox()
-            => DrawCheckbox("Diadem Auto-Aethercannon",
-                "Automatically target and fire aethercannon at nearby enemies when gauge is ready (≥200).\n"
-              + "Only fires while not pathing/navigating. 2-second cooldown between uses.",
+            => DrawCheckbox(Loc.T("Diadem Auto-Aethercannon"),
+                Loc.T("Automatically target and fire aethercannon at nearby enemies when gauge is ready (≥200).\n")
+              + Loc.T("Only fires while not pathing/navigating. 2-second cooldown between uses."),
                 GatherBuddy.Config.AutoGatherConfig.DiademAutoAetherCannon,
                 b => GatherBuddy.Config.AutoGatherConfig.DiademAutoAetherCannon = b);
         
         public static void DrawCollectOnAutogatherDisabledBox()
-            => DrawCheckbox("Turn in collectables when AutoGather stops",
-                "Automatically turn in collectables when AutoGather is disabled",
+            => DrawCheckbox(Loc.T("Turn in collectables when AutoGather stops"),
+                Loc.T("Automatically turn in collectables when AutoGather is disabled"),
                 GatherBuddy.Config.CollectableConfig.CollectOnAutogatherDisabled,
                 b => GatherBuddy.Config.CollectableConfig.CollectOnAutogatherDisabled = b);
         
         public static void DrawEnableAutogatherOnFinishBox()
-            => DrawCheckbox("Re-enable AutoGather after turning in",
-                "Automatically re-enable AutoGather after collectable turn-in completes",
+            => DrawCheckbox(Loc.T("Re-enable AutoGather after turning in"),
+                Loc.T("Automatically re-enable AutoGather after collectable turn-in completes"),
                 GatherBuddy.Config.CollectableConfig.EnableAutogatherOnFinish,
                 b => GatherBuddy.Config.CollectableConfig.EnableAutogatherOnFinish = b);
         
         public static void DrawBuyAfterEachCollectBox()
-            => DrawCheckbox("Buy scrip shop items after each turn-in",
-                "Automatically purchase scrip shop items after turning in collectables",
+            => DrawCheckbox(Loc.T("Buy scrip shop items after each turn-in"),
+                Loc.T("Automatically purchase scrip shop items after turning in collectables"),
                 GatherBuddy.Config.CollectableConfig.BuyAfterEachCollect,
                 b => GatherBuddy.Config.CollectableConfig.BuyAfterEachCollect = b);
         
@@ -990,12 +990,12 @@ public partial class Interface
             var shopItems = ScripShopItemManager.ShopItems;
             var purchaseList = GatherBuddy.Config.CollectableConfig.ScripShopItems;
             
-            ImGui.TextUnformatted("Items in purchase queue:");
+            ImGui.TextUnformatted(Loc.T("Items in purchase queue:"));
             ImGui.Spacing();
             
             if (purchaseList.Count == 0)
             {
-                ImGui.TextDisabled("No items in queue. Add items below.");
+                ImGui.TextDisabled(Loc.T("No items in queue. Add items below."));
             }
             else
             {
@@ -1035,7 +1035,7 @@ public partial class Interface
                     }
                     
                     ImGui.SameLine();
-                    if (ImGui.Button($"Remove##{purchaseItem.Name}"))
+                    if (ImGui.Button(Loc.F("Remove##{0}", purchaseItem.Name)))
                     {
                         toRemove = purchaseItem;
                     }
@@ -1051,15 +1051,15 @@ public partial class Interface
             ImGui.Spacing();
             ImGui.Separator();
             ImGui.Spacing();
-            ImGui.TextUnformatted("Add Item:");
+            ImGui.TextUnformatted(Loc.T("Add Item:"));
             
             if (shopItems.Count() == 0)
             {
-                ImGui.TextDisabled("No scrip shop items available. Data may not be loaded.");
+                ImGui.TextDisabled(Loc.T("No scrip shop items available. Data may not be loaded."));
             }
             else
             {
-                if (ImGui.BeginCombo("###AddScripShopItem", "Select item..."))
+                if (ImGui.BeginCombo("###AddScripShopItem", Loc.T("Select item...")))
                 {
                     ImGui.SetNextItemWidth(SetInputWidth - 20);
                     ImGui.InputTextWithHint("###ScripShopFilter", "Search...", ref _scripShopFilterText, 100);
@@ -1102,15 +1102,15 @@ public partial class Interface
         public static void DrawManualPresetGenerator()
         {
             ImGui.Separator();
-            ImGui.TextUnformatted("Manual Preset Generator");
+            ImGui.TextUnformatted(Loc.T("Manual Preset Generator"));
             ImGui.Spacing();
             
             var availableFish = GatherBuddy.GameData.Fishes.Values.Where(f => !f.IsSpearFish).ToList();
             
-            ImGui.TextUnformatted("Select Target Fish:");
+            ImGui.TextUnformatted(Loc.T("Select Target Fish:"));
             ImGui.SetNextItemWidth(SetInputWidth);
             
-            if (ImGui.BeginCombo("###FishSelector", _selectedFish?.Name[GatherBuddy.Language] ?? "None"))
+            if (ImGui.BeginCombo("###FishSelector", _selectedFish?.Name[GatherBuddy.Language] ?? Loc.T("None")))
             {
                 ImGui.SetNextItemWidth(SetInputWidth - 20);
                 ImGui.InputTextWithHint("###FishFilter", "Search...", ref _fishFilterText, 100);
@@ -1143,13 +1143,13 @@ public partial class Interface
             if (_selectedFish != null)
             {
                 ImGui.Spacing();
-                ImGui.TextUnformatted("Preset Name:");
+                ImGui.TextUnformatted(Loc.T("Preset Name:"));
                 ImGui.SetNextItemWidth(SetInputWidth);
                 ImGui.InputText("###PresetNameInput", ref _presetName, 64);
-                ImGuiUtil.HoverTooltip("The preset name should match the fish's Item ID for GBR to use it automatically.");
+                ImGuiUtil.HoverTooltip(Loc.T("The preset name should match the fish's Item ID for GBR to use it automatically."));
                 
                 ImGui.Spacing();
-                if (ImGui.Button("Generate Preset"))
+                if (ImGui.Button(Loc.T("Generate Preset")))
                 {
                     GenerateManualPreset(_selectedFish, _presetName);
                 }
@@ -1165,11 +1165,11 @@ public partial class Interface
             
             if (success)
             {
-                Svc.Chat.Print($"[GatherBuddy] Generated preset '{presetName}' for {fish.Name[GatherBuddy.Language]}");
+                Svc.Chat.Print(Loc.F("[GatherBuddy] Generated preset '{0}' for {1}", presetName, fish.Name[GatherBuddy.Language]));
             }
             else
             {
-                Svc.Chat.PrintError($"[GatherBuddy] Failed to generate preset for {fish.Name[GatherBuddy.Language]}");
+                Svc.Chat.PrintError(Loc.F("[GatherBuddy] Failed to generate preset for {0}", fish.Name[GatherBuddy.Language]));
             }
         }
     }
@@ -1178,9 +1178,9 @@ public partial class Interface
     private void DrawConfigTab()
     {
         using var id  = ImRaii.PushId("Config");
-        using var tab = ImRaii.TabItem("Config");
-        ImGuiUtil.HoverTooltip("Set up your very own GatherBuddy to your meticulous specifications.\n"
-          + "If you treat him well, he might even become a real boy.");
+        using var tab = ImRaii.TabItem(Loc.T("Config"));
+        ImGuiUtil.HoverTooltip(Loc.T("Set up your very own GatherBuddy to your meticulous specifications.\n")
+          + Loc.T("If you treat him well, he might even become a real boy."));
 
         if (!tab)
             return;
@@ -1189,9 +1189,9 @@ public partial class Interface
         if (!child)
             return;
 
-        if (ImGui.CollapsingHeader("Auto-Gather"))
+        if (ImGui.CollapsingHeader(Loc.T("Auto-Gather")))
         {
-            if (ImGui.TreeNodeEx("General##autoGeneral"))
+            if (ImGui.TreeNodeEx(Loc.T("General##autoGeneral")))
             {
                 AutoGatherUI.DrawMountSelector();
                 ConfigFunctions.DrawMountUpDistance();
@@ -1210,7 +1210,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Fishing"))
+            if (ImGui.TreeNodeEx(Loc.T("Fishing")))
             {
                 ConfigFunctions.DrawUseExistingAutoHookPresetsBox();
                 ConfigFunctions.DrawFishingSpotMinutes();
@@ -1223,7 +1223,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Advanced"))
+            if (ImGui.TreeNodeEx(Loc.T("Advanced")))
             {
                 ConfigFunctions.DrawRepairBox();
                 if (GatherBuddy.Config.AutoGatherConfig.DoRepair)
@@ -1252,7 +1252,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
             
-            if (ImGui.TreeNodeEx("Collectable"))
+            if (ImGui.TreeNodeEx(Loc.T("Collectable")))
             {
                 ConfigFunctions.DrawCollectOnAutogatherDisabledBox();
                 ConfigFunctions.DrawEnableAutogatherOnFinishBox();
@@ -1262,7 +1262,7 @@ public partial class Interface
                 ImGui.Separator();
                 ImGui.Spacing();
                 
-                if (ImGui.CollapsingHeader("Scrip Shop Purchase List"))
+                if (ImGui.CollapsingHeader(Loc.T("Scrip Shop Purchase List")))
                 {
                     ConfigFunctions.DrawScripShopItemManager();
                 }
@@ -1271,9 +1271,9 @@ public partial class Interface
             }
         }
 
-        if (ImGui.CollapsingHeader("General"))
+        if (ImGui.CollapsingHeader(Loc.T("General")))
         {
-            if (ImGui.TreeNodeEx("Gather Command"))
+            if (ImGui.TreeNodeEx(Loc.T("Gather Command")))
             {
                 ConfigFunctions.DrawPreferredJobSelect();
                 ConfigFunctions.DrawGearChangeBox();
@@ -1287,15 +1287,15 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Set Names"))
+            if (ImGui.TreeNodeEx(Loc.T("Set Names")))
             {
-                ConfigFunctions.DrawSetInput("Miner",    GatherBuddy.Config.MinerSetName,    s => GatherBuddy.Config.MinerSetName    = s);
-                ConfigFunctions.DrawSetInput("Botanist", GatherBuddy.Config.BotanistSetName, s => GatherBuddy.Config.BotanistSetName = s);
-                ConfigFunctions.DrawSetInput("Fisher",   GatherBuddy.Config.FisherSetName,   s => GatherBuddy.Config.FisherSetName   = s);
+                ConfigFunctions.DrawSetInput(Loc.T("Miner"),    GatherBuddy.Config.MinerSetName,    s => GatherBuddy.Config.MinerSetName    = s);
+                ConfigFunctions.DrawSetInput(Loc.T("Botanist"), GatherBuddy.Config.BotanistSetName, s => GatherBuddy.Config.BotanistSetName = s);
+                ConfigFunctions.DrawSetInput(Loc.T("Fisher"),   GatherBuddy.Config.FisherSetName,   s => GatherBuddy.Config.FisherSetName   = s);
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Alarms"))
+            if (ImGui.TreeNodeEx(Loc.T("Alarms")))
             {
                 ConfigFunctions.DrawAlarmToggle();
                 ConfigFunctions.DrawAlarmsInDutyToggle();
@@ -1305,7 +1305,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Messages"))
+            if (ImGui.TreeNodeEx(Loc.T("Messages")))
             {
                 ConfigFunctions.DrawPrintTypeSelector();
                 ConfigFunctions.DrawErrorTypeSelector();
@@ -1320,9 +1320,9 @@ public partial class Interface
             ImGui.NewLine();
         }
 
-        if (ImGui.CollapsingHeader("Interface"))
+        if (ImGui.CollapsingHeader(Loc.T("Interface")))
         {
-            if (ImGui.TreeNodeEx("Config Window"))
+            if (ImGui.TreeNodeEx(Loc.T("Config Window")))
             {
                 ConfigFunctions._base = this;
                 ConfigFunctions.DrawOpenOnStartBox();
@@ -1336,7 +1336,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Fish Timer"))
+            if (ImGui.TreeNodeEx(Loc.T("Fish Timer")))
             {
                 ConfigFunctions.DrawKeepRecordsBox();
                 ConfigFunctions.DrawShowLocalTimeInRecordsBox();
@@ -1355,7 +1355,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Fish Stats [Testing]"))
+            if (ImGui.TreeNodeEx(Loc.T("Fish Stats [Testing]")))
             {
                 ConfigFunctions.DrawEnableFishStats();
                 ConfigFunctions.DrawEnableReportTime();
@@ -1365,7 +1365,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Gather Window"))
+            if (ImGui.TreeNodeEx(Loc.T("Gather Window")))
             {
                 ConfigFunctions.DrawShowGatherWindowBox();
                 ConfigFunctions.DrawGatherWindowAnchorBox();
@@ -1382,7 +1382,7 @@ public partial class Interface
                 ImGui.TreePop();
             }
 
-            if (ImGui.TreeNodeEx("Spearfishing Helper"))
+            if (ImGui.TreeNodeEx(Loc.T("Spearfishing Helper")))
             {
                 ConfigFunctions.DrawSpearfishHelperBox();
                 ConfigFunctions.DrawSpearfishNamesBox();
@@ -1398,7 +1398,7 @@ public partial class Interface
             ImGui.NewLine();
         }
 
-        if (ImGui.CollapsingHeader("Colors"))
+        if (ImGui.CollapsingHeader(Loc.T("Colors")))
         {
             foreach (var color in Enum.GetValues<ColorId>())
             {
@@ -1410,16 +1410,16 @@ public partial class Interface
 
             ImGui.NewLine();
 
-            if (Widget.PaletteColorPicker("Names in Chat", Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorNames,
+            if (Widget.PaletteColorPicker(Loc.T("Names in Chat"), Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorNames,
                     Configuration.DefaultSeColorNames, Configuration.ForegroundColors, out var idx))
                 GatherBuddy.Config.SeColorNames = idx;
-            if (Widget.PaletteColorPicker("Commands in Chat", Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorCommands,
+            if (Widget.PaletteColorPicker(Loc.T("Commands in Chat"), Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorCommands,
                     Configuration.DefaultSeColorCommands, Configuration.ForegroundColors, out idx))
                 GatherBuddy.Config.SeColorCommands = idx;
-            if (Widget.PaletteColorPicker("Arguments in Chat", Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorArguments,
+            if (Widget.PaletteColorPicker(Loc.T("Arguments in Chat"), Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorArguments,
                     Configuration.DefaultSeColorArguments, Configuration.ForegroundColors, out idx))
                 GatherBuddy.Config.SeColorArguments = idx;
-            if (Widget.PaletteColorPicker("Alarm Message in Chat", Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorAlarm,
+            if (Widget.PaletteColorPicker(Loc.T("Alarm Message in Chat"), Vector2.One * ImGui.GetFrameHeight(), GatherBuddy.Config.SeColorAlarm,
                     Configuration.DefaultSeColorAlarm, Configuration.ForegroundColors, out idx))
                 GatherBuddy.Config.SeColorAlarm = idx;
 

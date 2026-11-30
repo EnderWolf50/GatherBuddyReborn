@@ -53,19 +53,19 @@ public partial class Interface
             }
         }
 
-        private static readonly ContentIdHeader  _contentIdHeader  = new() { Label = "Content ID" };
-        private static readonly BaitHeader       _baitHeader       = new() { Label = "Bait" };
-        private static readonly SpotHeader       _spotHeader       = new() { Label = "Fishing Spot" };
-        private static readonly CatchHeader      _catchHeader      = new() { Label = "Caught Fish" };
+        private static readonly ContentIdHeader  _contentIdHeader  = new() { Label = Loc.T("Content ID") };
+        private static readonly BaitHeader       _baitHeader       = new() { Label = Loc.T("Bait") };
+        private static readonly SpotHeader       _spotHeader       = new() { Label = Loc.T("Fishing Spot") };
+        private static readonly CatchHeader      _catchHeader      = new() { Label = Loc.T("Caught Fish") };
         private static readonly CastStartHeader  _castStartHeader  = new() { Label = "TimeStamp" };
-        private static readonly BiteTypeHeader   _biteTypeHeader   = new() { Label = "Tug" };
-        private static readonly HookHeader       _hookHeader       = new() { Label = "Hookset" };
-        private static readonly DurationHeader   _durationHeader   = new() { Label = "Bite" };
+        private static readonly BiteTypeHeader   _biteTypeHeader   = new() { Label = Loc.T("Tug") };
+        private static readonly HookHeader       _hookHeader       = new() { Label = Loc.T("Hookset") };
+        private static readonly DurationHeader   _durationHeader   = new() { Label = Loc.T("Bite") };
         private static readonly GatheringHeader  _gatheringHeader  = new() { Label = "Gath." };
         private static readonly PerceptionHeader _perceptionHeader = new() { Label = "Perc." };
-        private static readonly AmountHeader     _amountHeader     = new() { Label = "Amt" };
-        private static readonly SizeHeader       _sizeHeader       = new() { Label = "Ilm" };
-        private static readonly FlagHeader       _flagHeader       = new() { Label = "Flags" };
+        private static readonly AmountHeader     _amountHeader     = new() { Label = Loc.T("Amt") };
+        private static readonly SizeHeader       _sizeHeader       = new() { Label = Loc.T("Ilm") };
+        private static readonly FlagHeader       _flagHeader       = new() { Label = Loc.T("Flags") };
 
         private sealed class GatheringHeader : ColumnString<FishRecord>
         {
@@ -129,9 +129,9 @@ public partial class Interface
             {
                 var tt = string.Empty;
                 if (record.Flags.HasFlag(Effects.Large))
-                    tt = "Large Catch!";
+                    tt = Loc.T("Large Catch!");
                 if (record.Flags.HasFlag(Effects.Collectible))
-                    tt += tt.Length > 0 ? "\nCollectible!" : "Collectible!";
+                    tt += tt.Length > 0 ? Loc.T("\nCollectible!") : Loc.T("Collectible!");
                 using var color = ImRaii.PushColor(ImGuiCol.Text, ColorId.DisabledText.Value(), tt.Length == 0);
                 ImGuiUtil.RightAlign(ToName(record));
                 ImGuiUtil.HoverTooltip(tt);
@@ -142,7 +142,7 @@ public partial class Interface
         private sealed class ContentIdHeader : ColumnString<FishRecord>
         {
             public override string ToName(FishRecord item)
-                => item.Flags.HasFlag(Effects.Legacy) ? "Legacy" : item.ContentIdHash.ToString("X8");
+                => item.Flags.HasFlag(Effects.Legacy) ? Loc.T("Legacy") : item.ContentIdHash.ToString("X8");
 
             public override float Width
                 => 75 * ImGuiHelpers.GlobalScale;
@@ -163,7 +163,7 @@ public partial class Interface
         private sealed class SpotHeader : ColumnString<FishRecord>
         {
             public override string ToName(FishRecord item)
-                => item.FishingSpot?.Name ?? "Unknown";
+                => item.FishingSpot?.Name ?? Loc.T("Unknown");
 
             public override float Width
                 => 200 * ImGuiHelpers.GlobalScale;
@@ -178,7 +178,7 @@ public partial class Interface
             }
 
             public override string ToName(FishRecord record)
-                => record.Catch?.Name[GatherBuddy.Language] ?? "None";
+                => record.Catch?.Name[GatherBuddy.Language] ?? Loc.T("None");
 
             public override float Width
                 => 200 * ImGuiHelpers.GlobalScale;
@@ -188,7 +188,7 @@ public partial class Interface
                 base.DrawColumn(record, idx);
                 if (ImGui.GetIO().KeyCtrl && ImGui.IsItemClicked(ImGuiMouseButton.Right))
                     _deleteIdx = idx;
-                ImGuiUtil.HoverTooltip("Hold Control and right-click to delete...");
+                ImGuiUtil.HoverTooltip(Loc.T("Hold Control and right-click to delete..."));
             }
         }
 
@@ -406,20 +406,20 @@ public partial class Interface
 
             private static readonly string[] _names =
             [
-                "Large Catch",
-                "Collectible",
-                "Patience",
-                "Patience II",
-                "Intuition",
-                "Snagging",
-                "Fish Eyes",
-                "Chum",
-                "Prize Catch",
-                "Identical Cast",
-                "Surface Slap",
-                "Big Game Fishing",
-                "Ambitious Lure",
-                "Modest Lure",
+                Loc.T("Large Catch"),
+                Loc.T("Collectible"),
+                Loc.T("Patience"),
+                Loc.T("Patience II"),
+                Loc.T("Intuition"),
+                Loc.T("Snagging"),
+                Loc.T("Fish Eyes"),
+                Loc.T("Chum"),
+                Loc.T("Prize Catch"),
+                Loc.T("Identical Cast"),
+                Loc.T("Surface Slap"),
+                Loc.T("Big Game Fishing"),
+                Loc.T("Ambitious Lure"),
+                Loc.T("Modest Lure"),
             ];
 
             protected override IReadOnlyList<(ColumnEffects On, ColumnEffects Off)> Values
@@ -536,24 +536,24 @@ public partial class Interface
                 switch (item.Flags.AmbitiousLure())
                 {
                     case 0:
-                        DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218905), false, "Ambitious Lure");
+                        DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218905), false, Loc.T("Ambitious Lure"));
                         ImGui.SameLine();
                         switch (item.Flags.ModestLure())
                         {
-                            case 0: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218909), false, "Modest Lure"); break;
-                            case 1: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218909), true,  "Modest Lure"); break;
-                            case 2: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218910), true,  "Modest Lure"); break;
-                            case 3: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218911), true,  "Modest Lure"); break;
+                            case 0: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218909), false, Loc.T("Modest Lure")); break;
+                            case 1: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218909), true,  Loc.T("Modest Lure")); break;
+                            case 2: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218910), true,  Loc.T("Modest Lure")); break;
+                            case 3: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218911), true,  Loc.T("Modest Lure")); break;
                         }
 
                         return;
-                    case 1: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218905), true, "Ambitious Lure"); break;
-                    case 2: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218906), true, "Ambitious Lure"); break;
-                    case 3: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218907), true, "Ambitious Lure"); break;
+                    case 1: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218905), true, Loc.T("Ambitious Lure")); break;
+                    case 2: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218906), true, Loc.T("Ambitious Lure")); break;
+                    case 3: DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218907), true, Loc.T("Ambitious Lure")); break;
                 }
 
                 ImGui.SameLine();
-                DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218909), false, "Modest Lure");
+                DrawIcon(Icons.DefaultStorage.TextureProvider.GetFromGameIcon(218909), false, Loc.T("Modest Lure"));
             }
         }
 
@@ -619,9 +619,9 @@ public partial class Interface
     private void DrawRecordTab()
     {
         using var id  = ImUtf8.PushId("Fish Records"u8);
-        using var tab = ImUtf8.TabItem("Fish Records"u8);
-        ImUtf8.HoverTooltip("The records of my fishing prowess have been greatly exaggerated.\n"u8
-          + "Find, cleanup and share all data you have collected while fishing."u8);
+        using var tab = ImUtf8.TabItem(Loc.T("Fish Records"));
+        ImUtf8.HoverTooltip(Loc.T("The records of my fishing prowess have been greatly exaggerated.\n")
+          + Loc.T("Find, cleanup and share all data you have collected while fishing."));
         if (!tab)
             return;
 
@@ -634,23 +634,23 @@ public partial class Interface
         else
             ImGuiUtil.DrawTextButton($"{_recordTable.CurrentItems}", textSize, ImGui.GetColorU32(ImGuiCol.Button));
         ImGui.SameLine();
-        if (ImUtf8.Button("Cleanup"u8))
+        if (ImUtf8.Button(Loc.T("Cleanup")))
         {
             _plugin.FishRecorder.RemoveDuplicates();
             _plugin.FishRecorder.RemoveInvalid();
         }
 
-        ImUtf8.HoverTooltip("Delete all entries that were marked as invalid for some reason,\n"u8
-          + "as well as all entries that have a duplicate (with the same content id and timestamp).\n"u8
-          + "Usually, there should be none such entries.\n"u8
-          + "Use at your own risk, no backup will be created automatically."u8);
+        ImUtf8.HoverTooltip(Loc.T("Delete all entries that were marked as invalid for some reason,\n")
+          + Loc.T("as well as all entries that have a duplicate (with the same content id and timestamp).\n")
+          + Loc.T("Usually, there should be none such entries.\n")
+          + Loc.T("Use at your own risk, no backup will be created automatically."));
 
         ImGui.SameLine();
         try
         {
-            if (ImUtf8.Button("Copy to Clipboard"u8))
+            if (ImUtf8.Button(Loc.T("Copy to Clipboard")))
                 ImGui.SetClipboardText(_plugin.FishRecorder.ExportBase64());
-            ImUtf8.HoverTooltip("Export all fish records to your clipboard, to share them with other people. This may be a lot"u8);
+            ImUtf8.HoverTooltip(Loc.T("Export all fish records to your clipboard, to share them with other people. This may be a lot"));
         }
         catch
         {
@@ -660,9 +660,9 @@ public partial class Interface
         ImGui.SameLine();
         try
         {
-            if (ImUtf8.Button("Import from Clipboard"u8))
+            if (ImUtf8.Button(Loc.T("Import from Clipboard")))
                 _plugin.FishRecorder.ImportBase64(ImGui.GetClipboardText());
-            ImUtf8.HoverTooltip("Import a set of fish records shared with you from your clipboard. Should automatically skip duplicates."u8);
+            ImUtf8.HoverTooltip(Loc.T("Import a set of fish records shared with you from your clipboard. Should automatically skip duplicates."));
         }
         catch
         {
@@ -672,13 +672,13 @@ public partial class Interface
         ImGui.SameLine();
         try
         {
-            if (ImUtf8.Button("Export JSON"u8))
+            if (ImUtf8.Button(Loc.T("Export JSON")))
             {
                 ImGui.OpenPopup(RecordTable.FileNamePopup);
                 WriteJson = true;
             }
 
-            ImUtf8.HoverTooltip("Given a path, export all records as a single JSON file."u8);
+            ImUtf8.HoverTooltip(Loc.T("Given a path, export all records as a single JSON file."));
         }
         catch
         {
@@ -688,13 +688,13 @@ public partial class Interface
         ImGui.SameLine();
         try
         {
-            if (ImUtf8.Button("Export TSV"u8))
+            if (ImUtf8.Button(Loc.T("Export TSV")))
             {
                 ImGui.OpenPopup(RecordTable.FileNamePopup);
                 WriteTsv = true;
             }
 
-            ImUtf8.HoverTooltip("Given a path, export all records as a single TSV file."u8);
+            ImUtf8.HoverTooltip(Loc.T("Given a path, export all records as a single TSV file."));
         }
         catch
         {
@@ -704,11 +704,11 @@ public partial class Interface
         ImGui.SameLine();
         try
         {
-            if (ImUtf8.Button("Copy Caught Fish JSON"u8))
+            if (ImUtf8.Button(Loc.T("Copy Caught Fish JSON")))
             {
                 var logFish = GatherBuddy.GameData.Fishes.Values.Where(f => f.InLog && f.FishingSpots.Count > 0).ToArray();
                 var ids     = logFish.Where(f => GatherBuddy.FishLog.IsUnlocked(f)).Select(f => f.ItemId).ToArray();
-                Communicator.PrintClipboardMessage("List of ", $"{ids.Length}/{logFish.Length} caught fish ");
+                Communicator.PrintClipboardMessage(Loc.T("List of "), Loc.F("{0}/{1} caught fish ", ids.Length, logFish.Length));
                 ImGui.SetClipboardText(JsonConvert.SerializeObject(ids, Formatting.Indented));
             }
         }

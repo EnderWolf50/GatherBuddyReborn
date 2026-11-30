@@ -38,11 +38,11 @@ public class GatherGroupManager
     public SeString CreateHelp()
     {
         SeStringBuilder b = new();
-        b.AddText("Please use with ")
+        b.AddText(Loc.T("Please use with "))
             .ColoredText("/gathergroup ",                      GatherBuddy.Config.SeColorCommands)
-            .ColoredText("[Name] ",                            GatherBuddy.Config.SeColorNames)
-            .ColoredText("[optional: Eorzea Minute Offset]\n", GatherBuddy.Config.SeColorArguments)
-            .AddText("Available groups are:\n");
+            .ColoredText(Loc.T("[Name] "),                            GatherBuddy.Config.SeColorNames)
+            .ColoredText(Loc.T("[optional: Eorzea Minute Offset]\n"), GatherBuddy.Config.SeColorArguments)
+            .AddText(Loc.T("Available groups are:\n"));
         foreach (var value in Groups.Values)
         {
             b.ColoredText($"          {value.Name}", GatherBuddy.Config.SeColorNames)
@@ -252,10 +252,10 @@ public class GatherGroupManager
             {
                 Dalamud.Notifications.AddNotification(new Notification()
                 {
-                    Title = "GatherBuddy Error",
+                    Title = Loc.T("GatherBuddy Error"),
                     Content =
-                        "Failed to load some gather groups. See the plugin log for more details. This is not saved, if it keeps happening you need to manually change an Gather Group to cause a save.",
-                    MinimizedText = "Failed to load gather groups.",
+                        Loc.T("Failed to load some gather groups. See the plugin log for more details. This is not saved, if it keeps happening you need to manually change an Gather Group to cause a save."),
+                    MinimizedText = Loc.T("Failed to load gather groups."),
                     Type          = NotificationType.Error,
                 });
             }

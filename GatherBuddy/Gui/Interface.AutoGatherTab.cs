@@ -137,7 +137,7 @@ public partial class Interface
 
     private void DrawAutoGatherListsLine()
     {
-        if (ImGuiUtil.DrawDisabledButton(FontAwesomeIcon.Copy.ToIconString(), IconButtonSize, "Copy current auto-gather list to clipboard.",
+        if (ImGuiUtil.DrawDisabledButton(FontAwesomeIcon.Copy.ToIconString(), IconButtonSize, Loc.T("Copy current auto-gather list to clipboard."),
                 _autoGatherListsCache.Selector.Selected == null, true))
         {
             var list = _autoGatherListsCache.Selector.Selected!;
@@ -145,18 +145,18 @@ public partial class Interface
             {
                 var s = new AutoGatherList.Config(list).ToBase64();
                 ImGui.SetClipboardText(s);
-                Communicator.PrintClipboardMessage("Auto-gather list ", list.Name);
+                Communicator.PrintClipboardMessage(Loc.T("Auto-gather list "), list.Name);
             }
             catch (Exception e)
             {
-                Communicator.PrintClipboardMessage("Auto-gather list ", list.Name, e);
+                Communicator.PrintClipboardMessage(Loc.T("Auto-gather list "), list.Name, e);
             }
         }
 
         if (GatherBuddy.AutoGather.ArtisanExporter.ArtisanAssemblyEnabled)
         {
-            if (ImGuiUtil.DrawDisabledButton("Import From Artisan", Vector2.Zero,
-                    "Import your lists from Artisan into GBR\nBrings up a dropdown to select which list to import.\nA new list will be created in GBR when you click on the name of the list in the dropdown.",
+            if (ImGuiUtil.DrawDisabledButton(Loc.T("Import From Artisan"), Vector2.Zero,
+                    Loc.T("Import your lists from Artisan into GBR\nBrings up a dropdown to select which list to import.\nA new list will be created in GBR when you click on the name of the list in the dropdown."),
                     !GatherBuddy.AutoGather.ArtisanExporter.ArtisanAssemblyEnabled))
             {
                 ImGui.OpenPopup($"artisanImport");
@@ -179,11 +179,11 @@ public partial class Interface
                     {
                         if (ImGui.Selectable($"{kvp.Value}##{kvp.Key}"))
                         {
-                            Communicator.Print($"Importing '{kvp.Value}' from Artisan...");
+                            Communicator.Print(Loc.F("Importing '{0}' from Artisan...", kvp.Value));
                             GatherBuddy.AutoGather.ArtisanExporter.StartArtisanImport(kvp);
                         }
 
-                        ImGuiUtil.HoverTooltip($"{kvp.Value} ({kvp.Key})\n(Click to import to new auto-gather list)");
+                        ImGuiUtil.HoverTooltip(Loc.F("{0} ({1})\n(Click to import to new auto-gather list)", kvp.Value, kvp.Key));
                     }
                 }
 
@@ -192,7 +192,7 @@ public partial class Interface
             }
         }
 
-        if (ImGuiUtil.DrawDisabledButton("Import from TeamCraft", Vector2.Zero, "Populate list from clipboard contents (TeamCraft format)",
+        if (ImGuiUtil.DrawDisabledButton(Loc.T("Import from TeamCraft"), Vector2.Zero, Loc.T("Populate list from clipboard contents (TeamCraft format)"),
                 _autoGatherListsCache.Selector.Selected == null))
         {
             var clipboardText = ImGuiUtil.GetClipboardText();
@@ -250,21 +250,21 @@ public partial class Interface
                 }
                 catch (Exception e)
                 {
-                    Communicator.PrintClipboardMessage("Error importing auto-gather list", e.ToString());
+                    Communicator.PrintClipboardMessage(Loc.T("Error importing auto-gather list"), e.ToString());
                 }
             }
         }
 
         ImGui.SetCursorPosX(ImGui.GetWindowSize().X - 50);
         string agHelpText =
-            "If the config option to sort by location is not selected, items are gathered in order of enabled list, then order of item in list.\n"
-          + "You can drag and draw lists to move them.\n"
-          + "You can drag and draw items in a specific list to move them.\n"
-          + "You can drag and draw an item onto a different list from the selector to add it to that list and remove it from the current.\n"
-          + "In the Gather Window, you can hold Control and Right-Click an item to delete it from the list it comes from.";
+            Loc.T("If the config option to sort by location is not selected, items are gathered in order of enabled list, then order of item in list.\n")
+          + Loc.T("You can drag and draw lists to move them.\n")
+          + Loc.T("You can drag and draw items in a specific list to move them.\n")
+          + Loc.T("You can drag and draw an item onto a different list from the selector to add it to that list and remove it from the current.\n")
+          + Loc.T("In the Gather Window, you can hold Control and Right-Click an item to delete it from the list it comes from.");
 
         ImGuiEx.InfoMarker(agHelpText,                    null, FontAwesomeIcon.InfoCircle.ToIconString(), false);
-        ImGuiEx.InfoMarker("Auto-Gather Support Discord", null, FontAwesomeIcon.Comments.ToIconString(),   false);
+        ImGuiEx.InfoMarker(Loc.T("Auto-Gather Support Discord"), null, FontAwesomeIcon.Comments.ToIconString(),   false);
         if (ImGuiEx.HoveredAndClicked())
         {
             GenericHelpers.ShellStart("https://discord.gg/p54TZMPnC9");
@@ -281,17 +281,17 @@ public partial class Interface
             _plugin.AutoGatherListsManager.ChangeDescription(list, newDesc);
 
         var tmp = list.Enabled;
-        if (ImGui.Checkbox("Enabled##list", ref tmp) && tmp != list.Enabled)
+        if (ImGui.Checkbox(Loc.T("Enabled##list"), ref tmp) && tmp != list.Enabled)
             _plugin.AutoGatherListsManager.ToggleList(list);
 
         ImGui.SameLine();
-        ImGuiUtil.Checkbox("Fallback##list",
-            "Items from fallback lists won't be auto-gathered.\n"
-          + "But if a node doesn't contain any items from regular lists or if you gathered enough of them,\n"
-          + "items from fallback lists would be gathered instead if they could be found in that node.",
+        ImGuiUtil.Checkbox(Loc.T("Fallback##list"),
+            Loc.T("Items from fallback lists won't be auto-gathered.\n")
+          + Loc.T("But if a node doesn't contain any items from regular lists or if you gathered enough of them,\n")
+          + Loc.T("items from fallback lists would be gathered instead if they could be found in that node."),
             list.Fallback, (v) => _plugin.AutoGatherListsManager.SetFallback(list, v));
 
-        ImGui.Text($"{list.Items.Count} Items in List");
+        ImGui.Text(Loc.F("{0} Items in List", list.Items.Count));
         ImGui.NewLine();
         ImGui.SetCursorPosX(ImGui.GetCursorPosX() - ImGui.GetStyle().ItemInnerSpacing.X);
         using var box = ImRaii.ListBox("##gatherWindowList", new Vector2(-1.5f * ImGui.GetStyle().ItemSpacing.X, -1));
@@ -308,7 +308,7 @@ public partial class Interface
             var       item  = list.Items[i];
             using var id    = ImRaii.PushId((int)item.ItemId);
             using var group = ImRaii.Group();
-            if (ImGuiUtil.DrawDisabledButton(FontAwesomeIcon.Trash.ToIconString(), IconButtonSize, "Delete this item from the list", false,
+            if (ImGuiUtil.DrawDisabledButton(FontAwesomeIcon.Trash.ToIconString(), IconButtonSize, Loc.T("Delete this item from the list"), false,
                     true))
                 deleteIndex = i;
             ImGui.SameLine();
@@ -325,7 +325,7 @@ public partial class Interface
             }
 
             ImGui.SameLine();
-            ImGui.Text("Inventory: ");
+            ImGui.Text(Loc.T("Inventory: "));
             var invTotal = item.GetInventoryCount();
             ImGui.SameLine(0f, ImGui.CalcTextSize($"0000 / ").X - ImGui.CalcTextSize($"{invTotal} / ").X);
             ImGui.Text($"{invTotal} / ");
@@ -367,7 +367,7 @@ public partial class Interface
         if (changeIndex >= 0)
             _plugin.AutoGatherListsManager.ChangeItem(list, gatherables[changeItemIndex], changeIndex);
 
-        if (ImGuiUtil.DrawDisabledButton(FontAwesomeIcon.Plus.ToIconString(), IconButtonSize, "Add this item at the end of the list", false,
+        if (ImGuiUtil.DrawDisabledButton(FontAwesomeIcon.Plus.ToIconString(), IconButtonSize, Loc.T("Add this item at the end of the list"), false,
                 true))
             _plugin.AutoGatherListsManager.AddItem(list, gatherables[_autoGatherListsCache.NewGatherableIdx]);
 
@@ -377,7 +377,7 @@ public partial class Interface
         {
             list.Items.Each(i => _plugin.AutoGatherListsManager.ChangeEnabled(list, i, allEnabled));
         }
-        ImGuiUtil.HoverTooltip((allEnabled ? "Disable" : "Enable" ) + " all items in the list");
+        ImGuiUtil.HoverTooltip((allEnabled ? Loc.T("Disable") : Loc.T("Enable") ) + Loc.T(" all items in the list"));
 
         ImGui.SameLine();
         if (selector.Draw(_autoGatherListsCache.NewGatherableIdx, out var idx))
@@ -390,10 +390,10 @@ public partial class Interface
     private void DrawAutoGatherTab()
     {
         using var id  = ImRaii.PushId("AutoGatherLists");
-        using var tab = ImRaii.TabItem("Auto-Gather");
+        using var tab = ImRaii.TabItem(Loc.T("Auto-Gather"));
 
         ImGuiUtil.HoverTooltip(
-            "You read that right! Auto-gather!");
+            Loc.T("You read that right! Auto-gather!"));
 
         if (!tab)
             return;
@@ -419,7 +419,7 @@ public partial class Interface
 
         ImGui.SameLine();
 
-        ItemDetailsWindow.Draw("List Details", DrawAutoGatherListsLine, () =>
+        ItemDetailsWindow.Draw(Loc.T("List Details"), DrawAutoGatherListsLine, () =>
         {
             if (_autoGatherListsCache.Selector.Selected != null)
                 DrawAutoGatherList(_autoGatherListsCache.Selector.Selected);

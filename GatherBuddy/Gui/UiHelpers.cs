@@ -18,7 +18,7 @@ public partial class Interface
 {
     internal static bool DrawLocationInput(IGatherable item, ILocation? current, out ILocation? ret)
     {
-        const string noPreferred = "No Preferred Location";
+        const string noPreferred = "無偏好地點";
         var          width       = SetInputWidth * 0.85f;
         ret = current;
         if (item.Locations.Count() == 1)
@@ -81,7 +81,7 @@ public partial class Interface
             using var tt = ImRaii.Tooltip();
 
             if (uptimeDependency)
-                ImUtf8.TextFramed("Uptime Dependency"u8, 0xFF202080);
+                ImUtf8.TextFramed(Loc.T("Uptime Dependency"), 0xFF202080);
 
             if (!char.IsLetter(timeString[0]))
                 ImUtf8.Text($"{uptime.Start}\n{uptime.End}\n{uptime.DurationString()}");
@@ -119,7 +119,7 @@ public partial class Interface
 
         ImGuiUtil.HoverTooltip(tooltip);
 
-        if (ImGuiUtil.DrawDisabledButton("Default", Vector2.Zero, defaultValue, defaultValue == oldValue))
+        if (ImGuiUtil.DrawDisabledButton(Loc.T("Default"), Vector2.Zero, defaultValue, defaultValue == oldValue))
         {
             setValue(defaultValue);
             GatherBuddy.Config.Save();
@@ -138,11 +138,11 @@ public partial class Interface
         ImGui.SameLine();
         using var style = ImRaii.PushStyle(ImGuiStyleVar.ItemSpacing, Vector2.Zero);
         ImGui.NewLine();
-        ImUtf8.Text($"{table.CurrentItems} / {table.TotalItems} {name} Visible");
+        ImUtf8.Text(Loc.F("{0} / {1} {2} Visible", table.CurrentItems, table.TotalItems, name));
         if (table.TotalColumns != table.VisibleColumns)
         {
             ImGui.SameLine(0, 50 * ImGuiHelpers.GlobalScale);
-            ImUtf8.Text($"{table.TotalColumns - table.VisibleColumns} Columns Hidden");
+            ImUtf8.Text(Loc.F("{0} Columns Hidden", table.TotalColumns - table.VisibleColumns));
         }
 
         if (typeof(T) == typeof(ExtendedFish))
@@ -150,7 +150,7 @@ public partial class Interface
             if (File.Exists(GatherBuddy.GameData.OverrideFile))
             {
                 ImGui.SameLine(0, 50 * ImGuiHelpers.GlobalScale);
-                if (ImUtf8.SmallButton("Reimport Fish Overrides") && GatherBuddy.GameData.ReimportOverrides())
+                if (ImUtf8.SmallButton(Loc.T("Reimport Fish Overrides")) && GatherBuddy.GameData.ReimportOverrides())
                 {
                     GatherBuddy.UptimeManager.ResetModifiedUptimes();
                     foreach (var fish in ExtendedFishList.Where(f => f.Data.HasOverridenData))
@@ -161,7 +161,7 @@ public partial class Interface
             using (var popup = ImUtf8.PopupContextItem("##Context"u8))
             {
                 if (popup)
-                    if (ImUtf8.MenuItem("Move to Backup"u8))
+                    if (ImUtf8.MenuItem(Loc.T("Move to Backup")))
                         try
                         {
                             File.Move(GatherBuddy.GameData.OverrideFile, Path.ChangeExtension(GatherBuddy.GameData.OverrideFile, ".json.bak"),
@@ -176,7 +176,7 @@ public partial class Interface
             if (GatherBuddy.GameData.OverriddenFish > 0)
             {
                 ImGui.SameLine(0, 50 * ImGuiHelpers.GlobalScale);
-                ImUtf8.Text($"{GatherBuddy.GameData.OverriddenFish} Fish Overridden");
+                ImUtf8.Text(Loc.F("{0} Fish Overridden", GatherBuddy.GameData.OverriddenFish));
             }
         }
     }
@@ -184,7 +184,7 @@ public partial class Interface
     private static void DrawClippy()
     {
         const string popupName = "GatherClippy###ClippyPopup";
-        const string text      = "Can't find something?";
+        const string text      = "找不到東西嗎？";
         if (GatherBuddy.Config.HideClippy)
             return;
 
@@ -207,8 +207,8 @@ public partial class Interface
             GatherBuddy.Config.Save();
         }
 
-        ImGuiUtil.HoverTooltip("Click for some help navigating this table.\n"
-          + "Control + Shift + Right-Click to permanently hide this button.");
+        ImGuiUtil.HoverTooltip(Loc.T("Click for some help navigating this table.\n")
+          + Loc.T("Control + Shift + Right-Click to permanently hide this button."));
 
         color.Pop();
         var windowSize = new Vector2(1024 * ImGuiHelpers.GlobalScale,
@@ -221,27 +221,27 @@ public partial class Interface
             return;
 
         ImGui.BulletText(
-            "You can use text filters like \"Item Name...\" to only show entries that contain the given string. They are case-insensitive and are not stored for your next session.");
+            Loc.T("You can use text filters like \"Item Name...\" to only show entries that contain the given string. They are case-insensitive and are not stored for your next session."));
         ImGui.BulletText(
-            "Text filters also support regular expressions, e.g. \"(blue|green)\" matches all entries that contain either blue or green.");
-        ImGui.BulletText("Button filters like \"Next Uptime\", \"Node Type\" or \"Fish Type\" allow you to filter specific types on click.");
-        ImGui.BulletText("Those filters are stored across sessions. For columns with active filters, the filter buttons are tinted red.");
+            Loc.T("Text filters also support regular expressions, e.g. \"(blue|green)\" matches all entries that contain either blue or green."));
+        ImGui.BulletText(Loc.T("Button filters like \"Next Uptime\", \"Node Type\" or \"Fish Type\" allow you to filter specific types on click."));
+        ImGui.BulletText(Loc.T("Those filters are stored across sessions. For columns with active filters, the filter buttons are tinted red."));
         ImGui.NewLine();
         ImGui.BulletText(
-            "You can click in the blank space of a header to sort the table in this column, ascending or descending. This is signified with a little triangle pointing up or down.");
+            Loc.T("You can click in the blank space of a header to sort the table in this column, ascending or descending. This is signified with a little triangle pointing up or down."));
         ImGui.BulletText(
-            "You can right-click in the blank space of a header to open the table context menu, in which you can hide columns you are not interested in.");
+            Loc.T("You can right-click in the blank space of a header to open the table context menu, in which you can hide columns you are not interested in."));
         ImGui.BulletText(
-            "You can resize text columns by dragging the small separation markers of the column. It highlights the line in blue. Size is stored across sessions.");
+            Loc.T("You can resize text columns by dragging the small separation markers of the column. It highlights the line in blue. Size is stored across sessions."));
         ImGui.BulletText(
-            "You can reorder most columns by left-clicking in the blank space, holding the mouse button and dragging them. Ordering is stored across sessions.");
+            Loc.T("You can reorder most columns by left-clicking in the blank space, holding the mouse button and dragging them. Ordering is stored across sessions."));
         ImGui.NewLine();
         ImGui.BulletText(
-            "You can right-click item names and a few other columns (like bait and fishing spot) to open further context menus with object-specific options.");
-        ImGui.BulletText("You can also re-order the tabs themselves, though that is not stored across sessions.");
+            Loc.T("You can right-click item names and a few other columns (like bait and fishing spot) to open further context menus with object-specific options."));
+        ImGui.BulletText(Loc.T("You can also re-order the tabs themselves, though that is not stored across sessions."));
 
         ImGui.SetCursorPosY(windowSize.Y - ImGui.GetFrameHeight() - ImGui.GetStyle().WindowPadding.Y);
-        if (ImGui.Button("Understood", -Vector2.UnitX))
+        if (ImGui.Button(Loc.T("Understood"), -Vector2.UnitX))
             ImGui.CloseCurrentPopup();
     }
 }

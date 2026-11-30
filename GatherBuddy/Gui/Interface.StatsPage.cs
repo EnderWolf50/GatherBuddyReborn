@@ -50,7 +50,7 @@ public partial class Interface
             var spots = Locations.Values.ToList();
             _fishingSpotCombo = new ClippedSelectableCombo<FishingSpot>(
                 "FishingSpotSelector",
-                "Fishing Spot",
+                Loc.T("Fishing Spot"),
                 500,
                 spots,
                 CosmicHandler
@@ -69,7 +69,7 @@ public partial class Interface
     private void DrawCopier()
     {
         var copyStatsString = GenerateSpotReport();
-        if (ImUtf8.Button($"Copy Fish Stats for {CosmicHandler(_selectedSpot)}"))
+        if (ImUtf8.Button(Loc.F("Copy Fish Stats for {0}", CosmicHandler(_selectedSpot))))
             ImUtf8.SetClipboardText(copyStatsString);
 
         ImUtf8.HoverTooltip(copyStatsString);
@@ -252,25 +252,25 @@ public partial class Interface
 
     private void DrawFishingSpotInfo()
     {
-        ImUtf8.Text($"Coordinates: ({_selectedSpot.IntegralXCoord}, {_selectedSpot.IntegralYCoord})");
-        ImUtf8.Text($"Territory: {_selectedSpot.Territory.Name}");
+        ImUtf8.Text(Loc.F("Coordinates: ({0}, {1})", _selectedSpot.IntegralXCoord, _selectedSpot.IntegralYCoord));
+        ImUtf8.Text(Loc.F("Territory: {0}", _selectedSpot.Territory.Name));
         ImGui.Separator();
 
         if (_selectedSpot.ClosestAetheryte != null)
-            ImUtf8.Text($"Closest Aetheryte: {_selectedSpot.ClosestAetheryte.Name}");
+            ImUtf8.Text(Loc.F("Closest Aetheryte: {0}", _selectedSpot.ClosestAetheryte.Name));
         else
-            ImUtf8.Text("No Aetheryte found nearby.");
+            ImUtf8.Text(Loc.T("No Aetheryte found nearby."));
         ImGui.Separator();
 
         if (_selectedSpot.Items.Any())
         {
-            ImUtf8.Text("Available Fish:");
+            ImUtf8.Text(Loc.T("Available Fish:"));
             foreach (var fish in _selectedSpot.Items)
                 ImUtf8.Text("- " + fish.Name[GatherBuddy.Language]);
         }
         else
         {
-            ImUtf8.Text("No fish available.");
+            ImUtf8.Text(Loc.T("No fish available."));
         }
     }
 
@@ -308,7 +308,7 @@ public partial class Interface
             foreach (var (baitId, entries) in baitGroups)
             {
                 var bait = GatherBuddy.GameData.Bait.GetValueOrDefault(baitId);
-                ImUtf8.BulletText($"Bait: {bait?.Name ?? "Unknown"}");
+                ImUtf8.BulletText(Loc.F("Bait: {0}", bait?.Name ?? Loc.T("Unknown")));
 
                 DrawAmountCaught(entries.Count);
                 DrawCatchPercentage(entries, recordsAtSpot.Count(r => r.BaitId == baitId));
@@ -430,8 +430,8 @@ public partial class Interface
 
         // Titles
         drawList.AddText(new Vector2(cursor.X + leftMargin + chartWidth * 0.5f - 20f, origin.Y + 20f), ImGui.GetColorU32(ImGuiCol.Text),
-            "Size");
-        drawList.AddText(ImGui.GetFont(), ImGui.GetFontSize(), new Vector2(cursor.X + 5f, cursor.Y), ImGui.GetColorU32(ImGuiCol.Text), "Count");
+            Loc.T("Size"));
+        drawList.AddText(ImGui.GetFont(), ImGui.GetFontSize(), new Vector2(cursor.X + 5f, cursor.Y), ImGui.GetColorU32(ImGuiCol.Text), Loc.T("Count"));
 
         // Legend
         var legendX = origin.X + chartWidth + 10f;
@@ -441,9 +441,9 @@ public partial class Interface
             var sizeName =
                 new List<string>
                 {
-                    "Average",
-                    "Large",
-                    "Big Game Fishing",
+                    Loc.T("Average"),
+                    Loc.T("Large"),
+                    Loc.T("Big Game Fishing"),
                 }[i];
             var label = $"{sizeName}";
             drawList.AddRectFilled(new Vector2(legendX, legendY), new Vector2(legendX + textHeight, legendY + textHeight),
@@ -458,13 +458,13 @@ public partial class Interface
 
     private static void DrawAmountCaught(int count)
     {
-        ImUtf8.Text($"Caught: {count} times");
+        ImUtf8.Text(Loc.F("Caught: {0} times", count));
     }
 
     private static void DrawCatchPercentage(List<FishRecord> entries, int baitTotal)
     {
         var percentage = entries.Count / (float)baitTotal * 100f;
-        ImUtf8.Text($"Percent of baited catches: {percentage:F2}");
+        ImUtf8.Text(Loc.F("Percent of baited catches: {0:F2}", percentage));
     }
 
     private static void DrawBiteTimeHistogram(List<FishRecord> entries)
@@ -714,8 +714,8 @@ public partial class Interface
 
         // Titles
         drawList.AddText(new Vector2(cursor.X + leftMargin + chartWidth * 0.5f - 20f, origin.Y + 20f), ImGui.GetColorU32(ImGuiCol.Text),
-            "Bite Time");
-        drawList.AddText(ImGui.GetFont(), ImGui.GetFontSize(), new Vector2(cursor.X + 5f, cursor.Y), ImGui.GetColorU32(ImGuiCol.Text), "Count");
+            Loc.T("Bite Time"));
+        drawList.AddText(ImGui.GetFont(), ImGui.GetFontSize(), new Vector2(cursor.X + 5f, cursor.Y), ImGui.GetColorU32(ImGuiCol.Text), Loc.T("Count"));
 
         // Legend
         var legendX = origin.X + chartWidth + 10f;
@@ -736,7 +736,7 @@ public partial class Interface
             var baitName =
                 new List<string>
                 {
-                    "Chum",
+                    Loc.T("Chum"),
                     "AmbitiousLure1",
                     "AmbitiousLure2",
                     "AmbitiousLure3",
@@ -767,8 +767,8 @@ public partial class Interface
 
         _records = _plugin.FishRecorder.Records;
         using var id  = ImUtf8.PushId("Fishing Spots Stats"u8);
-        using var tab = ImUtf8.TabItem("Fishing Spots Stats"u8);
-        ImUtf8.HoverTooltip("Aggregator of Fish Record data in a presentable format"u8);
+        using var tab = ImUtf8.TabItem(Loc.T("Fishing Spots Stats"));
+        ImUtf8.HoverTooltip(Loc.T("Aggregator of Fish Record data in a presentable format"));
 
         if (!tab)
             return;

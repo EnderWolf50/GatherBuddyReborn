@@ -239,7 +239,7 @@ namespace GatherBuddy.AutoGather
                 var bait = GetCorrectBaitId(target);
                 if (bait == 0)
                 {
-                    Communicator.Print($"No bait found in inventory. Auto-fishing cannot continue.");
+                    Communicator.Print(Loc.F("No bait found in inventory. Auto-fishing cannot continue."));
                     AbortAutoGather();
                     return;
                 }
@@ -255,7 +255,7 @@ namespace GatherBuddy.AutoGather
                             break;
                         case CurrentBait.ChangeBaitReturn.NotInInventory:
                             Communicator.Print(
-                                $"Bait '{target.Fish!.InitialBait.Name}' for fish '{target.Fish!.Name[GatherBuddy.Language]}' not in inventory. Auto-fishing cannot continue.");
+                                Loc.F("Bait '{0}' for fish '{1}' not in inventory. Auto-fishing cannot continue.", target.Fish!.InitialBait.Name, target.Fish!.Name[GatherBuddy.Language]));
                             AbortAutoGather();
                             break;
                         case CurrentBait.ChangeBaitReturn.Success:

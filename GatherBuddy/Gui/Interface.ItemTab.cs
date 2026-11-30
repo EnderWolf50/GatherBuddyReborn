@@ -38,7 +38,7 @@ public partial class Interface
             {
                 _globalScale     = ImGuiHelpers.GlobalScale;
                 _nameColumnWidth = (Items.Max(i => TextWidth(i.Data.Name[GatherBuddy.Language])) + ItemSpacing.X + LineIconSize.X) / Scale;
-                _nextUptimeColumnWidth = Math.Max(TextWidth("99:99 Minutes") / Scale,
+                _nextUptimeColumnWidth = Math.Max(TextWidth(Loc.T("99:99 Minutes")) / Scale,
                     TextWidth(_nextUptimeColumn.Label) / Scale + Table.ArrowWidth);
                 _closestAetheryteColumnWidth = GatherBuddy.GameData.Aetherytes.Values.Max(a => TextWidth(a.Name)) / Scale;
                 _levelColumnWidth = Math.Max(TextWidth("99*****") / Scale,
@@ -57,19 +57,19 @@ public partial class Interface
             }
         }
 
-        private static readonly NameColumn        _nameColumn        = new() { Label = "Item Name..." };
-        private static readonly NextUptimeColumn  _nextUptimeColumn  = new() { Label = "Next Uptime" };
-        private static readonly AetheryteColumn   _aetheryteColumn   = new() { Label = "Aetheryte" };
+        private static readonly NameColumn        _nameColumn        = new() { Label = Loc.T("Item Name...") };
+        private static readonly NextUptimeColumn  _nextUptimeColumn  = new() { Label = Loc.T("Next Uptime") };
+        private static readonly AetheryteColumn   _aetheryteColumn   = new() { Label = Loc.T("Aetheryte") };
         private static readonly LevelColumn       _levelColumn       = new() { Label = "Lvl..." };
-        private static readonly JobColumn         _jobColumn         = new() { Label = "Gathering" };
-        private static readonly TypeColumn        _typeColumn        = new() { Label = "Node Type" };
+        private static readonly JobColumn         _jobColumn         = new() { Label = Loc.T("Gathering") };
+        private static readonly TypeColumn        _typeColumn        = new() { Label = Loc.T("Node Type") };
         private static readonly ExpansionColumn   _expansionColumn   = new() { Label = "Exp." };
-        private static readonly FolkloreColumn    _folkloreColumn    = new() { Label = "Folklore" };
-        private static readonly UptimesColumn     _uptimesColumn     = new() { Label = "Uptimes" };
-        private static readonly BestNodeColumn    _bestNodeColumn    = new() { Label = "Best Node" };
-        private static readonly BestZoneColumn    _bestZoneColumn    = new() { Label = "Best Zone" };
-        private static readonly ItemIdColumn      _itemIdColumn      = new() { Label = "Item Id" };
-        private static readonly GatheringIdColumn _gatheringIdColumn = new() { Label = "G. Id" };
+        private static readonly FolkloreColumn    _folkloreColumn    = new() { Label = Loc.T("Folklore") };
+        private static readonly UptimesColumn     _uptimesColumn     = new() { Label = Loc.T("Uptimes") };
+        private static readonly BestNodeColumn    _bestNodeColumn    = new() { Label = Loc.T("Best Node") };
+        private static readonly BestZoneColumn    _bestZoneColumn    = new() { Label = Loc.T("Best Zone") };
+        private static readonly ItemIdColumn      _itemIdColumn      = new() { Label = Loc.T("Item Id") };
+        private static readonly GatheringIdColumn _gatheringIdColumn = new() { Label = Loc.T("G. Id") };
 
         private class ItemFilterColumn : ColumnFlags<ItemFilter, ExtendedGatherable>
         {
@@ -145,7 +145,7 @@ public partial class Interface
             {
                 Flags |= ImGuiTableColumnFlags.DefaultSort;
                 SetFlags(ItemFilter.Available, ItemFilter.Unavailable);
-                SetNames("Currently Available", "Currently Unavailable");
+                SetNames(Loc.T("Currently Available"), Loc.T("Currently Unavailable"));
             }
 
             public override void DrawColumn(ExtendedGatherable item, int _)
@@ -166,7 +166,7 @@ public partial class Interface
         private sealed class AetheryteColumn : ColumnString<ExtendedGatherable>
         {
             public override string ToName(ExtendedGatherable item)
-                => item.Uptime.Item1.ClosestAetheryte?.Name ?? "None";
+                => item.Uptime.Item1.ClosestAetheryte?.Name ?? Loc.T("None");
 
             public override float Width
                 => _closestAetheryteColumnWidth * ImGuiHelpers.GlobalScale;
@@ -176,7 +176,7 @@ public partial class Interface
                 var aetheryte = item.Uptime.Item1.ClosestAetheryte;
                 if (aetheryte == null)
                 {
-                    ImGui.Text("None");
+                    ImGui.Text(Loc.T("None"));
                     return;
                 }
 
@@ -279,7 +279,7 @@ public partial class Interface
             {
                 SetFlags(ItemFilter.ARealmReborn, ItemFilter.Heavensward, ItemFilter.Stormblood, ItemFilter.Shadowbringers,
                     ItemFilter.Endwalker, ItemFilter.Dawntrail);
-                SetNames("A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail");
+                SetNames(Loc.T("A Realm Reborn"), Loc.T("Heavensward"), Loc.T("Stormblood"), Loc.T("Shadowbringers"), Loc.T("Endwalker"), Loc.T("Dawntrail"));
             }
 
             public override void DrawColumn(ExtendedGatherable item, int _)
@@ -427,15 +427,15 @@ public partial class Interface
     private void DrawItemTab()
     {
         using var id  = ImRaii.PushId("Gatherables");
-        using var tab = ImRaii.TabItem("Gatherables");
-        ImGuiUtil.HoverTooltip("Breaking rocks with a pickaxe or felling trees counts as gathering, why do you ask?\n"
-          + "Find all information about botanist and miner items you could ever need.");
+        using var tab = ImRaii.TabItem(Loc.T("Gatherables"));
+        ImGuiUtil.HoverTooltip(Loc.T("Breaking rocks with a pickaxe or felling trees counts as gathering, why do you ask?\n")
+          + Loc.T("Find all information about botanist and miner items you could ever need."));
         if (!tab)
             return;
 
         _itemTable.ExtraHeight = GatherBuddy.Config.ShowStatusLine ? ImGui.GetTextLineHeight() : 0;
         _itemTable.Draw(ImGui.GetTextLineHeightWithSpacing());
-        DrawStatusLine(_itemTable, "Items");
+        DrawStatusLine(_itemTable, Loc.T("Items"));
         DrawClippy();
     }
 }

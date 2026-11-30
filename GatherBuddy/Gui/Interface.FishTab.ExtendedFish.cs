@@ -148,7 +148,7 @@ public partial class Interface
                 [
                     new BaitOrder
                     {
-                        Name    = string.Intern($"{fish.Size.ToName()} and {fish.Speed.ToName()}"),
+                        Name    = string.Intern(Loc.F("{0} and {1}", fish.Size.ToName(), fish.Speed.ToName())),
                         Fish    = null,
                         Icon    = Icons.FromSize(fish.Size),
                         Bite    = Bites.Unknown,
@@ -254,9 +254,9 @@ public partial class Interface
             var minutes = intuition / RealTime.SecondsPerMinute;
             var seconds = intuition % RealTime.SecondsPerMinute;
             if (seconds == 0)
-                return minutes == 1 ? "Intuition for 1 Minute" : string.Intern($"Intuition for {minutes} Minutes");
+                return minutes == 1 ? Loc.T("Intuition for 1 Minute") : string.Intern(Loc.F("Intuition for {0} Minutes", minutes));
 
-            return string.Intern($"Intuition for {minutes}:{seconds:D2} Minutes");
+            return string.Intern(Loc.F("Intuition for {0}:{1:D2} Minutes", minutes, seconds));
         }
 
         public ExtendedFish(Fish data)
@@ -278,17 +278,17 @@ public partial class Interface
                 Data.FishingSpots.Where(f => f.ClosestAetheryte != null).Select(f => f.ClosestAetheryte!.Name).Distinct());
             if (!Aetherytes.Contains('\n'))
                 Aetherytes = '\0' + Aetherytes;
-            Patch = string.Intern($"Patch {Data.Patch.ToVersionString()}");
-            FishType = Data.OceanFish ? "Ocean Fish" :
-                Data.IsSpearFish      ? "Spearfishing" :
-                Data.IsBigFish        ? "Big Fish" : "Regular Fish";
+            Patch = string.Intern(Loc.F("Patch {0}", Data.Patch.ToVersionString()));
+            FishType = Data.OceanFish ? Loc.T("Ocean Fish") :
+                Data.IsSpearFish      ? Loc.T("Spearfishing") :
+                Data.IsBigFish        ? Loc.T("Big Fish") : Loc.T("Regular Fish");
 
             Time = !Data.FishRestrictions.HasFlag(FishRestrictions.Time)
-                ? "Always Up"
+                ? Loc.T("Always Up")
                 : Data.OceanFish
                     ? PrintOceanTime(Data.OceanTime)
                     : Data.Interval.AlwaysUp()
-                        ? "Unknown Uptime"
+                        ? Loc.T("Unknown Uptime")
                         : string.Intern(Data.Interval.PrintHours());
 
             UptimePercent = SetUptime(Data);
@@ -310,13 +310,13 @@ public partial class Interface
         {
             return time switch
             {
-                OceanTime.Sunset                   => "Sunset",
-                OceanTime.Sunset | OceanTime.Night => "Sunset or Night",
-                OceanTime.Sunset | OceanTime.Day   => "Sunset or Day",
-                OceanTime.Night                    => "Night",
-                OceanTime.Night | OceanTime.Day    => "Day or Night",
-                OceanTime.Day                      => "Day",
-                _                                  => "Unknown Uptime",
+                OceanTime.Sunset                   => Loc.T("Sunset"),
+                OceanTime.Sunset | OceanTime.Night => Loc.T("Sunset or Night"),
+                OceanTime.Sunset | OceanTime.Day   => Loc.T("Sunset or Day"),
+                OceanTime.Night                    => Loc.T("Night"),
+                OceanTime.Night | OceanTime.Day    => Loc.T("Day or Night"),
+                OceanTime.Day                      => Loc.T("Day"),
+                _                                  => Loc.T("Unknown Uptime"),
             };
         }
 
@@ -330,20 +330,20 @@ public partial class Interface
         {
             if (!fish.Data.FishRestrictions.HasFlag(FishRestrictions.Weather))
             {
-                ImUtf8.TextFramed("No Weather Restrictions"u8, ColorId.HeaderWeather.Value());
+                ImUtf8.TextFramed(Loc.T("No Weather Restrictions"), ColorId.HeaderWeather.Value());
                 return;
             }
 
             if (fish.WeatherIcons.Length == 0 && fish.TransitionIcons.Length == 0)
             {
-                ImUtf8.TextFramed("Unknown Weather Restrictions"u8, ColorId.HeaderWeather.Value());
+                ImUtf8.TextFramed(Loc.T("Unknown Weather Restrictions"), ColorId.HeaderWeather.Value());
                 return;
             }
 
             using var style = ImRaii.PushStyle(ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemSpacing / 2);
             if (fish.TransitionIcons.Length > 0)
             {
-                AlignTextToSize(fish.TransitionIcons.Length > 1 ? "Requires one of" : "Requires", weatherIconSize);
+                AlignTextToSize(fish.TransitionIcons.Length > 1 ? Loc.T("Requires one of") : Loc.T("Requires"), weatherIconSize);
                 style.Push(ImGuiStyleVar.ItemSpacing, Vector2.One * ImGuiHelpers.GlobalScale);
                 foreach (var w in fish.TransitionIcons)
                 {
@@ -357,11 +357,11 @@ public partial class Interface
                 style.Pop();
 
                 ImGui.SameLine();
-                AlignTextToSize(fish.WeatherIcons.Length > 1 ? "followed by one of" : "followed by", weatherIconSize);
+                AlignTextToSize(fish.WeatherIcons.Length > 1 ? Loc.T("followed by one of") : Loc.T("followed by"), weatherIconSize);
                 if (fish.WeatherIcons.Length == 0)
                 {
                     ImGui.SameLine();
-                    AlignTextToSize(" Anything", weatherIconSize);
+                    AlignTextToSize(Loc.T(" Anything"), weatherIconSize);
                 }
                 else
                 {
@@ -378,7 +378,7 @@ public partial class Interface
             }
             else if (fish.WeatherIcons.Length > 0)
             {
-                AlignTextToSize(fish.WeatherIcons.Length > 1 ? "Requires one of" : "Requires", weatherIconSize);
+                AlignTextToSize(fish.WeatherIcons.Length > 1 ? Loc.T("Requires one of") : Loc.T("Requires"), weatherIconSize);
                 style.Push(ImGuiStyleVar.ItemSpacing, Vector2.One * ImGuiHelpers.GlobalScale);
                 foreach (var w in fish.WeatherIcons)
                 {
@@ -395,7 +395,7 @@ public partial class Interface
         {
             if (fish.Bait.Length == 0)
             {
-                ImUtf8.TextFramed("Unknown Catch Method"u8, 0xFF0000A0);
+                ImUtf8.TextFramed(Loc.T("Unknown Catch Method"), 0xFF0000A0);
                 return;
             }
 
@@ -535,7 +535,7 @@ public partial class Interface
         private static void PrintPoints(ExtendedFish fish)
         {
             if (fish.Data.Points > 0)
-                ImUtf8.TextFramed($"Worth {fish.Data.Points} Points", 0xFF006400);
+                ImUtf8.TextFramed(Loc.F("Worth {0} Points", fish.Data.Points), 0xFF006400);
         }
 
         public void SetTooltip(Territory territory, Vector2 iconSize, Vector2 smallIconSize, Vector2 weatherIconSize, bool printName,
@@ -545,7 +545,7 @@ public partial class Interface
             using var style   = ImRaii.PushStyle(ImGuiStyleVar.ItemSpacing, ImGui.GetStyle().ItemSpacing * new Vector2(1f, 1.5f));
             if (printName)
                 PrintName(this);
-            ImUtf8.TextFramed($"Item ID: {Data.ItemId}", 0xFF808080);
+            ImUtf8.TextFramed(Loc.F("Item ID: {0}", Data.ItemId), 0xFF808080);
             PrintTime(this);
             PrintWeather(this, weatherIconSize);
             PrintBait(this, territory, iconSize, smallIconSize);

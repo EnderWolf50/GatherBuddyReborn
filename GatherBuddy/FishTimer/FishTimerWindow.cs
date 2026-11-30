@@ -86,14 +86,14 @@ public partial class FishTimerWindow : Window, IDisposable
             ColorId.FishTimerBackground.Value(), Rounding);
         ImGui.GetWindowDrawList().AddRect(_windowPos, _windowPos + _windowSize, ColorId.FishTimerMarkersAll.Value(), Rounding);
         ImGui.SetCursorPosY((_windowSize.Y - 6 * ImGui.GetTextLineHeightWithSpacing()) / 2);
-        DrawCenteredText(_windowSize.X, "FISH");
+        DrawCenteredText(_windowSize.X, Loc.T("FISH"));
         ImGui.SetCursorPosY((_windowSize.Y - 4 * ImGui.GetTextLineHeightWithSpacing()) / 2);
-        DrawCenteredText(_windowSize.X, "TIMER");
-        DrawCenteredText(_windowSize.X, "\nDisable \"Edit Fish Timer\"");
-        DrawCenteredText(_windowSize.X, "in /gatherbuddy -> Config");
-        DrawCenteredText(_windowSize.X, "-> Interface -> Fish Timer Window");
-        DrawCenteredText(_windowSize.X, "to enable actual functionality");
-        DrawCenteredText(_windowSize.X, "and hide this when not fishing.");
+        DrawCenteredText(_windowSize.X, Loc.T("TIMER"));
+        DrawCenteredText(_windowSize.X, Loc.T("\nDisable \"Edit Fish Timer\""));
+        DrawCenteredText(_windowSize.X, Loc.T("in /gatherbuddy -> Config"));
+        DrawCenteredText(_windowSize.X, Loc.T("-> Interface -> Fish Timer Window"));
+        DrawCenteredText(_windowSize.X, Loc.T("to enable actual functionality"));
+        DrawCenteredText(_windowSize.X, Loc.T("and hide this when not fishing."));
     }
 
     private void DrawProgressLine()
@@ -146,7 +146,7 @@ public partial class FishTimerWindow : Window, IDisposable
         {
             case 0: return;
             case -1:
-                const string text = "Elapsed Time";
+                const string text = "經過時間";
                 ImGui.SameLine(_windowSize.X - ImGui.CalcTextSize(text).X - _textMargin);
                 ImGui.Text(text);
                 return;
@@ -177,7 +177,7 @@ public partial class FishTimerWindow : Window, IDisposable
     private string GetSpotText(FishingSpot? spot)
     {
         if (spot == null)
-            return "Unknown";
+            return Loc.T("Unknown");
 
         var name = spot.Name.AsSpan();
         if (name.EndsWith(')'))
@@ -287,7 +287,7 @@ public partial class FishTimerWindow : Window, IDisposable
         _windowSize = new Vector2(ImGui.GetWindowSize().X, _maxListHeight);
         if (GatherBuddy.Config.FishTimerEdit)
         {
-            DrawTextHeader("Bait", "Place", -1);
+            DrawTextHeader(Loc.T("Bait"), Loc.T("Place"), -1);
             DrawEditModeTimer();
         }
         else

@@ -76,7 +76,7 @@ public unsafe partial class AutoGather
 
         if (!GatherBuddy.Config.AutoGatherConfig.DoRepair)
         {
-            Communicator.PrintError("Your gear is almost broken. Repair it before enabling Auto-Gather.");
+            Communicator.PrintError(Loc.T("Your gear is almost broken. Repair it before enabling Auto-Gather."));
             AbortAutoGather("Repairs needed.");
             return true;
         }
@@ -133,7 +133,7 @@ public unsafe partial class AutoGather
 
         if (!GatherBuddy.Config.AutoGatherConfig.DoRepair)
         {
-            Communicator.PrintError("Your gear is almost broken. Repair it before enabling Auto-Gather.");
+            Communicator.PrintError(Loc.T("Your gear is almost broken. Repair it before enabling Auto-Gather."));
             AbortAutoGather("Repairs needed.");
             return true;
         }

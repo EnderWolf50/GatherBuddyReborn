@@ -1,9 +1,9 @@
 name: GatherBuddy Reborn
 author: The Combat Reborn Team
 description: |-
-  Adds commands to simplify gathering by finding nodes and fish and their locations
-  via item name and a UI to keep track of special uptime and weather conditions.
-punchline: Simplify Gathering and Fishing.
+  新增指令，可依道具名稱尋找採集點、魚及其位置以簡化採集，
+  並提供介面追蹤特殊的出現時間與天氣條件。
+punchline: 簡化採集與釣魚。
 repo_url: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn
 DalamudApiLevel: 11
 TestingDalamudApiLevel: 11

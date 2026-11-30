@@ -309,10 +309,10 @@ public partial class AlarmManager : IDisposable
             {
                 Dalamud.Notifications.AddNotification(new Notification()
                 {
-                    Title = "GatherBuddy Error",
+                    Title = Loc.T("GatherBuddy Error"),
                     Content =
-                        "Failed to load some Alarm groups. See the plugin log for more details. This is not saved, if it keeps happening you need to manually change an Alarm Group to cause a save.",
-                    MinimizedText = "Failed to load Alarm groups.",
+                        Loc.T("Failed to load some Alarm groups. See the plugin log for more details. This is not saved, if it keeps happening you need to manually change an Alarm Group to cause a save."),
+                    MinimizedText = Loc.T("Failed to load Alarm groups."),
                     Type          = NotificationType.Error,
                 });
             }

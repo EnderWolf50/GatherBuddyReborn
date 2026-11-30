@@ -107,7 +107,7 @@ public class Executor
             _visitedLocations.Clear();
         _keepVisitedLocations = true;
         if (_item == null)
-            Communicator.Print("No previous gather command registered.");
+            Communicator.Print(Loc.T("No previous gather command registered."));
     }
 
     private void DoIdentify()
@@ -157,7 +157,7 @@ public class Executor
                 var umbralInfo = UmbralNodes.GetUmbralItemInfo(item.ItemId);
                 if (umbralInfo.HasValue)
                 {
-                    Communicator.Print($"Umbral item {item.Name[GatherBuddy.Language]} will be gathered during {umbralInfo.Value.Weather} weather in Diadem.");
+                    Communicator.Print(Loc.F("Umbral item {0} will be gathered during {1} weather in Diadem.", item.Name[GatherBuddy.Language], umbralInfo.Value.Weather));
                     return null; // Return null but don't show "no location" error
                 }
             }
@@ -228,13 +228,13 @@ public class Executor
         };
         if (set == null)
         {
-            Communicator.PrintError("No job type associated with location ", _location.Name, GatherBuddy.Config.SeColorArguments, ".");
+            Communicator.PrintError(Loc.T("No job type associated with location "), _location.Name, GatherBuddy.Config.SeColorArguments, ".");
             return;
         }
 
         if (set.Length == 0)
         {
-            Communicator.PrintError("No gear set for ", _location.GatheringType.ToString(), GatherBuddy.Config.SeColorArguments,
+            Communicator.PrintError(Loc.T("No gear set for "), _location.GatheringType.ToString(), GatherBuddy.Config.SeColorArguments,
                 " configured.");
             return;
         }
@@ -364,15 +364,15 @@ public class Executor
                 return true;
             case GatherBuddy.AutoCommand:
                 GatherBuddy.AutoGather.Enabled = !GatherBuddy.AutoGather.Enabled;
-                Communicator.Print(GatherBuddy.AutoGather.Enabled ? "Auto-gathering enabled." : "Auto-gathering disabled.");
+                Communicator.Print(GatherBuddy.AutoGather.Enabled ? Loc.T("Auto-gathering enabled.") : Loc.T("Auto-gathering disabled."));
                 return true;
             case GatherBuddy.AutoOnCommand:
                 GatherBuddy.AutoGather.Enabled = true;
-                Communicator.Print("Auto-gathering enabled.");
+                Communicator.Print(Loc.T("Auto-gathering enabled."));
                 return true;
             case GatherBuddy.AutoOffCommand:
                 GatherBuddy.AutoGather.Enabled = false;
-                Communicator.Print("Auto-gathering disabled.");
+                Communicator.Print(Loc.T("Auto-gathering disabled."));
                 return true;
             default: return false;
         }
@@ -450,14 +450,14 @@ public class Executor
     {
         if (territory.Aetherytes.Count == 0)
         {
-            Communicator.PrintError(string.Empty, territory.Name, GatherBuddy.Config.SeColorArguments, " has no valid aetheryte.");
+            Communicator.PrintError(string.Empty, territory.Name, GatherBuddy.Config.SeColorArguments, Loc.T(" has no valid aetheryte."));
             return;
         }
 
         var aetheryte = territory.Aetherytes.FirstOrDefault(a => Teleporter.IsAttuned(a.Id));
         if (aetheryte == null)
         {
-            Communicator.PrintError("Not attuned to any aetheryte in ", territory.Name, GatherBuddy.Config.SeColorArguments, ".");
+            Communicator.PrintError(Loc.T("Not attuned to any aetheryte in "), territory.Name, GatherBuddy.Config.SeColorArguments, ".");
             return;
         }
 
