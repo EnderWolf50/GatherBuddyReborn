@@ -910,22 +910,22 @@ fc1a5012e4	GatherBuddy/Config/ColorId.cs	61	translate	P1	Interface Available Ite
 3d1a4b8bbc	GatherBuddy/Config/ColorId.cs	61	translate	P1	Items that are always or currently available.	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	一直或目前可採集的道具。	
 ba9b998357	GatherBuddy/Config/ColorId.cs	62	translate	P1	Interface Upcoming Items	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	介面：即將出現的道具	
 57473b5284	GatherBuddy/Config/ColorId.cs	62	translate	P1	Items that are not currently available.	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	目前無法採集的道具。	
-eae6eeb83c	GatherBuddy/Config/ColorId.cs	63	translate	P1	Interface Dependent Available Fish	!Fish=觀賞魚#Addon:6801:0	介面：有前置條件的可釣魚	
-3015b15164	GatherBuddy/Config/ColorId.cs	63	translate	P1	Fish that are currently available based on their own conditions, but require intuition or mooches that have other requirements.	!Fish=觀賞魚#Addon:6801:0	依自身條件目前可釣，但需要漁師之識或有其他條件的以小釣大的魚。	
+eae6eeb83c	GatherBuddy/Config/ColorId.cs	63	translate	P1	Interface Dependent Available Fish	!Fish=觀賞魚#Addon:6801:0	介面：目前可釣但有前置條件的魚	
+3015b15164	GatherBuddy/Config/ColorId.cs	63	translate	P1	Fish that are currently available based on their own conditions, but require intuition or mooches that have other requirements.	!Fish=觀賞魚#Addon:6801:0	依魚本身的條件，目前可以釣到，但還需取得漁師之識，或用另有取得條件的魚進行以小釣大。	
 b765cda3b4	GatherBuddy/Config/ColorId.cs	64	translate	P1	Interface Dependent Upcoming Fish	!Fish=觀賞魚#Addon:6801:0	介面：有前置條件的即將出現的魚	
-1274084269	GatherBuddy/Config/ColorId.cs	64	translate	P1	Fish that are not currently available based on their own conditions, but also require intuition or mooches that have other requirements.	!Fish=觀賞魚#Addon:6801:0	依自身條件目前不可釣，且還需要漁師之識或有其他條件的以小釣大的魚。	
+1274084269	GatherBuddy/Config/ColorId.cs	64	translate	P1	Fish that are not currently available based on their own conditions, but also require intuition or mooches that have other requirements.	!Fish=觀賞魚#Addon:6801:0	依魚本身的條件，目前還不能釣到，而且還需取得漁師之識，或用另有取得條件的魚進行以小釣大。	
 af4c39a938	GatherBuddy/Config/ColorId.cs	65	translate	P1	Interface Disabled Text		介面：停用文字	
 e127f4b8a4	GatherBuddy/Config/ColorId.cs	65	translate	P1	Text for disabled objects in selectors.		選擇器中停用物件的文字。	
 520d0e82bd	GatherBuddy/Config/ColorId.cs	66	translate	P1	Warning Background	!Background=肖像背景#Addon:14687:0	警告背景	
 3db099a4e3	GatherBuddy/Config/ColorId.cs	66	translate	P1	The background color of warning badges in the user interface.		使用者介面中警告標記的背景顏色。	
 633fbaaa06	GatherBuddy/Config/ColorId.cs	67	translate	P1	Custom Location Data Background	!Custom Location=搜尋區域#Addon:1288:0;!Background=肖像背景#Addon:14687:0	自訂地點資料背景	
 71e2dcebf2	GatherBuddy/Config/ColorId.cs	67	translate	P1	The background of customly set aetherytes or coordinates for specific locations.		為特定地點自訂乙太之光或座標的背景。	
-7137728fc3	GatherBuddy/Config/ColorId.cs	68	translate	P1	Highlight Text		強調文字	
-8451b91498	GatherBuddy/Config/ColorId.cs	68	translate	P1	Color used to highlight text under specific circumstances.		在特定情況下用來強調文字的顏色。	
+7137728fc3	GatherBuddy/Config/ColorId.cs	68	translate	P1	Highlight Text	highlight=標示#glossary	標示文字	
+8451b91498	GatherBuddy/Config/ColorId.cs	68	translate	P1	Color used to highlight text under specific circumstances.	highlight=標示#glossary	在特定情況下用來標示文字的顏色。	
 c5b95dc179	GatherBuddy/Config/ColorId.cs	69	translate	P1	Available Bait	bait=釣餌#glossary	持有的釣餌	
-bf93a9d689	GatherBuddy/Config/ColorId.cs	69	translate	P1	Color used to highlight bait in the fish window if you carry the bait in your inventory.	bait=釣餌#glossary	物品欄中持有該釣餌時，用來強調魚視窗中釣餌的顏色。	
+bf93a9d689	GatherBuddy/Config/ColorId.cs	69	translate	P1	Color used to highlight bait in the fish window if you carry the bait in your inventory.	bait=釣餌#glossary;highlight=標示#glossary	物品欄中持有該釣餌時，用來在魚視窗中標示該釣餌的顏色。	
 c9fba1b634	GatherBuddy/Config/ColorId.cs	70	translate	P1	Custom Fish Data	!Fish=觀賞魚#Addon:6801:0	自訂魚資料	
-465b61a66d	GatherBuddy/Config/ColorId.cs	70	translate	P1	Color used to highlight fish with custom overriden data in the fish table.		用來強調魚表格中有自訂覆寫資料的魚的顏色。	
+465b61a66d	GatherBuddy/Config/ColorId.cs	70	translate	P1	Color used to highlight fish with custom overriden data in the fish table.	highlight=標示#glossary	魚類表格中，用來標示已由自訂資料覆寫的魚種的顏色。	
 3297de1b31	GatherBuddy/Config/ColorId.cs	72	translate	P1	Fish Timer Window Weak Tug	!Fish=觀賞魚#Addon:6801:0;!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0;weak tug=輕竿#glossary	釣魚計時器視窗：輕竿	
 f8ac7d3e29	GatherBuddy/Config/ColorId.cs	72	translate	P1	Fish that bite with a weak tug (!).	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;weak tug=輕竿#glossary	以輕竿（!）咬鉤的魚。	glossary: weak tug=輕竿
 3dd1ef7c90	GatherBuddy/Config/ColorId.cs	73	translate	P1	Fish Timer Window Strong Tug	!Fish=觀賞魚#Addon:6801:0;!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0;strong tug=重竿#glossary	釣魚計時器視窗：重竿	
@@ -948,9 +948,9 @@ a146066b59	GatherBuddy/Config/ColorId.cs	80	translate	P1	Fish that bite with an 
 d8768a4df7	GatherBuddy/Config/ColorId.cs	81	translate	P1	Fish that are currently unavailable due to their conditions.	!Fish=觀賞魚#Addon:6801:0	因條件限制目前無法釣到的魚。	
 899dccf266	GatherBuddy/Config/ColorId.cs	82	translate	P1	Fish Timer Window Progress Bar	!Fish=觀賞魚#Addon:6801:0	釣魚計時器視窗：進度條	
 46dcf151a7	GatherBuddy/Config/ColorId.cs	82	translate	P1	The straight line that indicates current time progress.		表示目前時間進度的直線。	
-97a09bc04c	GatherBuddy/Config/ColorId.cs	83	translate	P1	Fish Timer Window Bite time Highlight Markers (Bait)	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary	釣魚計時器視窗：咬鉤時間標記（釣餌）	
+97a09bc04c	GatherBuddy/Config/ColorId.cs	83	translate	P1	Fish Timer Window Bite time Highlight Markers (Bait)	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary;highlight=標示#glossary	釣魚計時器視窗：咬鉤時間標示線（釣餌）	
 52ac17ee34	GatherBuddy/Config/ColorId.cs	83	translate	P1	The two lines that indicate the beginning and end of the recorded bite window for a specific fish over your current bait.	bite=咬鉤#glossary;bait=釣餌#glossary	表示特定魚在你目前釣餌下所記錄咬鉤時間範圍起點與終點的兩條線。	
-d61e6ce77d	GatherBuddy/Config/ColorId.cs	84	translate	P1	Fish Timer Window Bite time Highlight Markers (Overall)	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary	釣魚計時器視窗：咬鉤時間標記（整體）	
+d61e6ce77d	GatherBuddy/Config/ColorId.cs	84	translate	P1	Fish Timer Window Bite time Highlight Markers (Overall)	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;highlight=標示#glossary	釣魚計時器視窗：咬鉤時間標示線（整體）	
 c46fd77250	GatherBuddy/Config/ColorId.cs	84	translate	P1	The two lines that indicate the beginning and end of the recorded bite window for a specific fish over all baits.	bite=咬鉤#glossary	表示特定魚在所有釣餌下所記錄咬鉤時間範圍起點與終點的兩條線。	
 365c4e7599	GatherBuddy/Config/ColorId.cs	85	translate	P1	Fish Timer Window Text	!Fish=觀賞魚#Addon:6801:0	釣魚計時器視窗：文字	
 96efbdbbc3	GatherBuddy/Config/ColorId.cs	85	translate	P1	Text in the fish timer window.		釣魚計時器視窗中的文字。	
@@ -1155,7 +1155,7 @@ e78d7408b5	GatherBuddy/GatherBuddy.Commands.cs	36	preserve	-	/gatherbuddy
 a684351893	GatherBuddy/GatherBuddy.Commands.cs	44	translate	P0	Use to open the GatherBuddy interface.		用來開啟 GatherBuddy 介面。	
 f09449ee95	GatherBuddy/GatherBuddy.Commands.cs	48	preserve	-	/gather			
 4580558d4d	GatherBuddy/GatherBuddy.Commands.cs	50	translate	P0	Mark the nearest node containing the item supplied, teleport to the nearest aetheryte, equip appropriate gear.\n	!Mark=標記記號#Addon:636:0;node=採集點#glossary	標記含有指定道具的最近採集點，傳送至最近的乙太之光，並換上適合的裝備。\n	
-674e3cd6ab	GatherBuddy/GatherBuddy.Commands.cs	51	translate	P0	You can use 'alarm' to gather the last triggered alarm or 'next' to gather the same item as before, but in the next-best location.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	可用「alarm」採集上一個觸發的鬧鐘，或用「next」在次佳的地點採集與上次相同的道具。	
+674e3cd6ab	GatherBuddy/GatherBuddy.Commands.cs	51	translate	P0	You can use 'alarm' to gather the last triggered alarm or 'next' to gather the same item as before, but in the next-best location.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	可用「alarm」採集上一次觸發鬧鐘所對應的道具或魚，或用「next」在次佳的地點採集與上次相同的道具。	
 d686fd9963	GatherBuddy/GatherBuddy.Commands.cs	55	preserve	-	/gatherbtn			
 123b30e550	GatherBuddy/GatherBuddy.Commands.cs	58	translate	P0	Mark the nearest botanist node containing the item supplied, teleport to the nearest aetheryte, equip appropriate gear.	!Mark=標記記號#Addon:636:0;Botanist=園藝師#Addon:822:0;node=採集點#glossary	標記含有指定道具的最近園藝師採集點，傳送至最近的乙太之光，並換上適合的裝備。	
 707616ce51	GatherBuddy/GatherBuddy.Commands.cs	62	preserve	-	/gathermin			
@@ -1278,7 +1278,7 @@ ae6448aecc	GatherBuddy/Gui/Interface.AlarmTab.cs	135	translate	P1	Sound {0}		音
 e46160696f	GatherBuddy/Gui/Interface.AlarmTab.cs	183	internal-id	-				
 815f322434	GatherBuddy/Gui/Interface.AlarmTab.cs	185	translate	P1	Enable this Alarm.	Alarm=鬧鐘#Addon:11455:0	啟用此鬧鐘。	
 33d0647f24	GatherBuddy/Gui/Interface.AlarmTab.cs	197	internal-id	-				
-1dc8365f49	GatherBuddy/Gui/Interface.AlarmTab.cs	205	translate	P1	Trigger this alarm this many seconds before the item in question is next available.		在該道具下次出現前這麼多秒觸發此鬧鐘。	
+1dc8365f49	GatherBuddy/Gui/Interface.AlarmTab.cs	205	translate	P1	Trigger this alarm this many seconds before the item in question is next available.		設定此鬧鐘在該道具下次出現前幾秒觸發。	
 08c1565e72	GatherBuddy/Gui/Interface.AlarmTab.cs	209	internal-id	-				
 19b38bb64b	GatherBuddy/Gui/Interface.AlarmTab.cs	211	translate	P1	Print a chat message when this alarm is triggered.		觸發此鬧鐘時輸出聊天訊息。	
 3211bd4e36	GatherBuddy/Gui/Interface.AlarmTab.cs	216	internal-id	-				
@@ -1302,11 +1302,11 @@ a8124e300d	GatherBuddy/Gui/Interface.AlarmTab.cs	332	log	-	Could not write Alarm
 0fb26e142b	GatherBuddy/Gui/Interface.AlarmTab.cs	333	translate	P0	Alarm Group 	Alarm=鬧鐘#Addon:11455:0	鬧鐘群組	
 951a2d77d6	GatherBuddy/Gui/Interface.AlarmTab.cs	337	translate	P1	Create Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	建立預設組	
 fbc1daab3a	GatherBuddy/Gui/Interface.AlarmTab.cs	337	translate	P1	Create a new Gather Window Preset from this alarm group.	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	從此鬧鐘群組建立新的採集視窗預設組。	
-8417b8e284	GatherBuddy/Gui/Interface.AlarmTab.cs	346	translate	P1	Use /gather alarm to gather the last item alarm triggered.\n		使用 /gather alarm 採集上一個觸發的道具鬧鐘。\n	
-661923dc54	GatherBuddy/Gui/Interface.AlarmTab.cs	347	translate	P1	Use /gatherfish alarm to gather the last fish alarm triggered.		使用 /gatherfish alarm 採集上一個觸發的魚鬧鐘。	
+8417b8e284	GatherBuddy/Gui/Interface.AlarmTab.cs	346	translate	P1	Use /gather alarm to gather the last item alarm triggered.\n		使用 /gather alarm 採集上一次觸發鬧鐘所對應的道具。\n	
+661923dc54	GatherBuddy/Gui/Interface.AlarmTab.cs	347	translate	P1	Use /gatherfish alarm to gather the last fish alarm triggered.		使用 /gatherfish alarm 捕捉上一次觸發鬧鐘所對應的魚。	
 82268a3d1b	GatherBuddy/Gui/Interface.AlarmTab.cs	352	internal-id	-	Alarms			
 8ee049c960	GatherBuddy/Gui/Interface.AlarmTab.cs	353	translate	P1	Alarms		鬧鐘	
-89161cd63e	GatherBuddy/Gui/Interface.AlarmTab.cs	354	translate	P1	Do you often find yourself late for a very important date with no time to say hello or goodbye?\n		你是不是常常為了一場非常重要的約會而遲到，連打招呼或道別的時間都沒有？\n	
+89161cd63e	GatherBuddy/Gui/Interface.AlarmTab.cs	354	translate	P1	Do you often find yourself late for a very important date with no time to say hello or goodbye?\n		你是不是常常趕不上一場非常重要的約會，連打招呼或道別的時間都沒有？\n	
 c1c89b7b66	GatherBuddy/Gui/Interface.AlarmTab.cs	355	translate	P1	Set up your very own alarm clock. Viera might even be able to wear it around their neck.	Viera=維艾拉族#Race:8:0	設定你專屬的鬧鐘吧。維艾拉族說不定還能把它戴在脖子上。	
 bb2b5479e9	GatherBuddy/Gui/Interface.AlarmTab.cs	362	translate	P1	Alarm Group Details	Alarm=鬧鐘#Addon:11455:0	鬧鐘群組詳細資料	
 358e2f289f	GatherBuddy/Gui/Interface.AutoGatherListSelector.cs	46	internal-id	-	##AutoGatherListsFileSystem			
@@ -1530,7 +1530,7 @@ ea3daef1b8	GatherBuddy/Gui/Interface.ConfigTab.cs	97	preserve	-	Allagan Tools	To
 de49c16b39	GatherBuddy/Gui/Interface.ConfigTab.cs	123	translate	P1	Repair gear when needed	Repair Gear=修理#CustomTalk:720915:64	需要時修理裝備	
 7fe9c47a40	GatherBuddy/Gui/Interface.ConfigTab.cs	123	translate	P1	Repair gear when it is almost broken	Repair Gear=修理#CustomTalk:720915:64	裝備快要損壞時修理	
 74e85f4798	GatherBuddy/Gui/Interface.ConfigTab.cs	130	translate	P1	Repair Threshold	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0	修理門檻	
-e1a574d5eb	GatherBuddy/Gui/Interface.ConfigTab.cs	136	translate	P1	The percentage of durability at which you will repair your gear.		裝備耐久度低於此百分比時修理裝備。	
+e1a574d5eb	GatherBuddy/Gui/Interface.ConfigTab.cs	136	translate	P1	The percentage of durability at which you will repair your gear.		裝備耐久度降至此百分比或以下時，就會修理裝備。	
 d036bcc16f	GatherBuddy/Gui/Interface.ConfigTab.cs	143	translate	P1	Max Fishing Spot Minutes	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	每個釣場最長釣魚分鐘數	
 da0cc621f2	GatherBuddy/Gui/Interface.ConfigTab.cs	149	translate	P1	The maximum number of minutes you will fish at a fishing spot.		在一個釣場最多釣魚的分鐘數。	
 f21b152650	GatherBuddy/Gui/Interface.ConfigTab.cs	154	translate	P1	Wait for AutoRetainer Multi-mode		等待 AutoRetainer 多角色模式	
@@ -1674,19 +1674,19 @@ ab7da5f690	GatherBuddy/Gui/Interface.ConfigTab.cs	660	translate	P1	When copying 
 7ecdebe720	GatherBuddy/Gui/Interface.ConfigTab.cs	663	translate	P1	Copy Multi Hook Stats when reporting.		回報時複製多重提鉤統計。	
 7b8a6fd437	GatherBuddy/Gui/Interface.ConfigTab.cs	664	translate	P1	When copying the report, add stats about multi-hook yields to the report.		複製報告時，在報告中加入多重提鉤收穫數的統計。	
 477092d045	GatherBuddy/Gui/Interface.ConfigTab.cs	667	translate	P1	Enable Graphs.		啟用圖表。	
-dc3412c456	GatherBuddy/Gui/Interface.ConfigTab.cs	668	translate	P1	When viewing a fishing spot, enable visualization of fish report data. Extreme Testing!		檢視釣場時，啟用釣魚報告資料的視覺化。極度測試中！	
+dc3412c456	GatherBuddy/Gui/Interface.ConfigTab.cs	668	translate	P1	When viewing a fishing spot, enable visualization of fish report data. Extreme Testing!		檢視釣場時顯示釣魚報告的圖表。還處於非常早期的測試階段！	
 53d784bbab	GatherBuddy/Gui/Interface.ConfigTab.cs	673	translate	P1	Show Spearfishing Helper	spearfishing=刺魚#glossary	顯示刺魚助手	
 6edc022081	GatherBuddy/Gui/Interface.ConfigTab.cs	674	translate	P1	Toggle whether to show the Spearfishing Helper while spearfishing.	spearfishing=刺魚#glossary	切換刺魚時是否顯示刺魚助手。	
 5feca44117	GatherBuddy/Gui/Interface.ConfigTab.cs	678	translate	P1	Show Fish Name Overlay	!Fish=觀賞魚#Addon:6801:0;overlay=覆蓋層#glossary	顯示魚名覆蓋層	
 fc4cd07295	GatherBuddy/Gui/Interface.ConfigTab.cs	679	translate	P1	Toggle whether to show the identified names of fish in the spearfishing window.	spearfishing=刺魚#glossary	切換是否在刺魚視窗中顯示辨識出的魚名。	
-70930c3345	GatherBuddy/Gui/Interface.ConfigTab.cs	683	translate	P1	Show List of Available Fish	!Fish=觀賞魚#Addon:6801:0	顯示可釣到的魚清單	
-242e142597	GatherBuddy/Gui/Interface.ConfigTab.cs	684	translate	P1	Toggle whether to show the list of fish available in your current spearfishing spot on the side of the spearfishing window.	spearfishing=刺魚#glossary	切換是否在刺魚視窗旁顯示目前刺魚地點可釣到的魚清單。	
+70930c3345	GatherBuddy/Gui/Interface.ConfigTab.cs	683	translate	P1	Show List of Available Fish	!Fish=觀賞魚#Addon:6801:0	顯示可刺到的魚清單	
+242e142597	GatherBuddy/Gui/Interface.ConfigTab.cs	684	translate	P1	Toggle whether to show the list of fish available in your current spearfishing spot on the side of the spearfishing window.	spearfishing=刺魚#glossary	切換是否在刺魚視窗旁顯示目前刺魚地點可刺到的魚清單。	
 cee85afc2c	GatherBuddy/Gui/Interface.ConfigTab.cs	688	translate	P1	Show Speed of Fish in Overlay	!Fish=觀賞魚#Addon:6801:0;overlay=覆蓋層#glossary	在覆蓋層顯示魚的速度	
 376180441f	GatherBuddy/Gui/Interface.ConfigTab.cs	689	translate	P1	Toggle whether to show the speed of fish in the spearfishing window in addition to their names.	spearfishing=刺魚#glossary	切換是否在刺魚視窗中除了魚名外也顯示魚的速度。	
 03e64d4b87	GatherBuddy/Gui/Interface.ConfigTab.cs	693	translate	P1	Show Center Line	Center=中#Addon:14104:0	顯示中心線	
 3eda1ef88a	GatherBuddy/Gui/Interface.ConfigTab.cs	694	translate	P1	Toggle whether to show a straight line up from the center of the spearfishing gig in the spearfishing window.	!Line Up=紛爭前線參戰次數#ContentsNote:35:11;spearfishing gig=魚叉#Item:17726:0;spearfishing=刺魚#glossary	切換是否在刺魚視窗中從魚叉中心往上顯示一條直線。	
 9dcebba89e	GatherBuddy/Gui/Interface.ConfigTab.cs	698	translate	P1	Show Speed and Size as Text		以文字顯示速度與大小	
-5822c88bcc	GatherBuddy/Gui/Interface.ConfigTab.cs	699	translate	P1	Toggle whether to show the speed and size of available fish as text instead of icons.		切換是否以文字而非圖示顯示可釣到的魚的速度與大小。	
+5822c88bcc	GatherBuddy/Gui/Interface.ConfigTab.cs	699	translate	P1	Toggle whether to show the speed and size of available fish as text instead of icons.		切換是否以文字而非圖示顯示可刺到的魚的速度與大小。	
 2f0e2af2cd	GatherBuddy/Gui/Interface.ConfigTab.cs	703	translate	P1	Show Fish Names in Fixed Position	!Fish=觀賞魚#Addon:6801:0;Fixed=固定#Addon:7982:0	在固定位置顯示魚名	
 608f6c431b	GatherBuddy/Gui/Interface.ConfigTab.cs	704	translate	P1	Toggle whether to show the identified names of fish on the moving fish themselves or in a fixed position.		切換辨識出的魚名要顯示在移動中的魚身上，或顯示在固定位置。	
 ad1a9beb19	GatherBuddy/Gui/Interface.ConfigTab.cs	714	translate	P1	Fish Name Position Percentage	!Fish=觀賞魚#Addon:6801:0	魚名位置百分比	
@@ -1719,7 +1719,7 @@ eb4029ed74	GatherBuddy/Gui/Interface.ConfigTab.cs	793	translate	P1	Hotkey to Ope
 9b4d18ff76	GatherBuddy/Gui/Interface.ConfigTab.cs	800	translate	P1	Set a hotkey to open the main GatherBuddy interface.		設定開啟 GatherBuddy 主介面的快捷鍵。	
 720d599de9	GatherBuddy/Gui/Interface.ConfigTab.cs	810	translate	P1	Modifier to Delete Items on Right-Click	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	右鍵刪除道具的修飾鍵	
 c1f723a7ab	GatherBuddy/Gui/Interface.ConfigTab.cs	811	translate	P1	Set the modifier key to be used while right-clicking items in the gather window to delete them.		設定在採集視窗中右鍵點擊道具以刪除時要使用的修飾鍵。	
-df773efe6b	GatherBuddy/Gui/Interface.ConfigTab.cs	821	translate	P1	Prefer Cheaper Aetherytes		偏好較便宜的乙太之光	
+df773efe6b	GatherBuddy/Gui/Interface.ConfigTab.cs	821	translate	P1	Prefer Cheaper Aetherytes		偏好傳送費用較低的乙太之光	
 46ab9db8ed	GatherBuddy/Gui/Interface.ConfigTab.cs	825	translate	P1	Prefer Less Travel Time	!Travel=地圖&移動#MainCommandCategory:4:1	偏好較短的移動時間	
 a65ee192ac	GatherBuddy/Gui/Interface.ConfigTab.cs	830	translate	P1	Specify whether you prefer aetherytes that are closer to your target (less travel time)		指定在掃描道具所有可用採集點時，你偏好離目標較近（移動時間較短）的乙太之光	
 8707f7f234	GatherBuddy/Gui/Interface.ConfigTab.cs	831	translate	P1	 or aetherytes that are cheaper to teleport to when scanning through all available nodes for an item.		，還是傳送費用較便宜的乙太之光。	
@@ -1732,7 +1732,7 @@ b39e5c6114	GatherBuddy/Gui/Interface.ConfigTab.cs	853	translate	P1	Always gather
 4ae36a834d	GatherBuddy/Gui/Interface.ConfigTab.cs	853	translate	P1	GBR will always grab maps first if it sees one in a node	node=採集點#glossary	GBR 在採集點看到地圖時一律優先採集	
 2fc8437fe2	GatherBuddy/Gui/Interface.ConfigTab.cs	858	translate	P1	Use existing AutoHook presets		使用現有的 AutoHook 預設組	
 343e3d854e	GatherBuddy/Gui/Interface.ConfigTab.cs	859	translate	P1	Use your own AutoHook presets instead of GBR-generated ones.\n		使用你自己的 AutoHook 預設組，而非 GBR 產生的預設組。\n	
-fdc1ecfc70	GatherBuddy/Gui/Interface.ConfigTab.cs	860	translate	P1	Name your preset using the fish's Item ID (e.g., '46188' for Goldentail).\n	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0;ID=編號#Addon:1897:0	請用魚的道具編號為預設組命名（例如 Goldentail 用「46188」）。\n	
+fdc1ecfc70	GatherBuddy/Gui/Interface.ConfigTab.cs	860	translate	P1	Name your preset using the fish's Item ID (e.g., '46188' for Goldentail).\n	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0;ID=編號#Addon:1897:0	請用魚的道具編號為預設組命名（例如黃金鰻用「46188」）。\n	
 e693bb27d8	GatherBuddy/Gui/Interface.ConfigTab.cs	861	translate	P1	Find Fish IDs by hovering over fish in the Fish tab.\n	!Fish=觀賞魚#Addon:6801:0	在魚分頁將游標停留在魚上即可查到魚的編號。\n	
 b08aa017f2	GatherBuddy/Gui/Interface.ConfigTab.cs	862	translate	P1	Your presets will never be deleted - only GBR-generated presets are cleaned up.		你的預設組永遠不會被刪除——只會清理 GBR 產生的預設組。	
 233c1e0122	GatherBuddy/Gui/Interface.ConfigTab.cs	866	preserve	-	AutoHook			
@@ -1755,8 +1755,8 @@ c775b8b46c	GatherBuddy/Gui/Interface.ConfigTab.cs	950	translate	P1	Enable bite t
 2074838e8a	GatherBuddy/Gui/Interface.ConfigTab.cs	954	preserve	-	AutoHook			
 63c9935bbf	GatherBuddy/Gui/Interface.ConfigTab.cs	958	translate	P1	Auto Collectables	Collectables=收藏品#Addon:1456:0	自動處理收藏品	
 2cdbf6ad18	GatherBuddy/Gui/Interface.ConfigTab.cs	959	translate	P1	Auto accept/decline collectable fish based on minimum collectability.		依最低收藏價值自動接受或拒絕收藏品魚。	
-1871fb9e20	GatherBuddy/Gui/Interface.ConfigTab.cs	964	translate	P1	Diadem Auto-Aethercannon		雲冠群島自動乙太砲	
-882fc7c763	GatherBuddy/Gui/Interface.ConfigTab.cs	965	translate	P1	Automatically target and fire aethercannon at nearby enemies when gauge is ready (≥200).\n		量表就緒時（≥200）自動瞄準並對附近敵人發射乙太砲。\n	
+1871fb9e20	GatherBuddy/Gui/Interface.ConfigTab.cs	964	translate	P1	Diadem Auto-Aethercannon		雲冠群島自動發射乙太鑽孔機	
+882fc7c763	GatherBuddy/Gui/Interface.ConfigTab.cs	965	translate	P1	Automatically target and fire aethercannon at nearby enemies when gauge is ready (≥200).\n		量表就緒時（≥200）自動瞄準附近敵人並發射乙太鑽孔機。\n	
 af8125c360	GatherBuddy/Gui/Interface.ConfigTab.cs	966	translate	P1	Only fires while not pathing/navigating. 2-second cooldown between uses.		只在未尋路／導航時發射。每次使用間隔 2 秒冷卻。	
 c8370f17a6	GatherBuddy/Gui/Interface.ConfigTab.cs	971	translate	P1	Turn in collectables when AutoGather stops	turn in=遞交#glossary	AutoGather 停止時遞交收藏品	
 946d1a92e8	GatherBuddy/Gui/Interface.ConfigTab.cs	972	translate	P1	Automatically turn in collectables when AutoGather is disabled	turn in=遞交#glossary	AutoGather 停用時自動遞交收藏品	
@@ -2222,7 +2222,7 @@ c494f59d94	GatherBuddy/Gui/Interface.FishTab.cs	59	preserve	-	99999
 be16976847	GatherBuddy/Gui/Interface.FishTab.cs	81	translate	P1	Up%		出現率	
 352857a2d1	GatherBuddy/Gui/Interface.FishTab.cs	82	preserve	-	Bait...			
 43ed638756	GatherBuddy/Gui/Interface.FishTab.cs	83	preserve	-	Aetheryte...			
-26cd6e5193	GatherBuddy/Gui/Interface.FishTab.cs	84	translate	P1	Fish Type	!Fish=觀賞魚#Addon:6801:0	魚種類	
+26cd6e5193	GatherBuddy/Gui/Interface.FishTab.cs	84	translate	P1	Fish Type	!Fish=觀賞魚#Addon:6801:0	魚類型	
 6e12e91e79	GatherBuddy/Gui/Interface.FishTab.cs	85	preserve	-	Coll.			
 93d5c3e755	GatherBuddy/Gui/Interface.FishTab.cs	86	translate	P1	Patch		版本	
 cb244d9454	GatherBuddy/Gui/Interface.FishTab.cs	87	preserve	-	Folklore...			
@@ -2329,18 +2329,18 @@ b8878f27f7	GatherBuddy/Gui/Interface.Header.cs	85	translate	P1	Click to /gather 
 04a9d246eb	GatherBuddy/Gui/Interface.Header.cs	91	preserve	-	{0}###{1}			
 823d41024e	GatherBuddy/Gui/Interface.Header.cs	91	preserve	-	itemAlarm			
 4bc6f885a9	GatherBuddy/Gui/Interface.Header.cs	91	preserve	-	fishAlarm			
-4677fc7322	GatherBuddy/Gui/Interface.Header.cs	93	translate	P1	Click to /gather this alarm.\n{0} - {1}\n{2}\n{3}		點擊以 /gather 此鬧鐘。\n{0} - {1}\n{2}\n{3}	
+4677fc7322	GatherBuddy/Gui/Interface.Header.cs	93	translate	P1	Click to /gather this alarm.\n{0} - {1}\n{2}\n{3}		點擊以使用 /gather 採集此鬧鐘對應的道具。\n{0} - {1}\n{2}\n{3}	
 eecd2d20ee	GatherBuddy/Gui/Interface.Header.cs	93	translate	P1	None		無	
 37b110f3fa	GatherBuddy/Gui/Interface.Header.cs	99	preserve	-	alarm			
 b367aedae8	GatherBuddy/Gui/Interface.Header.cs	101	preserve	-	alarm			
 9049c480f3	GatherBuddy/Gui/Interface.Header.cs	105	translate	P1	No Item Alarm Triggered	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0;Alarm=鬧鐘#Addon:11455:0	尚無觸發的道具鬧鐘	
 657771587a	GatherBuddy/Gui/Interface.Header.cs	108	translate	P1	No Fish Alarm Triggered	!Fish=觀賞魚#Addon:6801:0;Alarm=鬧鐘#Addon:11455:0	尚無觸發的魚鬧鐘	
 0ab923e814	GatherBuddy/Gui/Interface.Header.cs	129	translate	P1	If this does not correspond to your in-game Eorzea Time, verify that your windows system time is accurate.	Eorzea Time=艾奧傑亞時間#Addon:1129:0	若此時間與遊戲內的艾奧傑亞時間不符，請確認你的 Windows 系統時間是否正確。	
-4cd135392d	GatherBuddy/Gui/Interface.Header.cs	130	translate	P1	Next Aldenard Ocean Route: {0}		下一班阿爾德納德出海垂釣航線：{0}	glossary: Aldenard=阿爾德納德
+4cd135392d	GatherBuddy/Gui/Interface.Header.cs	130	translate	P1	Next Aldenard Ocean Route: {0}		下一班阿爾迪納德出海垂釣航線：{0}	glossary: Aldenard=阿爾德納德
 a19efc92f9	GatherBuddy/Gui/Interface.Header.cs	131	translate	P1	Next Othard Ocean Route: {0}	Othard=Othard#Addon:1598:0;Othard=奧薩德#Addon:1599:0	下一班奧薩德出海垂釣航線：{0}	
 1257d594fe	GatherBuddy/Gui/Interface.Header.cs	143	preserve	-	{0} ({1})			
 910f6f260f	GatherBuddy/Gui/Interface.Header.cs	179	translate	P1	  {0:D2}:{1:D2} Min.  		  {0:D2}:{1:D2} 分	
-0862d4e9f4	GatherBuddy/Gui/Interface.Header.cs	185	translate	P1	ET {0:D2}:{1:D2}	ET=艾#Addon:1132:0	艾 {0:D2}:{1:D2}	
+0862d4e9f4	GatherBuddy/Gui/Interface.Header.cs	185	translate	P1	ET {0:D2}:{1:D2}	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:{1:D2}	
 78d720d808	GatherBuddy/Gui/Interface.Header.cs	187	translate	P1	{0:D2}:{1:D2} Min to next hour.		距下個整點 {0:D2}:{1:D2} 分。	
 e27a770077	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	32	preserve	-	\n			
 248b3ba5bc	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	41	translate	P1	Always		一直	
@@ -2452,7 +2452,7 @@ b4477fb400	GatherBuddy/Gui/Interface.RecordTab.cs	60	preserve	-	TimeStamp
 098d73a640	GatherBuddy/Gui/Interface.RecordTab.cs	64	preserve	-	Gath.			
 04e6bb153b	GatherBuddy/Gui/Interface.RecordTab.cs	65	preserve	-	Perc.			
 32e28ad357	GatherBuddy/Gui/Interface.RecordTab.cs	66	translate	P1	Amt		數量	
-bf5ebbef51	GatherBuddy/Gui/Interface.RecordTab.cs	67	translate	P1	Ilm		尺寸	
+bf5ebbef51	GatherBuddy/Gui/Interface.RecordTab.cs	67	translate	P1	Ilm		星寸	
 d88e4fab5e	GatherBuddy/Gui/Interface.RecordTab.cs	68	translate	P1	Flags		旗標	
 9c222708cc	GatherBuddy/Gui/Interface.RecordTab.cs	120	preserve	-	{0:F1}			
 38b423c033	GatherBuddy/Gui/Interface.RecordTab.cs	132	translate	P1	Large Catch!	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0;!Catch=連刺數#Addon:14361:0	大尺寸！	
@@ -2590,7 +2590,7 @@ aabd7aa3af	GatherBuddy/Gui/Interface.StatsPage.cs	391	preserve	-	{0}
 3616f1d375	GatherBuddy/Gui/Interface.StatsPage.cs	411	preserve	-	{0}-{1}			
 100e98db42	GatherBuddy/Gui/Interface.StatsPage.cs	433	translate	P1	Size		尺寸	
 f0edbdc121	GatherBuddy/Gui/Interface.StatsPage.cs	434	translate	P1	Count		數量	
-d40fb2fb48	GatherBuddy/Gui/Interface.StatsPage.cs	444	translate	P1	Average	Average=中型#Addon:3844:0;Average=一般#Addon:12484:0;Average=一般尺寸#Addon:13619:0;Average=普普通通#Addon:15179:0	一般	
+d40fb2fb48	GatherBuddy/Gui/Interface.StatsPage.cs	444	translate	P1	Average	Average=中型#Addon:3844:0;Average=一般#Addon:12484:0;Average=一般尺寸#Addon:13619:0;Average=普普通通#Addon:15179:0	一般尺寸	
 c055843d45	GatherBuddy/Gui/Interface.StatsPage.cs	445	translate	P1	Large	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0	大尺寸	
 1273cd4b5b	GatherBuddy/Gui/Interface.StatsPage.cs	446	translate	P1	Big Game Fishing	!Big=大型#Addon:3845:0;!Fishing=釣魚考察#Addon:2342:0;!Fishing=釣魚#ContentType:34:0	大魚的知識	
 d4ade709a3	GatherBuddy/Gui/Interface.StatsPage.cs	448	preserve	-	{0}			
@@ -2623,7 +2623,7 @@ a65219f090	GatherBuddy/Gui/Interface.WeatherTab.cs	161	preserve	-	{0} ({1})
 bc2a2559de	GatherBuddy/Gui/Interface.WeatherTab.cs	169	internal-id	-	Weather			
 d97d60a3e4	GatherBuddy/Gui/Interface.WeatherTab.cs	170	translate	P1	Weather	Weather=天氣#Addon:8555:0	天氣	
 0cea7a6836	GatherBuddy/Gui/Interface.WeatherTab.cs	171	translate	P1	Yes, 'Gloom' is weather.\n		沒錯，「妖霧」也是天氣。\n	
-b567a8d9da	GatherBuddy/Gui/Interface.WeatherTab.cs	172	translate	P1	See the weather forecast in all zones for the following days, as well as the last one.	Weather Forecast=天氣預報#Addon:8550:0	查看所有區域接下來幾天以及上一次的天氣預報。	
+b567a8d9da	GatherBuddy/Gui/Interface.WeatherTab.cs	172	translate	P1	See the weather forecast in all zones for the following days, as well as the last one.	Weather Forecast=天氣預報#Addon:8550:0	查看所有區域接下來幾天的天氣預報，以及上一個時段的天氣。	
 2fc808528c	GatherBuddy/Gui/Interface.cs	15	preserve	-	GatherBuddy Reborn			
 0d7df1440b	GatherBuddy/Gui/Interface.cs	29	preserve	-	{0} v{1}			
 160e0609f2	GatherBuddy/Gui/Interface.cs	54	internal-id	-	ConfigTabs			
@@ -2647,11 +2647,11 @@ f355b1e2de	GatherBuddy/Gui/UiHelpers.cs	196	internal-id	-
 5912935ba1	GatherBuddy/Gui/UiHelpers.cs	211	translate	P1	Control + Shift + Right-Click to permanently hide this button.	!Control=加工精度#Addon:275:0	Control + Shift + 右鍵點擊可永久隱藏此按鈕。	
 cd5090667b	GatherBuddy/Gui/UiHelpers.cs	224	translate	P1	"You can use text filters like ""Item Name..."" to only show entries that contain the given string. They are case-insensitive and are not stored for your next session."	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;item name=道具名#Addon:3635:0;string=字串#Addon:3632:0	你可以使用像「道具名稱...」這樣的文字篩選，只顯示包含指定字串的項目。不分大小寫，且不會保留到下次使用。	
 d5d7e4b034	GatherBuddy/Gui/UiHelpers.cs	226	translate	P1	"Text filters also support regular expressions, e.g. ""(blue|green)"" matches all entries that contain either blue or green."		文字篩選也支援正規表示式，例如「(blue|green)」會符合所有包含 blue 或 green 的項目。	
-2fa8a9d76e	GatherBuddy/Gui/UiHelpers.cs	227	translate	P1	"Button filters like ""Next Uptime"", ""Node Type"" or ""Fish Type"" allow you to filter specific types on click."	node=採集點#glossary;!Fish=觀賞魚#Addon:6801:0	像「下次出現」、「採集點類型」或「魚種類」這類按鈕篩選，可以點擊篩選特定類型。	
+2fa8a9d76e	GatherBuddy/Gui/UiHelpers.cs	227	translate	P1	"Button filters like ""Next Uptime"", ""Node Type"" or ""Fish Type"" allow you to filter specific types on click."	node=採集點#glossary;!Fish=觀賞魚#Addon:6801:0	像「下次出現」、「採集點類型」或「魚類型」這類篩選按鈕，可以點擊篩選特定類型。	
 0be0f47f2b	GatherBuddy/Gui/UiHelpers.cs	228	translate	P1	Those filters are stored across sessions. For columns with active filters, the filter buttons are tinted red.		這些篩選會跨使用階段保留。有啟用篩選的欄位，其篩選按鈕會染成紅色。	
 dd7bb30763	GatherBuddy/Gui/UiHelpers.cs	231	translate	P1	You can click in the blank space of a header to sort the table in this column, ascending or descending. This is signified with a little triangle pointing up or down.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以點擊標題列的空白處，依此欄遞增或遞減排序表格。會以一個朝上或朝下的小三角形表示。	
 1706e237b6	GatherBuddy/Gui/UiHelpers.cs	233	translate	P1	You can right-click in the blank space of a header to open the table context menu, in which you can hide columns you are not interested in.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以在標題列的空白處按右鍵開啟表格右鍵選單，在其中隱藏你不感興趣的欄位。	
-2ca385d3e9	GatherBuddy/Gui/UiHelpers.cs	235	translate	P1	You can resize text columns by dragging the small separation markers of the column. It highlights the line in blue. Size is stored across sessions.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以拖曳欄位的小分隔標記來調整文字欄寬。該線條會以藍色強調。寬度會跨使用階段保留。	
+2ca385d3e9	GatherBuddy/Gui/UiHelpers.cs	235	translate	P1	You can resize text columns by dragging the small separation markers of the column. It highlights the line in blue. Size is stored across sessions.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以拖曳欄位的小分隔標記來調整文字欄寬。該線條會以藍色標示。寬度會保留到下次使用。	
 b5afab8a67	GatherBuddy/Gui/UiHelpers.cs	237	translate	P1	You can reorder most columns by left-clicking in the blank space, holding the mouse button and dragging them. Ordering is stored across sessions.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以在空白處按住滑鼠左鍵並拖曳，重新排列大部分的欄位。排列順序會跨使用階段保留。	
 6b5661f3b5	GatherBuddy/Gui/UiHelpers.cs	240	translate	P1	You can right-click item names and a few other columns (like bait and fishing spot) to open further context menus with object-specific options.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;bait=釣餌#glossary	你可以在道具名稱與其他少數欄位（例如釣餌與釣場）上按右鍵，開啟含有該物件專屬選項的右鍵選單。	
 58d97fc3b9	GatherBuddy/Gui/UiHelpers.cs	241	translate	P1	You can also re-order the tabs themselves, though that is not stored across sessions.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你也可以重新排列分頁本身，但這不會跨使用階段保留。	
@@ -2683,7 +2683,7 @@ de6b086a14	GatherBuddy/Plugin/Communicator.cs	211	preserve	-	.
 b82782a230	GatherBuddy/Plugin/Communicator.cs	219	preserve	-	alarm			
 cfdce4e586	GatherBuddy/Plugin/Communicator.cs	220	translate	P0	 or 		 或	
 8cd8411fbb	GatherBuddy/Plugin/Communicator.cs	221	preserve	-	next			
-f884598946	GatherBuddy/Plugin/Communicator.cs	222	translate	P0	 for 		 給	
+f884598946	GatherBuddy/Plugin/Communicator.cs	222	translate	P0	 for 		 作為下列指令的參數：	
 35c39e18cc	GatherBuddy/Plugin/Communicator.cs	224	preserve	-	.			
 47f1e3d352	GatherBuddy/Plugin/Communicator.cs	229	translate	P0	Bait 	bait=釣餌#glossary	釣餌	
 4bf40f845c	GatherBuddy/Plugin/Communicator.cs	231	translate	P0	 could not be equipped because you do not carry it.		 無法裝備，因為你沒有攜帶。	
@@ -2719,7 +2719,7 @@ aeee71c0d6	GatherBuddy/Plugin/ContextMenu.cs	103	parser	-	ChatLog
 e7258634a9	GatherBuddy/Plugin/Executor.cs	110	translate	P0	No previous gather command registered.		沒有已登錄的上一個採集指令。	
 4ba9da255b	GatherBuddy/Plugin/Executor.cs	121	parser	-	alarm			
 c2dba7844f	GatherBuddy/Plugin/Executor.cs	124	parser	-	next			
-a5ac63c71a	GatherBuddy/Plugin/Executor.cs	160	translate	P0	Umbral item {0} will be gathered during {1} weather in Diadem.		靈天氣道具 {0} 將在雲冠群島的{1}天氣期間採集。	glossary: umbral=靈 (from Weather:133:1 靈烈火)
+a5ac63c71a	GatherBuddy/Plugin/Executor.cs	160	translate	P0	Umbral item {0} will be gathered during {1} weather in Diadem.		雲冠群島的靈屬性天氣限定道具 {0} 將在{1}出現時採集。	glossary: umbral=靈 (from Weather:133:1 靈烈火)
 cf908d72c6	GatherBuddy/Plugin/Executor.cs	231	translate	P0	No job type associated with location 		沒有與此地點相關的職業類型：	
 bb5118fd12	GatherBuddy/Plugin/Executor.cs	231	preserve	-	.			
 09a958a3f3	GatherBuddy/Plugin/Executor.cs	237	translate	P0	No gear set for 	Gear Set=套裝#Addon:756:0	沒有設定此職業的套裝：	
