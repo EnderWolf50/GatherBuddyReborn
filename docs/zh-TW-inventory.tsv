@@ -2158,7 +2158,7 @@ ed5a1e382e	GatherBuddy/Gui/Interface.DebugTab.cs	937	translate	P2	 collectable;
 a0844e753c	GatherBuddy/Gui/Interface.DebugTab.cs	943	translate	P2	Not ready			
 1895dff9f9	GatherBuddy/Gui/Interface.DebugTab.cs	955	translate	P2	Reflection			
 172187a441	GatherBuddy/Gui/Interface.DebugTab.cs	959	translate	P2	Artisan Assembly Enabled: {0}			
-b858d71c35	GatherBuddy/Gui/Interface.DebugTab.cs	962	translate	P2	Artisan Instance: {0}	instance=分線#glossary		
+b858d71c35	GatherBuddy/Gui/Interface.DebugTab.cs	962	translate	P2	Artisan Instance: {0}			
 92f99966be	GatherBuddy/Gui/Interface.DebugTab.cs	971	translate	P2	Start ID: {0}	ID=編號#Addon:1897:0		
 4a1d7caf41	GatherBuddy/Gui/Interface.DebugTab.cs	972	translate	P2	End ID: {0}	ID=編號#Addon:1897:0		
 3cc65a7d0c	GatherBuddy/Gui/Interface.DebugTab.cs	975	translate	P2	Copy Most Recent Unknown Fish Data	Fish=觀賞魚#Addon:6801:0		
