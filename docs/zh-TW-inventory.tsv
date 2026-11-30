@@ -926,24 +926,24 @@ c5b95dc179	GatherBuddy/Config/ColorId.cs	69	translate	P1	Available Bait	bait=釣
 bf93a9d689	GatherBuddy/Config/ColorId.cs	69	translate	P1	Color used to highlight bait in the fish window if you carry the bait in your inventory.	bait=釣餌#glossary	物品欄中持有該釣餌時，用來強調魚視窗中釣餌的顏色。	
 c9fba1b634	GatherBuddy/Config/ColorId.cs	70	translate	P1	Custom Fish Data	!Fish=觀賞魚#Addon:6801:0	自訂魚資料	
 465b61a66d	GatherBuddy/Config/ColorId.cs	70	translate	P1	Color used to highlight fish with custom overriden data in the fish table.		用來強調魚表格中有自訂覆寫資料的魚的顏色。	
-3297de1b31	GatherBuddy/Config/ColorId.cs	72	translate	P1	Fish Timer Window Weak Tug	!Fish=觀賞魚#Addon:6801:0;!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0	釣魚計時器視窗：輕竿	
-f8ac7d3e29	GatherBuddy/Config/ColorId.cs	72	translate	P1	Fish that bite with a weak tug (!).	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary	以輕竿（!）咬鉤的魚。	glossary: weak tug=輕竿
-3dd1ef7c90	GatherBuddy/Config/ColorId.cs	73	translate	P1	Fish Timer Window Strong Tug	!Fish=觀賞魚#Addon:6801:0;!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0	釣魚計時器視窗：重竿	
-69baeda466	GatherBuddy/Config/ColorId.cs	73	translate	P1	Fish that bite with a strong tug (!!).	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary	以重竿（!!）咬鉤的魚。	glossary: strong tug=重竿
-9943b06dc6	GatherBuddy/Config/ColorId.cs	74	translate	P1	Fish Timer Window Legendary Tug (Precision Hookset)	!Fish=觀賞魚#Addon:6801:0;Precision Hookset=精準提鉤#Addon:3854:0	釣魚計時器視窗：魚王竿（精準提鉤）	
-da11994234	GatherBuddy/Config/ColorId.cs	74	translate	P1	Fish that bite with a legendary tug (!!!) and require Precision Hookset if in Patience.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Precision Hookset=精準提鉤#Addon:3854:0	以魚王竿（!!!）咬鉤，且在耐心狀態下需要精準提鉤的魚。	glossary: legendary tug=魚王竿
-e4848971c5	GatherBuddy/Config/ColorId.cs	75	translate	P1	Fish Timer Window Legendary Tug (Powerful Hookset)	!Fish=觀賞魚#Addon:6801:0;Powerful Hookset=強力提鉤#Addon:3853:0	釣魚計時器視窗：魚王竿（強力提鉤）	
-448aaa9b64	GatherBuddy/Config/ColorId.cs	75	translate	P1	Fish that bite with a legendary tug (!!!) and require Powerful Hookset if in Patience.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Powerful Hookset=強力提鉤#Addon:3853:0	以魚王竿（!!!）咬鉤，且在耐心狀態下需要強力提鉤的魚。	
-fa5c4420b5	GatherBuddy/Config/ColorId.cs	76	translate	P1	Fish Timer Window Weak Tug (Uncaught)	!Fish=觀賞魚#Addon:6801:0;!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0	釣魚計時器視窗：輕竿（未釣過）	
-e5ba8350c7	GatherBuddy/Config/ColorId.cs	76	translate	P1	Fish that bite with a weak tug (!), but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary	以輕竿（!）咬鉤，但尚未用目前的釣餌釣到過的魚。	
-fed50b5aeb	GatherBuddy/Config/ColorId.cs	77	translate	P1	Fish Timer Window Strong Tug (Uncaught)	!Fish=觀賞魚#Addon:6801:0;!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0	釣魚計時器視窗：重竿（未釣過）	
-7995924923	GatherBuddy/Config/ColorId.cs	77	translate	P1	Fish that bite with a strong tug (!!), but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary	以重竿（!!）咬鉤，但尚未用目前的釣餌釣到過的魚。	
-c3c0d1453a	GatherBuddy/Config/ColorId.cs	78	translate	P1	Fish Timer Window Legendary Tug (Precision Hookset, Uncaught)	!Fish=觀賞魚#Addon:6801:0;Precision Hookset=精準提鉤#Addon:3854:0	釣魚計時器視窗：魚王竿（精準提鉤，未釣過）	
-ffa9890bf2	GatherBuddy/Config/ColorId.cs	78	translate	P1	Fish that bite with a legendary tug (!!!) and require Precision Hookset if in Patience, but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Precision Hookset=精準提鉤#Addon:3854:0;bait=釣餌#glossary	以魚王竿（!!!）咬鉤，在耐心狀態下需要精準提鉤，但尚未用目前的釣餌釣到過的魚。	
-8fcde1d6e5	GatherBuddy/Config/ColorId.cs	79	translate	P1	Fish Timer Window Legendary Tug (Powerful Hookset, Uncaught)	!Fish=觀賞魚#Addon:6801:0;Powerful Hookset=強力提鉤#Addon:3853:0	釣魚計時器視窗：魚王竿（強力提鉤，未釣過）	
-04e74074df	GatherBuddy/Config/ColorId.cs	79	translate	P1	Fish that bite with a legendary tug (!!!) and require Powerful Hookset if in Patience, but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Powerful Hookset=強力提鉤#Addon:3853:0;bait=釣餌#glossary	以魚王竿（!!!）咬鉤，在耐心狀態下需要強力提鉤，但尚未用目前的釣餌釣到過的魚。	
-aa162d4452	GatherBuddy/Config/ColorId.cs	80	translate	P1	Fish Timer Window Unknown Tug	!Fish=觀賞魚#Addon:6801:0	釣魚計時器視窗：未知竿	
-a146066b59	GatherBuddy/Config/ColorId.cs	80	translate	P1	Fish that bite with an unknown tug.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary	以未知竿咬鉤的魚。	glossary: tug=竿
+3297de1b31	GatherBuddy/Config/ColorId.cs	72	translate	P1	Fish Timer Window Weak Tug	!Fish=觀賞魚#Addon:6801:0;!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0;weak tug=輕竿#glossary	釣魚計時器視窗：輕竿	
+f8ac7d3e29	GatherBuddy/Config/ColorId.cs	72	translate	P1	Fish that bite with a weak tug (!).	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;weak tug=輕竿#glossary	以輕竿（!）咬鉤的魚。	glossary: weak tug=輕竿
+3dd1ef7c90	GatherBuddy/Config/ColorId.cs	73	translate	P1	Fish Timer Window Strong Tug	!Fish=觀賞魚#Addon:6801:0;!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0;strong tug=重竿#glossary	釣魚計時器視窗：重竿	
+69baeda466	GatherBuddy/Config/ColorId.cs	73	translate	P1	Fish that bite with a strong tug (!!).	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;strong tug=重竿#glossary	以重竿（!!）咬鉤的魚。	glossary: strong tug=重竿
+9943b06dc6	GatherBuddy/Config/ColorId.cs	74	translate	P1	Fish Timer Window Legendary Tug (Precision Hookset)	!Fish=觀賞魚#Addon:6801:0;Precision Hookset=精準提鉤#Addon:3854:0;legendary tug=魚王竿#glossary	釣魚計時器視窗：魚王竿（精準提鉤）	
+da11994234	GatherBuddy/Config/ColorId.cs	74	translate	P1	Fish that bite with a legendary tug (!!!) and require Precision Hookset if in Patience.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Precision Hookset=精準提鉤#Addon:3854:0;legendary tug=魚王竿#glossary	以魚王竿（!!!）咬鉤，且在耐心狀態下需要精準提鉤的魚。	glossary: legendary tug=魚王竿
+e4848971c5	GatherBuddy/Config/ColorId.cs	75	translate	P1	Fish Timer Window Legendary Tug (Powerful Hookset)	!Fish=觀賞魚#Addon:6801:0;Powerful Hookset=強力提鉤#Addon:3853:0;legendary tug=魚王竿#glossary	釣魚計時器視窗：魚王竿（強力提鉤）	
+448aaa9b64	GatherBuddy/Config/ColorId.cs	75	translate	P1	Fish that bite with a legendary tug (!!!) and require Powerful Hookset if in Patience.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Powerful Hookset=強力提鉤#Addon:3853:0;legendary tug=魚王竿#glossary	以魚王竿（!!!）咬鉤，且在耐心狀態下需要強力提鉤的魚。	
+fa5c4420b5	GatherBuddy/Config/ColorId.cs	76	translate	P1	Fish Timer Window Weak Tug (Uncaught)	!Fish=觀賞魚#Addon:6801:0;!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0;weak tug=輕竿#glossary	釣魚計時器視窗：輕竿（未釣過）	
+e5ba8350c7	GatherBuddy/Config/ColorId.cs	76	translate	P1	Fish that bite with a weak tug (!), but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary;weak tug=輕竿#glossary	以輕竿（!）咬鉤，但尚未用目前的釣餌釣到過的魚。	
+fed50b5aeb	GatherBuddy/Config/ColorId.cs	77	translate	P1	Fish Timer Window Strong Tug (Uncaught)	!Fish=觀賞魚#Addon:6801:0;!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0;strong tug=重竿#glossary	釣魚計時器視窗：重竿（未釣過）	
+7995924923	GatherBuddy/Config/ColorId.cs	77	translate	P1	Fish that bite with a strong tug (!!), but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary;strong tug=重竿#glossary	以重竿（!!）咬鉤，但尚未用目前的釣餌釣到過的魚。	
+c3c0d1453a	GatherBuddy/Config/ColorId.cs	78	translate	P1	Fish Timer Window Legendary Tug (Precision Hookset, Uncaught)	!Fish=觀賞魚#Addon:6801:0;Precision Hookset=精準提鉤#Addon:3854:0;legendary tug=魚王竿#glossary	釣魚計時器視窗：魚王竿（精準提鉤，未釣過）	
+ffa9890bf2	GatherBuddy/Config/ColorId.cs	78	translate	P1	Fish that bite with a legendary tug (!!!) and require Precision Hookset if in Patience, but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Precision Hookset=精準提鉤#Addon:3854:0;bait=釣餌#glossary;legendary tug=魚王竿#glossary	以魚王竿（!!!）咬鉤，在耐心狀態下需要精準提鉤，但尚未用目前的釣餌釣到過的魚。	
+8fcde1d6e5	GatherBuddy/Config/ColorId.cs	79	translate	P1	Fish Timer Window Legendary Tug (Powerful Hookset, Uncaught)	!Fish=觀賞魚#Addon:6801:0;Powerful Hookset=強力提鉤#Addon:3853:0;legendary tug=魚王竿#glossary	釣魚計時器視窗：魚王竿（強力提鉤，未釣過）	
+04e74074df	GatherBuddy/Config/ColorId.cs	79	translate	P1	Fish that bite with a legendary tug (!!!) and require Powerful Hookset if in Patience, but that were not caught with the current bait yet.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;Powerful Hookset=強力提鉤#Addon:3853:0;bait=釣餌#glossary;legendary tug=魚王竿#glossary	以魚王竿（!!!）咬鉤，在耐心狀態下需要強力提鉤，但尚未用目前的釣餌釣到過的魚。	
+aa162d4452	GatherBuddy/Config/ColorId.cs	80	translate	P1	Fish Timer Window Unknown Tug	!Fish=觀賞魚#Addon:6801:0;tug=竿#glossary	釣魚計時器視窗：未知竿	
+a146066b59	GatherBuddy/Config/ColorId.cs	80	translate	P1	Fish that bite with an unknown tug.	!Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;tug=竿#glossary	以未知竿咬鉤的魚。	glossary: tug=竿
 41ef3296a6	GatherBuddy/Config/ColorId.cs	81	translate	P1	Fish Timer Window Unavailable Fish	!Fish=觀賞魚#Addon:6801:0;!Unavailable=該部位無法穿戴裝備#Addon:10590:0	釣魚計時器視窗：無法釣到的魚	
 d8768a4df7	GatherBuddy/Config/ColorId.cs	81	translate	P1	Fish that are currently unavailable due to their conditions.	!Fish=觀賞魚#Addon:6801:0	因條件限制目前無法釣到的魚。	
 899dccf266	GatherBuddy/Config/ColorId.cs	82	translate	P1	Fish Timer Window Progress Bar	!Fish=觀賞魚#Addon:6801:0	釣魚計時器視窗：進度條	
@@ -1087,7 +1087,7 @@ bb08b99157	GatherBuddy/FishTimer/FishTimerWindow.FishCache.cs	288	preserve	-
 157256bb4a	GatherBuddy/FishTimer/FishTimerWindow.cs	94	translate	P1	-> Interface -> Fish Timer Window	!Fish=觀賞魚#Addon:6801:0	-> 介面 -> 釣魚計時器視窗	
 1b540c0cb3	GatherBuddy/FishTimer/FishTimerWindow.cs	95	translate	P1	to enable actual functionality		以啟用實際功能	
 455957b95c	GatherBuddy/FishTimer/FishTimerWindow.cs	96	translate	P1	and hide this when not fishing.		並在未釣魚時隱藏此視窗。	
-939266a997	GatherBuddy/FishTimer/FishTimerWindow.cs	149	hardcoded	P1	Elapsed Time		經過時間	
+939266a997	GatherBuddy/FishTimer/FishTimerWindow.cs	149	translate	P1	Elapsed Time		經過時間	
 af1ab1ccc9	GatherBuddy/FishTimer/FishTimerWindow.cs	154	preserve	-	00.0			
 7f42e30a7a	GatherBuddy/FishTimer/FishTimerWindow.cs	166	preserve	-	...			
 369242b6dc	GatherBuddy/FishTimer/FishTimerWindow.cs	171	preserve	-	{0}...			
@@ -1432,10 +1432,10 @@ e4f7576e38	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	476	translate	P1	Gather
 9a58034978	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	514	preserve	-				
 30f52faeab	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	516	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	
 91f1e57570	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	516	translate	P1	Regular		一般	
-f8dfeec7c9	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	517	translate	P1	Unspoiled		未知	glossary: unspoiled=未知
+f8dfeec7c9	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	517	translate	P1	Unspoiled	unspoiled=未知#glossary	未知	glossary: unspoiled=未知
 b9d5823f9d	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	517	preserve	-				
 6595d4bb4c	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	519	translate	P1	Collectables	Collectables=收藏品#Addon:1456:0	收藏品	
-c0e40b649f	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	519	translate	P1	Unspoiled		未知	
+c0e40b649f	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	519	translate	P1	Unspoiled	unspoiled=未知#glossary	未知	
 7b75b67bb3	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	520	translate	P1	Legendary		傳說	glossary: legendary=傳說
 beb70775e2	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	520	preserve	-				
 9b9e04587a	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	523	translate	P1	Ephemeral		短暫	
@@ -1466,12 +1466,12 @@ a48c3e8ce2	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	597	translate	P1	Minimu
 11b530c853	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	605	translate	P1	Automatically decide what actions to use		自動決定要使用的技能	
 f08c6509df	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	606	translate	P1	This setting works differently depending on item or node type.\n	node=採集點#glossary	此設定會依道具或採集點類型而有不同作用。\n	
 f1ec4e74b1	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	607	translate	P1	For collectables: the usual collectable rotation is used with all actions enabled.\n		收藏品：使用一般的收藏品技能循環，並啟用所有技能。\n	
-46a72da55b	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	608	translate	P1	For unspoiled and legendary nodes: actions are chosen to maximise the yield.\n		未知與傳說採集點：選擇能使收穫數最大化的技能。\n	
+46a72da55b	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	608	translate	P1	For unspoiled and legendary nodes: actions are chosen to maximise the yield.\n	unspoiled=未知#glossary	未知與傳說採集點：選擇能使收穫數最大化的技能。\n	
 5b89afbfb9	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	609	translate	P1	For regular nodes: actions are chosen to maximise the yield per GP spent.\n		一般採集點：選擇能使每點 GP 收穫數最大化的技能。\n	
 8327a4fb42	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	616	translate	P1	Hold off spending GP until a node with the best bonuses	!Hold=按住#Addon:7793:0;!Hold=保留#Addon:8136:0;node=採集點#glossary	保留 GP 直到遇到加成最好的採集點	
 75c0670b59	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	617	translate	P1	This setting is for regular nodes only. When enabled, GP would be kept for nodes with bonuses\n		此設定僅適用於一般採集點。啟用時，會保留 GP 給有加成的採集點，\n	
 7b5be6f377	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	618	translate	P1	that would give the best possible yield per GP spent. Make sure that nodes with +2 integrity,\n		以獲得每點 GP 最佳的收穫數。請確認確實存在有耐久 +2、\n	
-2040319a09	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	619	translate	P1	+3 yield, and +100% boon chance hidden bonuses do exist, and you can meet their requirements.\n		收穫數 +3 與恩惠機率 +100% 隱藏加成的採集點，且你能滿足其條件。\n	glossary: boon=恩惠
+2040319a09	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	619	translate	P1	+3 yield, and +100% boon chance hidden bonuses do exist, and you can meet their requirements.\n	boon=恩惠#glossary	收穫數 +3 與恩惠機率 +100% 隱藏加成的採集點，且你能滿足其條件。\n	glossary: boon=恩惠
 80aa63b003	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	620	translate	P1	It is ignored if {0} gives +3 bonus, because nothing can beat that.\n		若 {0} 提供 +3 加成則會忽略此設定，因為沒有比這更好的。\n	
 37667f3fd2	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	621	translate	P1	Not recommended if you have the Revisit trait (level 91+).		若你擁有再次發現特性（91 級以上），不建議使用。	
 c8cb337b4d	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	632	translate	P1	Gathering Actions	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0;!Actions=職業技能#Addon:683:0;!Actions=技能資訊#Addon:1925:0;!Actions=特效#Addon:2566:0;!Actions=技能#Addon:4997:0;!Actions=一般技能#Addon:5540:0;!Actions=ACTIONS#Addon:12260:0;!Actions=可放入快速鍵#Addon:14492:0	採集技能	!Actions
@@ -1493,7 +1493,7 @@ adb79ee16e	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	710	internal-id	-
 c4d7737092	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	739	translate	P1	Minimum and maximum GP		GP 的最小與最大	
 e93d49cc00	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	749	internal-id	-				
 c1d7f1daa1	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	759	internal-id	-				
-cf0992fb6e	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	781	translate	P1	Minimum and maximum boon chance		恩惠機率的最小與最大	
+cf0992fb6e	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	781	translate	P1	Minimum and maximum boon chance	boon=恩惠#glossary	恩惠機率的最小與最大	
 4b9d658070	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	788	translate	P1	Minimum initial node integrity	node=採集點#glossary	採集點最低初始耐久	
 2f73816bfc	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	798	translate	P1	Minimum yield bonus		最低收穫數加成	
 16015c72d2	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	808	translate	P1	Minimum total yield		最低總收穫數	
@@ -1604,8 +1604,8 @@ c83124f7ba	GatherBuddy/Gui/Interface.ConfigTab.cs	406	translate	P1	Print the upt
 c286cfa9b8	GatherBuddy/Gui/Interface.ConfigTab.cs	416	translate	P1	Show a status line below the gatherables and fish tables.		在採集品與魚的表格下方顯示狀態列。	
 e3e9c5a1bd	GatherBuddy/Gui/Interface.ConfigTab.cs	420	translate	P1	Hide GatherClippy Button		隱藏 GatherClippy 按鈕	
 7f2d9b6598	GatherBuddy/Gui/Interface.ConfigTab.cs	421	translate	P1	Permanently hide the GatherClippy Button in the Gatherables and Fish tabs.	!Fish=觀賞魚#Addon:6801:0	永久隱藏採集品與魚分頁中的 GatherClippy 按鈕。	
-b3b40a92cd	GatherBuddy/Gui/Interface.ConfigTab.cs	425	hardcoded	P1	Note that the message only gets printed to your chat log, regardless of the selected channel	Chat Log=訊息視窗#glossary	請注意，不論選擇哪個頻道，訊息都只會輸出到你的訊息視窗	
-bb5bf962a9	GatherBuddy/Gui/Interface.ConfigTab.cs	426	hardcoded	P1	 - other people will not see your 'Say' message.	Say=說話#Addon:653:0	——其他人不會看到你的「說話」訊息。	
+b3b40a92cd	GatherBuddy/Gui/Interface.ConfigTab.cs	425	translate	P1	Note that the message only gets printed to your chat log, regardless of the selected channel	Chat Log=訊息視窗#glossary	請注意，不論選擇哪個頻道，訊息都只會輸出到你的訊息視窗	
+bb5bf962a9	GatherBuddy/Gui/Interface.ConfigTab.cs	426	translate	P1	 - other people will not see your 'Say' message.	Say=說話#Addon:653:0	——其他人不會看到你的「說話」訊息。	
 3b36bffcc3	GatherBuddy/Gui/Interface.ConfigTab.cs	429	translate	P1	Chat Type for Messages	Chat=聊天#Addon:1212:0;Messages=訊息#Addon:2581:0	訊息的聊天類型	
 897ab440c4	GatherBuddy/Gui/Interface.ConfigTab.cs	430	translate	P1	The chat type used to print regular messages issued by GatherBuddy.\n		輸出 GatherBuddy 一般訊息時使用的聊天類型。\n	
 15f54b13a9	GatherBuddy/Gui/Interface.ConfigTab.cs	435	translate	P1	Chat Type for Errors	Chat=聊天#Addon:1212:0	錯誤的聊天類型	
@@ -2031,7 +2031,7 @@ c533cdfef9	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Name
 868d76aa57	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Territory			
 f8b8316bba	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Coords			
 d3d005750b	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Aetheryte	Aetheryte=乙太之光#Addon:8511:0		
-68b00919a3	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Folklore			
+68b00919a3	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Folklore	folklore=傳承錄#glossary		
 0e4cba56b8	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Times			
 0bca335dc4	GatherBuddy/Gui/Interface.DebugTab.cs	646	translate	P2	Items	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0		
 5ce0e592a4	GatherBuddy/Gui/Interface.DebugTab.cs	646	translate	P2	World Coords	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
@@ -2040,7 +2040,7 @@ d3d005750b	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Aetheryte	Aeth
 49f7c527d8	GatherBuddy/Gui/Interface.DebugTab.cs	648	preserve	-	FishId			
 432d3a68d0	GatherBuddy/Gui/Interface.DebugTab.cs	648	translate	P2	Name			
 99f99b8f81	GatherBuddy/Gui/Interface.DebugTab.cs	648	translate	P2	Restrictions			
-a8d59d034c	GatherBuddy/Gui/Interface.DebugTab.cs	648	translate	P2	Folklore			
+a8d59d034c	GatherBuddy/Gui/Interface.DebugTab.cs	648	translate	P2	Folklore	folklore=傳承錄#glossary		
 1e05e3d83f	GatherBuddy/Gui/Interface.DebugTab.cs	648	preserve	-	InLog			
 946319cb7a	GatherBuddy/Gui/Interface.DebugTab.cs	648	translate	P2	Big	Big=大型#Addon:3845:0		
 a2592dc914	GatherBuddy/Gui/Interface.DebugTab.cs	648	translate	P2	Fishing Spots	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0		
@@ -2148,7 +2148,7 @@ b27672a230	GatherBuddy/Gui/Interface.DebugTab.cs	925	translate	P2	Slot {0}:
 205a77de38	GatherBuddy/Gui/Interface.DebugTab.cs	928	translate	P2	 empty;			
 d0b1c5e325	GatherBuddy/Gui/Interface.DebugTab.cs	931	preserve	-	 {0};			
 b2ee3dbb14	GatherBuddy/Gui/Interface.DebugTab.cs	931	translate	P2	None			
-e34d3cb5d6	GatherBuddy/Gui/Interface.DebugTab.cs	933	translate	P2	 level: {0}; yield: {1}{2}; chance: {3}; boon: {4};			
+e34d3cb5d6	GatherBuddy/Gui/Interface.DebugTab.cs	933	translate	P2	 level: {0}; yield: {1}{2}; chance: {3}; boon: {4};	boon=恩惠#glossary		
 69be188f7e	GatherBuddy/Gui/Interface.DebugTab.cs	933	preserve	-	+?			
 3f80c7e4be	GatherBuddy/Gui/Interface.DebugTab.cs	933	preserve	-				
 556bd3de25	GatherBuddy/Gui/Interface.DebugTab.cs	934	translate	P2	 hidden;			
@@ -2366,7 +2366,7 @@ d6ffe15ad6	GatherBuddy/Gui/Interface.ItemTab.cs	62	translate	P1	Aetheryte	Aether
 adfa2e1bf8	GatherBuddy/Gui/Interface.ItemTab.cs	64	translate	P1	Gathering	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	採集	
 65adc286b4	GatherBuddy/Gui/Interface.ItemTab.cs	65	translate	P1	Node Type	node=採集點#glossary	採集點類型	
 224b2bbadc	GatherBuddy/Gui/Interface.ItemTab.cs	66	preserve	-	Exp.			
-d5744b1bff	GatherBuddy/Gui/Interface.ItemTab.cs	67	translate	P1	Folklore		傳承錄	glossary: folklore=傳承錄
+d5744b1bff	GatherBuddy/Gui/Interface.ItemTab.cs	67	translate	P1	Folklore	folklore=傳承錄#glossary	傳承錄	glossary: folklore=傳承錄
 c6e5b73f20	GatherBuddy/Gui/Interface.ItemTab.cs	68	translate	P1	Uptimes		出現時間	
 480ee1bcd2	GatherBuddy/Gui/Interface.ItemTab.cs	69	translate	P1	Best Node	node=採集點#glossary	最佳採集點	
 32af27b2dd	GatherBuddy/Gui/Interface.ItemTab.cs	70	translate	P1	Best Zone	zone=區域#glossary	最佳區域	
@@ -2446,7 +2446,7 @@ d9f8452ae4	GatherBuddy/Gui/Interface.RecordTab.cs	57	translate	P1	Bait	bait=釣�
 0d9eb2b7bc	GatherBuddy/Gui/Interface.RecordTab.cs	58	translate	P1	Fishing Spot	!Fishing=釣魚考察#Addon:2342:0;!Fishing=釣魚#ContentType:34:0	釣場	
 4cee9c7d7f	GatherBuddy/Gui/Interface.RecordTab.cs	59	translate	P1	Caught Fish	!Caught=釣魚數#Addon:13635:0;!Fish=觀賞魚#Addon:6801:0	釣到的魚	
 b4477fb400	GatherBuddy/Gui/Interface.RecordTab.cs	60	preserve	-	TimeStamp			
-27c9951c28	GatherBuddy/Gui/Interface.RecordTab.cs	61	translate	P1	Tug		竿	
+27c9951c28	GatherBuddy/Gui/Interface.RecordTab.cs	61	translate	P1	Tug	tug=竿#glossary	竿	
 556378d779	GatherBuddy/Gui/Interface.RecordTab.cs	62	translate	P1	Hookset		提鉤	
 944825d145	GatherBuddy/Gui/Interface.RecordTab.cs	63	translate	P1	Bite	bite=咬鉤#glossary	咬鉤	
 098d73a640	GatherBuddy/Gui/Interface.RecordTab.cs	64	preserve	-	Gath.			
@@ -2627,7 +2627,7 @@ b567a8d9da	GatherBuddy/Gui/Interface.WeatherTab.cs	172	translate	P1	See the weat
 2fc808528c	GatherBuddy/Gui/Interface.cs	15	preserve	-	GatherBuddy Reborn			
 0d7df1440b	GatherBuddy/Gui/Interface.cs	29	preserve	-	{0} v{1}			
 160e0609f2	GatherBuddy/Gui/Interface.cs	54	internal-id	-	ConfigTabs			
-c416b66289	GatherBuddy/Gui/UiHelpers.cs	21	hardcoded	P1	No Preferred Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	無偏好地點	
+c416b66289	GatherBuddy/Gui/UiHelpers.cs	21	translate	P1	No Preferred Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	無偏好地點	
 05cbe55f7a	GatherBuddy/Gui/UiHelpers.cs	34	internal-id	-				
 fd9af53432	GatherBuddy/Gui/UiHelpers.cs	84	translate	P1	Uptime Dependency		出現時間條件	
 d83392876d	GatherBuddy/Gui/UiHelpers.cs	87	preserve	-	{0}\n{1}\n{2}			
@@ -2641,7 +2641,7 @@ ce2a69c08c	GatherBuddy/Gui/UiHelpers.cs	167	preserve	-	.json.bak
 bf8e857ede	GatherBuddy/Gui/UiHelpers.cs	172	log	-	Could not move fish data override file to backup:\n{0}			
 f8cf1ded8a	GatherBuddy/Gui/UiHelpers.cs	179	translate	P1	{0} Fish Overridden	!Fish=觀賞魚#Addon:6801:0	已覆寫 {0} 條魚	
 bb6cf7b2df	GatherBuddy/Gui/UiHelpers.cs	186	internal-id	-	GatherClippy###ClippyPopup			
-4504f7a4f3	GatherBuddy/Gui/UiHelpers.cs	187	hardcoded	P1	Can't find something?		找不到東西嗎？	
+4504f7a4f3	GatherBuddy/Gui/UiHelpers.cs	187	translate	P1	Can't find something?		找不到東西嗎？	
 f355b1e2de	GatherBuddy/Gui/UiHelpers.cs	196	internal-id	-				
 907237955a	GatherBuddy/Gui/UiHelpers.cs	210	translate	P1	Click for some help navigating this table.\n		點擊以取得此表格的操作說明。\n	
 5912935ba1	GatherBuddy/Gui/UiHelpers.cs	211	translate	P1	Control + Shift + Right-Click to permanently hide this button.	!Control=加工精度#Addon:275:0	Control + Shift + 右鍵點擊可永久隱藏此按鈕。	
@@ -2845,7 +2845,7 @@ bca5be5309	GatherBuddy/SeFunctions/Teleporter.cs	41	translate	P0	 not attuned.		
 900398a643	GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs	153	preserve	-	SpearFishing			
 3af4e98a69	GatherBuddy/Spearfishing/SpearfishingHelper.cs	20	preserve	-	SpearfishingHelper			
 b6ecf11ab5	GatherBuddy/Spearfishing/SpearfishingHelper.cs	41	preserve	-	SpearfishingHelper			
-7228624586	GatherBuddy/Spearfishing/SpearfishingHelper.cs	62	hardcoded	P1	Unknown Fish	!Fish=觀賞魚#Addon:6801:0	未知的魚	
+7228624586	GatherBuddy/Spearfishing/SpearfishingHelper.cs	62	translate	P1	Unknown Fish	!Fish=觀賞魚#Addon:6801:0	未知的魚	
 c7599e093f	GatherBuddy/Spearfishing/SpearfishingHelper.cs	71	preserve	-	\n			
 2dc2856d55	GatherBuddy/Weather/WeatherManager.Computation.cs	31	log	-	Call error, target weather rate above 100.			
 be9e27dea8	GatherBuddy/Weather/WeatherManager.Computation.cs	42	log	-	Should never be reached, weather rates for {0} ({1}) not adding up to 100. {2}			

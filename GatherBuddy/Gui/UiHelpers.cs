@@ -18,7 +18,7 @@ public partial class Interface
 {
     internal static bool DrawLocationInput(IGatherable item, ILocation? current, out ILocation? ret)
     {
-        const string noPreferred = "無偏好地點";
+        var          noPreferred = Loc.T("No Preferred Location");
         var          width       = SetInputWidth * 0.85f;
         ret = current;
         if (item.Locations.Count() == 1)
@@ -184,7 +184,7 @@ public partial class Interface
     private static void DrawClippy()
     {
         const string popupName = "GatherClippy###ClippyPopup";
-        const string text      = "找不到東西嗎？";
+        var          text      = Loc.T("Can't find something?");
         if (GatherBuddy.Config.HideClippy)
             return;
 

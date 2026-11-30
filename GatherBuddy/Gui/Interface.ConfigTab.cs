@@ -421,9 +421,9 @@ public partial class Interface
                 Loc.T("Permanently hide the GatherClippy Button in the Gatherables and Fish tabs."),
                 GatherBuddy.Config.HideClippy, v => GatherBuddy.Config.HideClippy = v);
 
-        private const string ChatInformationString =
-            "請注意，不論選擇哪個頻道，訊息都只會輸出到你的訊息視窗"
-          + "——其他人不會看到你的「說話」訊息。";
+        private static string ChatInformationString
+            => Loc.T("Note that the message only gets printed to your chat log, regardless of the selected channel")
+              + Loc.T(" - other people will not see your 'Say' message.");
 
         public static void DrawPrintTypeSelector()
             => DrawChatTypeSelector(Loc.T("Chat Type for Messages"),

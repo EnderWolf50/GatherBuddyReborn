@@ -59,7 +59,7 @@ public partial class SpearfishingHelper
     // This may result in more than one fish, but does so rarely. Unknown attributes are seen as valid for any attribute.
     private static string Identify(FishingSpot? spot, SpearfishWindow.Info info)
     {
-        const string unknown = "未知的魚";
+        var unknown = Loc.T("Unknown Fish");
 
         if (spot == null)
             return unknown;

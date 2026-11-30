@@ -146,7 +146,7 @@ public partial class FishTimerWindow : Window, IDisposable
         {
             case 0: return;
             case -1:
-                const string text = "經過時間";
+                var text = Loc.T("Elapsed Time");
                 ImGui.SameLine(_windowSize.X - ImGui.CalcTextSize(text).X - _textMargin);
                 ImGui.Text(text);
                 return;
