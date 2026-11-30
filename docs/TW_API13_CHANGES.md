@@ -2,14 +2,14 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/FFXIV-CombatReborn/GatherBuddyReborn> (remote `origin`, default branch `main`). GatherBuddyReborn automates MIN and BTN gathering, fishing, resource queues, and route movement through vnavmesh, with optional integrations such as AutoHook.
+- Upstream: <https://github.com/FFXIV-CombatReborn/GatherBuddyReborn> (remote `upstream`, default branch `main`). The fork is remote `origin`. GatherBuddyReborn automates MIN and BTN gathering, fishing, resource queues, and route movement through vnavmesh, with optional integrations such as AutoHook.
 - Base: `f77e7a4442f76fa60ef30ac87aa201e81bf8f158`, committed 2025-12-15 ("Merge pull request #470 from FFXIV-CombatReborn/TeleportFixing"), two commits after tag `7.3.8.14`.
-- Last API 13 revision: `git log f77e7a44..origin/main -G'Dalamud.NET.Sdk|DalamudApiLevel'` first finds `8e8b489a` "Update for 7.4" (2025-12-18), which moves `Dalamud.NET.Sdk` from 13.1.0 to 14.0.0. `8e8b489a` is the next first-parent commit after the base.
+- Last API 13 revision: `git log f77e7a44..upstream/main -G'Dalamud.NET.Sdk|DalamudApiLevel'` first finds `8e8b489a` "Update for 7.4" (2025-12-18), which moves `Dalamud.NET.Sdk` from 13.1.0 to 14.0.0. `8e8b489a` is the next first-parent commit after the base.
 - Compared against: none. The branch continues the official history and uses no third-party fork as its base.
 
 ## Changes
 
-Seven local commits (`git log HEAD --not --remotes`) plus uncommitted edits. Commits are listed oldest first where a path has several.
+Ten commits on top of the base (`git log f77e7a44..HEAD`), all pushed to `origin/api13`. Commits are listed oldest first where a path has several.
 
 - `Directory.Build.props`, `GatherBuddy/GatherBuddy.csproj`, `GatherBuddy.GameData/GatherBuddy.GameData.csproj`, `GatherBuddy.Levenshtein/GatherBuddy.Levenshtein.csproj`, `GatherBuddy/packages.lock.json`: no net change. `18ebe661` switched to `Dalamud.CN.NET.Sdk/13.1.0` with `Use_Dalamud_CN`. `bd1ce703` restored the official `Dalamud.NET.Sdk`, which builds against the Taiwan API 13 Dalamud without a CN SDK.
 - `GatherBuddy.GameData/Utility/MultiString.cs`: loads Traditional Chinese item names (`18ebe661`). When a regional client lacks an optional language sheet, it catches only the expected Lumina sheet exceptions and caches the miss, so it probes each missing sheet once instead of once per item (`ad0a3bee`). An unknown `ClientLanguage` still fails fast. `e1006437` switched it to `ClientLanguage.TraditionalChinese`.
@@ -45,11 +45,11 @@ Seven local commits (`git log HEAD --not --remotes`) plus uncommitted edits. Com
 
 - `GatherBuddy/AutoGather/AutoGather.Actions.cs`: applies the bait policy on the ready-to-cast path at `FishingState.None` or `FishingState.PoleReady` (`d983fe07`). When the fallback finds no bait, it now returns right after `AbortAutoGather()` instead of continuing that AutoHook start.
 - `GatherBuddy/Plugin/Executor.cs`: applies the bait policy on the gear change after teleport arrival, which had the same override (`d983fe07`).
-- `GatherBuddy/AutoHookIntegration/AutoHookPresetLookup.cs` (new, uncommitted): finds a preset by name in AutoHook's config JSON, in `HookPresets.CustomPresets` for fishing and in `AutoGigConfig.Presets` for spearfishing. GatherBuddy used to search only `HookPresets.CustomPresets` and use the fishing `SetPreset` and `DeleteSelectedPreset` IPC. So with an AutoGig preset named after the fish's item ID, it still created a new temporary preset each time and could not delete it afterward.
-- `GatherBuddy/AutoGather/AutoGather.AutoHook.cs` (uncommitted): looks presets up through `AutoHookPresetLookup`. For spearfishing it selects an existing or generated preset with `AutoHook.SetPresetAutogig` and deletes a generated one with `AutoHook.DeleteSelectedAutogigPreset`. A user's own preset is selected and never deleted. It sets `_autoHookSetupComplete` when it re-enables an existing preset.
-- `GatherBuddy/AutoGather/AutoGather.cs` (uncommitted): no longer resets `_autoHookSetupComplete` right after the first successful AutoHook setup, which re-sent the AutoGig enable IPC every second.
-- `GatherBuddy/Plugin/IpcSubscribers.cs` (uncommitted): subscribes `AutoHook.SetPresetAutogig(string)` and `AutoHook.DeleteSelectedAutogigPreset()`. The matching AutoHook build must expose both.
-- `AGENTS.md`, `docs/TW_API13_CHANGES.md`: this record (`d983fe07`, uncommitted rewrite). `docs/TRADITIONAL_CHINESE_LOCALIZATION_INVENTORY.md` (untracked) is a separate static inventory of user-visible hard-coded strings that could move to Traditional Chinese resources. See [the localization inventory](TRADITIONAL_CHINESE_LOCALIZATION_INVENTORY.md).
+- `GatherBuddy/AutoHookIntegration/AutoHookPresetLookup.cs` (new, `2400ac34`): finds a preset by name in AutoHook's config JSON, in `HookPresets.CustomPresets` for fishing and in `AutoGigConfig.Presets` for spearfishing. GatherBuddy used to search only `HookPresets.CustomPresets` and use the fishing `SetPreset` and `DeleteSelectedPreset` IPC. So with an AutoGig preset named after the fish's item ID, it still created a new temporary preset each time and could not delete it afterward.
+- `GatherBuddy/AutoGather/AutoGather.AutoHook.cs` (`2400ac34`): looks presets up through `AutoHookPresetLookup`. For spearfishing it selects an existing or generated preset with `AutoHook.SetPresetAutogig` and deletes a generated one with `AutoHook.DeleteSelectedAutogigPreset`. A user's own preset is selected and never deleted. It sets `_autoHookSetupComplete` when it re-enables an existing preset.
+- `GatherBuddy/AutoGather/AutoGather.cs` (`2400ac34`): no longer resets `_autoHookSetupComplete` right after the first successful AutoHook setup, which re-sent the AutoGig enable IPC every second.
+- `GatherBuddy/Plugin/IpcSubscribers.cs` (`2400ac34`): subscribes `AutoHook.SetPresetAutogig(string)` and `AutoHook.DeleteSelectedAutogigPreset()`. The matching AutoHook build must expose both.
+- `AGENTS.md`, `docs/TW_API13_CHANGES.md`: this record (`d983fe07`, rewritten in `2400ac34`). `docs/TRADITIONAL_CHINESE_LOCALIZATION_INVENTORY.md` (`2400ac34`) is a separate static inventory of user-visible hard-coded strings that could move to Traditional Chinese resources. See [the localization inventory](TRADITIONAL_CHINESE_LOCALIZATION_INVENTORY.md).
 
 ## Build and package
 
@@ -90,4 +90,4 @@ Pending:
 
 ## Rebase policy
 
-Keep regional patches small and easy to rebase onto a future official API 14 branch. Take upstream updates only from `origin`. Before committing, rerun `git -c core.whitespace=cr-at-eol diff --check` and the Release build.
+Keep regional patches small and easy to rebase onto a future official API 14 branch. Take upstream updates only from `upstream`. Before committing, rerun `git -c core.whitespace=cr-at-eol diff --check` and the Release build.
