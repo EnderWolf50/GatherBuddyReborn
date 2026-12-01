@@ -1076,7 +1076,7 @@ namespace GatherBuddy.AutoGather
             {
                 var needsLifestream = territoryId == 478 || territoryId == 129 || territoryId == 128 || territoryId == 132 || territoryId == 133 || territoryId == 130 || territoryId == 131;
                 if (needsLifestream && !Lifestream.Enabled)
-                    AutoStatus = $"Install Lifestream or teleport to {next.First().Location.Territory.Name} manually";
+                    AutoStatus = Loc.FDeferred("Install Lifestream or teleport to {0} manually", next.First().Location.Territory.Name);
                 else
                     AutoStatus = "Manual teleporting required";
                 return;
@@ -1695,7 +1695,7 @@ namespace GatherBuddy.AutoGather
                             
                             if (distance > CloseEnoughDistance)
                             {
-                                AutoStatus = $"Rushing to umbral node {nodeId} (Weather: {currentUmbralWeather}, {distance:F0}y)...";
+                                AutoStatus = Loc.FDeferred("Rushing to umbral node {0} (Weather: {1}, {2:F0}y)...", nodeId, currentUmbralWeather, distance);
                                 
                                 if (!Dalamud.Conditions[ConditionFlag.Mounted] && distance >= GatherBuddy.Config.AutoGatherConfig.MountUpDistance)
                                 {
@@ -1757,7 +1757,7 @@ namespace GatherBuddy.AutoGather
                 if (umbralNodes.Any())
                 {
                     allVisibleNodes = umbralNodes;
-                    AutoStatus = $"Targeting umbral nodes (Weather: {(UmbralNodes.UmbralWeatherType)currentWeather})...";
+                    AutoStatus = Loc.FDeferred("Targeting umbral nodes (Weather: {0})...", (UmbralNodes.UmbralWeatherType)currentWeather);
                 }
                 else
                 {
@@ -1794,7 +1794,7 @@ namespace GatherBuddy.AutoGather
                 var closestNode = targetableNodes.First();
                 var distance = Vector3.Distance(Player.Position, closestNode.Position);
                 
-                AutoStatus = $"Moving to Diadem node ({distance:F0}y)...";
+                AutoStatus = Loc.FDeferred("Moving to Diadem node ({0:F0}y)...", distance);
                 
                 Gatherable targetItem;
                 if (isUmbralWeather && hasUmbralItems && UmbralNodes.UmbralNodeData.Any(entry => entry.NodeId == closestNode.DataId))
@@ -1850,7 +1850,7 @@ namespace GatherBuddy.AutoGather
                 var targetPosition = potentialNodePositions.First();
                 var distance = Vector3.Distance(Player.Position, targetPosition);
                 
-                AutoStatus = $"Moving to next Diadem node ({distance:F0}y)...";
+                AutoStatus = Loc.FDeferred("Moving to next Diadem node ({0:F0}y)...", distance);
                 
                 if (!Dalamud.Conditions[ConditionFlag.Mounted] && distance >= GatherBuddy.Config.AutoGatherConfig.MountUpDistance)
                 {
@@ -2357,7 +2357,7 @@ namespace GatherBuddy.AutoGather
                         AutoRetainer.EnableMultiMode?.Invoke();
                         _autoRetainerMultiModeEnabled = true;
                     }
-                    AutoStatus = $"Waiting for retainers ({closestTime.Value}s remaining)...";
+                    AutoStatus = Loc.FDeferred("Waiting for retainers ({0}s remaining)...", closestTime.Value);
                     return true;
                 }
                 else
@@ -2391,7 +2391,7 @@ namespace GatherBuddy.AutoGather
                                         var charName = parts[0];
                                         var worldName = parts[1];
                                         
-                                        AutoStatus = $"Relogging to {charName}@{worldName}...";
+                                        AutoStatus = Loc.FDeferred("Relogging to {0}@{1}...", charName, worldName);
                                         
                                         var errorCode = Lifestream.ChangeCharacter(charName, worldName);
                                         if (errorCode == 0)

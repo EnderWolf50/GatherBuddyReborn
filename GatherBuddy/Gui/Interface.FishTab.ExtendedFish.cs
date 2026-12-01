@@ -148,7 +148,7 @@ public partial class Interface
                 [
                     new BaitOrder
                     {
-                        Name    = string.Intern(Loc.F("{0} and {1}", Loc.T(fish.Size.ToName()), Loc.T(fish.Speed.ToName()))),
+                        Name    = string.Intern($"{fish.Size.ToName()} and {fish.Speed.ToName()}"),
                         Fish    = null,
                         Icon    = Icons.FromSize(fish.Size),
                         Bite    = Bites.Unknown,
@@ -391,6 +391,12 @@ public partial class Interface
             }
         }
 
+        // The spearfishing entry keeps its English name; it is translated here, in the current language.
+        private static string BaitText(ExtendedFish fish, BaitOrder bait)
+            => fish.Data.IsSpearFish && bait.Fish == null
+                ? Loc.F("{0} and {1}", Loc.T(fish.Data.Size.ToName()), Loc.T(fish.Data.Speed.ToName()))
+                : bait.Name;
+
         private static void PrintBait(ExtendedFish fish, Territory territory, Vector2 iconSize, Vector2 smallIconSize)
         {
             if (fish.Bait.Length == 0)
@@ -457,7 +463,7 @@ public partial class Interface
                     {
                         using var group = ImRaii.Group();
                         ImGui.SetCursorPosY(pos + offsetSmall);
-                        ImUtf8.Text(bait.Name);
+                        ImUtf8.Text(BaitText(fish, bait));
                         ImGui.SetCursorPosY(pos + smallIconSize.Y + offsetSmall);
                         DrawTimeInterval(uptime, false, false);
                         printed = true;
@@ -466,7 +472,7 @@ public partial class Interface
 
                 ImGui.SetCursorPosY(pos + offsetBig);
                 if (!printed)
-                    ImUtf8.Text(bait.Name);
+                    ImUtf8.Text(BaitText(fish, bait));
                 if (idx == fish.Bait.Length - 1)
                     break;
 

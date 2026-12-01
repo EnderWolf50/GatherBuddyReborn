@@ -35,7 +35,7 @@ internal static class EnumLabels
     {
         BiteType.Weak      => Loc.T("Weak"),
         BiteType.Strong    => Loc.T("Strong"),
-        BiteType.Legendary => Loc.T("Legendary"),
+        BiteType.Legendary => Loc.IsActive ? Loc.T("Legendary tug") : "Legendary",
         BiteType.None      => Loc.T("None"),
         BiteType.Unknown   => Loc.T("Unknown"),
         _                  => value.ToString(),
