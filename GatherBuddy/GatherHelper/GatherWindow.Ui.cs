@@ -369,7 +369,7 @@ public class GatherWindow : Window
     {
         var       colorId = GatherBuddy.AutoGather.Enabled ? ColorId.GatherWindowAvailable.Value() : ColorId.GatherWindowText.Value();
         using var color = ImRaii.PushColor(ImGuiCol.Text, colorId);
-        if (ImGui.Selectable(Loc.F("Auto-Gather: {0}###toggle-button", GatherBuddy.AutoGather.AutoStatus)))
+        if (ImGui.Selectable(Loc.F("Auto-Gather: {0}###toggle-button", Loc.T(GatherBuddy.AutoGather.AutoStatus))))
         {
             GatherBuddy.AutoGather.Enabled = !GatherBuddy.AutoGather.Enabled;
         }

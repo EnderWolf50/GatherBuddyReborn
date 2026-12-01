@@ -17,10 +17,10 @@ namespace GatherBuddy.AutoGather.Lists;
 public class ManualOrderSortMode : ISortMode<AutoGatherList>
 {
     public ReadOnlySpan<byte> Name
-        => "Manual Order"u8;
+        => Loc.U8("Manual Order");
 
     public ReadOnlySpan<byte> Description
-        => "Sort by manually assigned order, with folders first."u8;
+        => Loc.U8("Sort by manually assigned order, with folders first.");
 
     public IEnumerable<FileSystem<AutoGatherList>.IPath> GetChildren(FileSystem<AutoGatherList>.Folder folder)
     {

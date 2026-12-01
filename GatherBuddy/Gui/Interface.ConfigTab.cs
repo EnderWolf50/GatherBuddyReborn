@@ -320,18 +320,18 @@ public partial class Interface
             var v = GatherBuddy.Config.AutoGatherConfig.SortingMethod;
             ImGui.SetNextItemWidth(150);
 
-            using var combo = ImRaii.Combo(Loc.T("Item Sorting Method"), v.ToString());
+            using var combo = ImRaii.Combo(Loc.T("Item Sorting Method"), EnumLabels.Name(v));
             ImGuiUtil.HoverTooltip(Loc.T("What method to use when sorting items internally"));
             if (!combo)
                 return;
 
-            if (ImGui.Selectable(AutoGatherConfig.SortingType.Location.ToString(), v == AutoGatherConfig.SortingType.Location))
+            if (ImGui.Selectable(EnumLabels.Name(AutoGatherConfig.SortingType.Location), v == AutoGatherConfig.SortingType.Location))
             {
                 GatherBuddy.Config.AutoGatherConfig.SortingMethod = AutoGatherConfig.SortingType.Location;
                 GatherBuddy.Config.Save();
             }
 
-            if (ImGui.Selectable(AutoGatherConfig.SortingType.None.ToString(), v == AutoGatherConfig.SortingType.None))
+            if (ImGui.Selectable(EnumLabels.Name(AutoGatherConfig.SortingType.None), v == AutoGatherConfig.SortingType.None))
             {
                 GatherBuddy.Config.AutoGatherConfig.SortingMethod = AutoGatherConfig.SortingType.None;
                 GatherBuddy.Config.Save();
@@ -452,7 +452,7 @@ public partial class Interface
         public static void DrawPreferredJobSelect()
         {
             var v       = GatherBuddy.Config.PreferredGatheringType;
-            var current = v == GatheringType.Multiple ? Loc.T("No Preference") : v.ToString();
+            var current = v == GatheringType.Multiple ? Loc.T("No Preference") : EnumLabels.Name(v);
             ImGui.SetNextItemWidth(SetInputWidth);
             using var combo = ImRaii.Combo(Loc.T("Preferred Job"), current);
             ImGuiUtil.HoverTooltip(
@@ -468,13 +468,13 @@ public partial class Interface
                 GatherBuddy.Config.Save();
             }
 
-            if (ImGui.Selectable(GatheringType.Miner.ToString(), v == GatheringType.Miner) && v != GatheringType.Miner)
+            if (ImGui.Selectable(EnumLabels.Name(GatheringType.Miner), v == GatheringType.Miner) && v != GatheringType.Miner)
             {
                 GatherBuddy.Config.PreferredGatheringType = GatheringType.Miner;
                 GatherBuddy.Config.Save();
             }
 
-            if (ImGui.Selectable(GatheringType.Botanist.ToString(), v == GatheringType.Botanist) && v != GatheringType.Botanist)
+            if (ImGui.Selectable(EnumLabels.Name(GatheringType.Botanist), v == GatheringType.Botanist) && v != GatheringType.Botanist)
             {
                 GatherBuddy.Config.PreferredGatheringType = GatheringType.Botanist;
                 GatherBuddy.Config.Save();

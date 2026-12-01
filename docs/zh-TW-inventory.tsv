@@ -112,15 +112,15 @@ f7f692ad9e	GatherBuddy.GameData/Data/UmbralNodes.cs	109	log	-	✗ Umbral item {0
 9dca5aa411	GatherBuddy.GameData/Data/UmbralNodes.cs	120	log	-	✗ No world positions found for umbral node {0}			
 ace8d6cbca	GatherBuddy.GameData/Data/UmbralNodes.cs	124	log	-	Umbral validation complete. {0} valid items, {1} nodes with positions.			
 2ad595f523	GatherBuddy.GameData/Data/UmbralNodes.cs	125	log	-	Umbral items will be handled by AutoGather umbral logic.			
-7caa0853e6	GatherBuddy.GameData/Enums/HookSet.cs	24	translate	P1	Unknown			in GatherBuddy.GameData, which cannot reference Loc; left English
-25e5e3162d	GatherBuddy.GameData/Enums/HookSet.cs	25	translate	P1	Precise			in GatherBuddy.GameData, which cannot reference Loc; left English
-d5be1b95a4	GatherBuddy.GameData/Enums/HookSet.cs	26	translate	P1	Powerful			in GatherBuddy.GameData, which cannot reference Loc; left English
-9da9929211	GatherBuddy.GameData/Enums/HookSet.cs	27	translate	P1	Regular			in GatherBuddy.GameData, which cannot reference Loc; left English
-5dd3777a62	GatherBuddy.GameData/Enums/HookSet.cs	28	translate	P1	Double			in GatherBuddy.GameData, which cannot reference Loc; left English
-7ab5874e28	GatherBuddy.GameData/Enums/HookSet.cs	29	translate	P1	Triple			in GatherBuddy.GameData, which cannot reference Loc; left English
-d828016dae	GatherBuddy.GameData/Enums/HookSet.cs	30	translate	P1	Stellar			in GatherBuddy.GameData, which cannot reference Loc; left English
-366d6c081c	GatherBuddy.GameData/Enums/HookSet.cs	31	translate	P1	None			in GatherBuddy.GameData, which cannot reference Loc; left English
-9dbd660559	GatherBuddy.GameData/Enums/HookSet.cs	32	translate	P1	Invalid			in GatherBuddy.GameData, which cannot reference Loc; left English
+7caa0853e6	GatherBuddy.GameData/Enums/HookSet.cs	24	translate	P1	Unknown		未知	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+25e5e3162d	GatherBuddy.GameData/Enums/HookSet.cs	25	translate	P1	Precise		精準	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+d5be1b95a4	GatherBuddy.GameData/Enums/HookSet.cs	26	translate	P1	Powerful		強力	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+9da9929211	GatherBuddy.GameData/Enums/HookSet.cs	27	translate	P1	Regular		一般	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+5dd3777a62	GatherBuddy.GameData/Enums/HookSet.cs	28	translate	P1	Double		雙重	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+7ab5874e28	GatherBuddy.GameData/Enums/HookSet.cs	29	translate	P1	Triple		三重	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+d828016dae	GatherBuddy.GameData/Enums/HookSet.cs	30	translate	P1	Stellar		Stellar	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+366d6c081c	GatherBuddy.GameData/Enums/HookSet.cs	31	translate	P1	None		無	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
+9dbd660559	GatherBuddy.GameData/Enums/HookSet.cs	32	translate	P1	Invalid		無效	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
 548c861808	GatherBuddy.GameData/Enums/Patch.cs	101	preserve	-	???			
 ae8f48bd7b	GatherBuddy.GameData/Enums/Patch.cs	101	preserve	-	{0}.{1}			
 b90f2569b8	GatherBuddy.GameData/Enums/Patch.cs	107	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0		in GatherBuddy.GameData, which cannot reference Loc; left English
@@ -158,24 +158,24 @@ b1c57979fa	GatherBuddy.GameData/Enums/Patch.cs	138	translate	P1	Crossroads			in 
 565a3a8566	GatherBuddy.GameData/Enums/Patch.cs	139	translate	P1	Seekers of Eternity	Seekers of Eternity=探究永久之人#Achievement:3633:1		in GatherBuddy.GameData, which cannot reference Loc; left English
 9d3374535d	GatherBuddy.GameData/Enums/Patch.cs	140	translate	P1	The Promise of Tomorrow	The Promise of Tomorrow=迎向明日的路標#Quest:70909:0		in GatherBuddy.GameData, which cannot reference Loc; left English
 56ef68f705	GatherBuddy.GameData/Enums/Patch.cs	141	translate	P1	Unknown			in GatherBuddy.GameData, which cannot reference Loc; left English
-a5ca6fcdbc	GatherBuddy.GameData/Enums/SpearfishSize.cs	19	translate	P1	Unknown Size			in GatherBuddy.GameData, which cannot reference Loc; left English
-44d4c7bcf3	GatherBuddy.GameData/Enums/SpearfishSize.cs	20	translate	P1	Small			in GatherBuddy.GameData, which cannot reference Loc; left English
-ae6434fa55	GatherBuddy.GameData/Enums/SpearfishSize.cs	21	translate	P1	Average			in GatherBuddy.GameData, which cannot reference Loc; left English
-bc0fec61eb	GatherBuddy.GameData/Enums/SpearfishSize.cs	22	translate	P1	Large	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-37aeb37bad	GatherBuddy.GameData/Enums/SpearfishSize.cs	23	translate	P1	No Size			in GatherBuddy.GameData, which cannot reference Loc; left English
-7c61a602a2	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	28	translate	P1	Unknown Speed			in GatherBuddy.GameData, which cannot reference Loc; left English
-29aa2a4895	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	29	translate	P1	Super Slow			in GatherBuddy.GameData, which cannot reference Loc; left English
-6341f04909	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	30	translate	P1	Extremely Slow			in GatherBuddy.GameData, which cannot reference Loc; left English
-eb94bbb677	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	31	translate	P1	Very Slow			in GatherBuddy.GameData, which cannot reference Loc; left English
-53af11b80e	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	32	translate	P1	Slow			in GatherBuddy.GameData, which cannot reference Loc; left English
-ebde530215	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	33	translate	P1	Average			in GatherBuddy.GameData, which cannot reference Loc; left English
-5c86f23a1a	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	34	translate	P1	Fast			in GatherBuddy.GameData, which cannot reference Loc; left English
-22c8d4b646	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	35	translate	P1	Very Fast			in GatherBuddy.GameData, which cannot reference Loc; left English
-4caa79f181	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	36	translate	P1	Extremely Fast			in GatherBuddy.GameData, which cannot reference Loc; left English
-eef62f0794	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	37	translate	P1	Super Fast			in GatherBuddy.GameData, which cannot reference Loc; left English
-6d4557d9f3	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	38	translate	P1	Hyper Fast			in GatherBuddy.GameData, which cannot reference Loc; left English
-eec6f77c81	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	39	translate	P1	Mega Fast			in GatherBuddy.GameData, which cannot reference Loc; left English
-89cbdf6f41	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	40	translate	P1	No Speed			in GatherBuddy.GameData, which cannot reference Loc; left English
+a5ca6fcdbc	GatherBuddy.GameData/Enums/SpearfishSize.cs	19	translate	P1	Unknown Size		未知大小	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+44d4c7bcf3	GatherBuddy.GameData/Enums/SpearfishSize.cs	20	translate	P1	Small		小	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+ae6434fa55	GatherBuddy.GameData/Enums/SpearfishSize.cs	21	translate	P1	Average		一般	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+bc0fec61eb	GatherBuddy.GameData/Enums/SpearfishSize.cs	22	translate	P1	Large	!Large=大型#Addon:5654:0;!Large=大#Addon:6371:0;!Large=較大#Addon:7976:0;!Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0	大尺寸	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+37aeb37bad	GatherBuddy.GameData/Enums/SpearfishSize.cs	23	translate	P1	No Size		無大小	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+7c61a602a2	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	28	translate	P1	Unknown Speed		未知速度	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+29aa2a4895	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	29	translate	P1	Super Slow		超級慢	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+6341f04909	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	30	translate	P1	Extremely Slow		極慢	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+eb94bbb677	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	31	translate	P1	Very Slow		非常慢	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+53af11b80e	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	32	translate	P1	Slow		慢	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+ebde530215	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	33	translate	P1	Average		一般	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+5c86f23a1a	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	34	translate	P1	Fast		快	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+22c8d4b646	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	35	translate	P1	Very Fast		非常快	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+4caa79f181	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	36	translate	P1	Extremely Fast		極快	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+eef62f0794	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	37	translate	P1	Super Fast		超級快	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+6d4557d9f3	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	38	translate	P1	Hyper Fast		超高速	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+eec6f77c81	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	39	translate	P1	Mega Fast		極超高速	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
+89cbdf6f41	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	40	translate	P1	No Speed		無速度	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
 549d2b3fc7	GatherBuddy.GameData/Enums/SpearfishSpeed.cs	41	preserve	-	{0}			
 a0eb3d1ffb	GatherBuddy.GameData/GameData.cs	93	log	-	Collected {NumWeathers} different Weathers.			
 4062fd1dce	GatherBuddy.GameData/GameData.cs	107	log	-	Collected {NumWeatherTerritories} different territories with dynamic weather.			
@@ -244,7 +244,7 @@ b342502aa3	GatherBuddy/AutoGather/AutoGather.Actions.cs	258	translate	P0	Bait '{
 908761865b	GatherBuddy/AutoGather/AutoGather.Actions.cs	265	log	-	Unknown error when switching bait. Auto-gather cannot continue.			
 3a380ac489	GatherBuddy/AutoGather/AutoGather.Actions.cs	282	log	-	[AutoGather] Enabling Snagging for {0}			
 b61bf6e0ff	GatherBuddy/AutoGather/AutoGather.Actions.cs	288	log	-	[AutoGather] Disabling Snagging for {0}			
-f8ba834e21	GatherBuddy/AutoGather/AutoGather.Actions.cs	441	preserve	-	Calculating best action sequence...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+f8ba834e21	GatherBuddy/AutoGather/AutoGather.Actions.cs	441	translate	P1	Calculating best action sequence...		正在計算最佳技能順序……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 0ee4641f39	GatherBuddy/AutoGather/AutoGather.AutoHook.cs	40	log	-	[AutoGather] AutoHook not available, skipping preset generation			
 9631c2c17e	GatherBuddy/AutoGather/AutoGather.AutoHook.cs	62	log	-	[AutoGather] Re-enabled existing AutoHook preset '{0}'			
 59492402c9	GatherBuddy/AutoGather/AutoGather.AutoHook.cs	82	log	-	[AutoGather] Target fish {0} first predator not met, using prerequisite fish {1} for preset			
@@ -337,7 +337,7 @@ c6b635deb0	GatherBuddy/AutoGather/AutoGather.Movement.cs	33	log	-	Dismount	Dismo
 e9f8dc2de0	GatherBuddy/AutoGather/AutoGather.Movement.cs	35	log	-	Wait for not in flight			
 4293ce543d	GatherBuddy/AutoGather/AutoGather.Movement.cs	36	log	-	Dismount 2	Dismount=跳下#Addon:637:0		
 0819dff674	GatherBuddy/AutoGather/AutoGather.Movement.cs	37	log	-	Wait for dismount			
-2882daa687	GatherBuddy/AutoGather/AutoGather.Movement.cs	118	preserve	-	Waiting for GP to regenerate...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+2882daa687	GatherBuddy/AutoGather/AutoGather.Movement.cs	118	translate	P1	Waiting for GP to regenerate...		正在等待採集力恢復……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 afc6d7b440	GatherBuddy/AutoGather/AutoGather.Movement.cs	135	translate	P0	Insufficient Perception to gather this item. Required: {0}, current: {1}	!Insufficient=供少於求#Addon:15184:0;Perception=鑑別力#Addon:278:0	鑑別力不足，無法採集此道具。需要：{0}，目前：{1}	
 2ccd3b57c1	GatherBuddy/AutoGather/AutoGather.Movement.cs	174	log	-	[Umbral] Skipping job switch at node after umbral gathering (staying on {0})			
 d516bfcca5	GatherBuddy/AutoGather/AutoGather.Movement.cs	267	log	-	Setting rotation to {0}			
@@ -349,15 +349,15 @@ dd764233fe	GatherBuddy/AutoGather/AutoGather.Movement.cs	316	log	-	Query.Mesh.Ne
 74a555f57e	GatherBuddy/AutoGather/AutoGather.Movement.cs	419	translate	P0	Couldn't find an attuned aetheryte to teleport to.		找不到可傳送的已共鳴乙太之光。	
 5d6ccddd77	GatherBuddy/AutoGather/AutoGather.Movement.cs	423	log	-	[MoveToTerritory] Teleporting to {0}			
 9fc0b3e088	GatherBuddy/AutoGather/AutoGather.Purify.cs	23	translate	P0	[GatherBuddyReborn] Aetherial reduction is enabled, but the relevant quest has not been completed yet. The feature has been disabled.	Aetherial Reduction=精選#Addon:2160:0;Aetherial Reduction=關於精選#CustomTalk:721172:64	[GatherBuddyReborn] 已啟用精選，但尚未完成相關任務。此功能已停用。	
-a8fed88145	GatherBuddy/AutoGather/AutoGather.Purify.cs	67	preserve	-	Aetherial reduction	Aetherial Reduction=精選#Addon:2160:0;Aetherial Reduction=關於精選#CustomTalk:721172:64		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+a8fed88145	GatherBuddy/AutoGather/AutoGather.Purify.cs	67	translate	P1	Aetherial reduction	Aetherial Reduction=精選#Addon:2160:0;Aetherial Reduction=關於精選#CustomTalk:721172:64	精選	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 f8fffef161	GatherBuddy/AutoGather/AutoGather.Purify.cs	77	log	-	Reduce first item	Reduce=開始精選#Addon:2176:0		
 21dc977487	GatherBuddy/AutoGather/AutoGather.Purify.cs	78	log	-	Wait until first item reduction is complete			
 c6805cb16c	GatherBuddy/AutoGather/AutoGather.Purify.cs	80	log	-	Start auto reduction			
 8601096051	GatherBuddy/AutoGather/AutoGather.Purify.cs	81	log	-	Wait until all items have been reduced			
 486fd75268	GatherBuddy/AutoGather/AutoGather.Repair.cs	79	translate	P0	Your gear is almost broken. Repair it before enabling Auto-Gather.	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0	你的裝備快要損壞了。請在啟用自動採集前修理。	
-52f9cea44e	GatherBuddy/AutoGather/AutoGather.Repair.cs	80	preserve	-	Repairs needed.	Repairs=修理#Addon:850:0		sets AutoStatus, returned by IPC; left English
-3b6bca2fcc	GatherBuddy/AutoGather/AutoGather.Repair.cs	86	preserve	-	Repairs needed, but no repair job found.	Repairs=修理#Addon:850:0		sets AutoStatus, returned by IPC; left English
-fda0a75b5c	GatherBuddy/AutoGather/AutoGather.Repair.cs	91	preserve	-	Repairs needed, but no dark matter found.	Repairs=修理#Addon:850:0;Dark Matter=黑暗物質#Addon:858:0;Dark Matter=黑暗物質消耗#Addon:14927:0		sets AutoStatus, returned by IPC; left English
+52f9cea44e	GatherBuddy/AutoGather/AutoGather.Repair.cs	80	translate	P1	Repairs needed.	Repairs=修理#Addon:850:0	需要修理。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+3b6bca2fcc	GatherBuddy/AutoGather/AutoGather.Repair.cs	86	translate	P1	Repairs needed, but no repair job found.	Repairs=修理#Addon:850:0	需要修理，但找不到可修理的職業。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+fda0a75b5c	GatherBuddy/AutoGather/AutoGather.Repair.cs	91	translate	P1	Repairs needed, but no dark matter found.	Repairs=修理#Addon:850:0;Dark Matter=黑暗物質#Addon:858:0;Dark Matter=黑暗物質消耗#Addon:14927:0	需要修理，但找不到黑暗物質。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 2f74a36b2d	GatherBuddy/AutoGather/AutoGather.Repair.cs	95	preserve	-	Repairing...			
 368c32de7c	GatherBuddy/AutoGather/AutoGather.Repair.cs	102	log	-	Wait until repair menu is ready.			
 fa940de15b	GatherBuddy/AutoGather/AutoGather.Repair.cs	104	log	-	Repairing all.			
@@ -366,9 +366,9 @@ a7f1d0a619	GatherBuddy/AutoGather/AutoGather.Repair.cs	107	log	-	Confirm repairs
 d12c665a0a	GatherBuddy/AutoGather/AutoGather.Repair.cs	108	log	-	Wait for repairs.			
 88fb0242f4	GatherBuddy/AutoGather/AutoGather.Repair.cs	110	log	-	Close repair menu.			
 cb1bf232d6	GatherBuddy/AutoGather/AutoGather.Repair.cs	136	translate	P0	Your gear is almost broken. Repair it before enabling Auto-Gather.	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0	你的裝備快要損壞了。請在啟用自動採集前修理。	
-b23cff560c	GatherBuddy/AutoGather/AutoGather.Repair.cs	137	preserve	-	Repairs needed.	Repairs=修理#Addon:850:0		sets AutoStatus, returned by IPC; left English
-2a3556970f	GatherBuddy/AutoGather/AutoGather.Repair.cs	143	preserve	-	Repairs needed, but no repair job found.	Repairs=修理#Addon:850:0		sets AutoStatus, returned by IPC; left English
-81c924a4c8	GatherBuddy/AutoGather/AutoGather.Repair.cs	148	preserve	-	Repairs needed, but no dark matter found.	Repairs=修理#Addon:850:0;Dark Matter=黑暗物質#Addon:858:0;Dark Matter=黑暗物質消耗#Addon:14927:0		sets AutoStatus, returned by IPC; left English
+b23cff560c	GatherBuddy/AutoGather/AutoGather.Repair.cs	137	translate	P1	Repairs needed.	Repairs=修理#Addon:850:0	需要修理。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+2a3556970f	GatherBuddy/AutoGather/AutoGather.Repair.cs	143	translate	P1	Repairs needed, but no repair job found.	Repairs=修理#Addon:850:0	需要修理，但找不到可修理的職業。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+81c924a4c8	GatherBuddy/AutoGather/AutoGather.Repair.cs	148	translate	P1	Repairs needed, but no dark matter found.	Repairs=修理#Addon:850:0;Dark Matter=黑暗物質#Addon:858:0;Dark Matter=黑暗物質消耗#Addon:14927:0	需要修理，但找不到黑暗物質。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 d0360cdc82	GatherBuddy/AutoGather/AutoGather.Repair.cs	152	preserve	-	Repairing...			
 51b5d60d1f	GatherBuddy/AutoGather/AutoGather.Repair.cs	170	log	-	Wait until fishing stopped.			
 c42799c8e6	GatherBuddy/AutoGather/AutoGather.Repair.cs	178	log	-	Wait until repair menu is ready.			
@@ -415,7 +415,7 @@ f66445d6b7	GatherBuddy/AutoGather/AutoGather.Ui.cs	166	translate	P2	Add Offset
 845d52cade	GatherBuddy/AutoGather/AutoGather.Ui.cs	189	translate	P1	Mount Roulette	Mount Roulette=隨機坐騎#GeneralAction:9:0	隨機坐騎	
 fd37e9bfc7	GatherBuddy/AutoGather/AutoGather.Var.cs	59	internal-id	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
 03e15d5e72	GatherBuddy/AutoGather/AutoGather.Var.cs	64	preserve	-	GatheringMasterpiece			
-28d378410f	GatherBuddy/AutoGather/AutoGather.Var.cs	151	preserve	-	Idle			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+28d378410f	GatherBuddy/AutoGather/AutoGather.Var.cs	151	translate	P1	Idle		閒置	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 7d32a57fe0	GatherBuddy/AutoGather/AutoGather.Var.cs	209	internal-id	-	Gathering	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		
 45bdf48ff2	GatherBuddy/AutoGather/AutoGather.Var.cs	212	preserve	-	GatheringMasterpiece			
 154e661b6b	GatherBuddy/AutoGather/AutoGather.Var.cs	215	internal-id	-	Materialize			
@@ -439,46 +439,46 @@ bc3544b88e	GatherBuddy/AutoGather/AutoGather.cs	244	log	-	Lifestream not found o
 2080d0684a	GatherBuddy/AutoGather/AutoGather.cs	261	log	-	Failed to disable Quick Gathering: {0}			
 408d4e6729	GatherBuddy/AutoGather/AutoGather.cs	293	log	-	Temporarily disabled AutoRetainer integration while in Diadem/Firmament			
 26a54e2a4f	GatherBuddy/AutoGather/AutoGather.cs	301	log	-	Re-enabled AutoRetainer integration after leaving Diadem/Firmament			
-0d00a50e83	GatherBuddy/AutoGather/AutoGather.cs	380	preserve	-	Waiting for Navmesh...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-4473c19d91	GatherBuddy/AutoGather/AutoGather.cs	387	preserve	-	vnavmesh communication failed. Do you have it installed??			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+0d00a50e83	GatherBuddy/AutoGather/AutoGather.cs	380	translate	P1	Waiting for Navmesh...		正在等待 Navmesh……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+4473c19d91	GatherBuddy/AutoGather/AutoGather.cs	387	translate	P1	vnavmesh communication failed. Do you have it installed??		與 vnavmesh 通訊失敗。你有安裝它嗎？？	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 23c8ca8882	GatherBuddy/AutoGather/AutoGather.cs	403	translate	P0	You are not on your home world, some items will not be gatherable.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	你不在原始 World，部分道具將無法採集。	
-8d1acbf433	GatherBuddy/AutoGather/AutoGather.cs	409	preserve	-	Refreshing timers...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+8d1acbf433	GatherBuddy/AutoGather/AutoGather.cs	409	translate	P1	Refreshing timers...		正在重新整理計時器……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 d1bf9748e7	GatherBuddy/AutoGather/AutoGather.cs	416	preserve	-	Gathering...			
-31120d32ab	GatherBuddy/AutoGather/AutoGather.cs	416	preserve	-	Player is busy...	Player=玩家#Addon:973:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-bae316feb6	GatherBuddy/AutoGather/AutoGather.cs	432	preserve	-	Inventory is full	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0		sets AutoStatus, returned by IPC; left English
+31120d32ab	GatherBuddy/AutoGather/AutoGather.cs	416	translate	P1	Player is busy...	Player=玩家#Addon:973:0	玩家忙碌中……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+bae316feb6	GatherBuddy/AutoGather/AutoGather.cs	432	translate	P1	Inventory is full	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	背包已滿	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 bb716b2b75	GatherBuddy/AutoGather/AutoGather.cs	456	log	-	timed/weather fish available			
 fefe21b248	GatherBuddy/AutoGather/AutoGather.cs	457	log	-	current timed fish window ended			
 e55c45a628	GatherBuddy/AutoGather/AutoGather.cs	458	log	-	[AutoGather] {0} - quitting fishing to pursue new target			
 e1b83c93bc	GatherBuddy/AutoGather/AutoGather.cs	476	translate	P0	You have fish on your auto-gather list but you have not opted in to fishing data collection. Auto-gather cannot continue. Please enable fishing data collection in your configuration options or remove fish from your auto-gather lists.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你的自動採集清單中有魚，但你尚未同意提供釣魚資料。無法繼續自動採集。請在設定選項中啟用提供釣魚資料，或將魚從自動採集清單中移除。	
 fe2996ca7c	GatherBuddy/AutoGather/AutoGather.cs	497	preserve	-	Gathering...			
-05c31ab905	GatherBuddy/AutoGather/AutoGather.cs	535	preserve	-	Advanced unstuck in progress!	Advanced=高級#Addon:12387:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+05c31ab905	GatherBuddy/AutoGather/AutoGather.cs	535	translate	P1	Advanced unstuck in progress!	!Advanced=高級#Addon:12387:0	正在進行進階脫困！	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 ba785aea35	GatherBuddy/AutoGather/AutoGather.cs	560	translate	P0	Unable to pick a collectability increasing action to use. Make sure that at least one of the collectable actions is enabled.		無法選出可提高收藏價值的技能。請確認至少啟用了一個收藏品技能。	
 6feefeb8b2	GatherBuddy/AutoGather/AutoGather.cs	580	log	-	[AutoGather] Finished spearfishing, updating catches			
 7e0b16ec21	GatherBuddy/AutoGather/AutoGather.cs	582	log	-	[AutoGather] Was at shadow node: {0}			
 6298394388	GatherBuddy/AutoGather/AutoGather.cs	587	log	-	[AutoGather] Finished fishing at shadow node, clearing session data to allow respawn			
-be9d8749f6	GatherBuddy/AutoGather/AutoGather.cs	613	preserve	-	Advanced unstuck in progress!	Advanced=高級#Addon:12387:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-4b6866451c	GatherBuddy/AutoGather/AutoGather.cs	619	preserve	-	Generating path...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+be9d8749f6	GatherBuddy/AutoGather/AutoGather.cs	613	translate	P1	Advanced unstuck in progress!	!Advanced=高級#Addon:12387:0	正在進行進階脫困！	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+4b6866451c	GatherBuddy/AutoGather/AutoGather.cs	619	translate	P1	Generating path...		正在產生路徑……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 41d7ea484b	GatherBuddy/AutoGather/AutoGather.cs	662	log	-	[Umbral] Weather changed to umbral ({0}) - leaving Diadem for clean state			
 05aeae75b8	GatherBuddy/AutoGather/AutoGather.cs	671	log	-	[Umbral] Weather changed to normal ({0}) - leaving Diadem for clean state			
 6e89c60b68	GatherBuddy/AutoGather/AutoGather.cs	681	log	-	[Umbral] Weather changed to normal with only umbral items - leaving Diadem			
 92a48e0d7c	GatherBuddy/AutoGather/AutoGather.cs	716	log	-	[Umbral] Gathered umbral node - leaving Diadem to reset session			
-f8afad64c2	GatherBuddy/AutoGather/AutoGather.cs	740	preserve	-	Waiting in Diadem for umbral weather...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-f7a8e5a31c	GatherBuddy/AutoGather/AutoGather.cs	760	preserve	-	Traveling to Diadem for umbral items...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-92ac7cd8dc	GatherBuddy/AutoGather/AutoGather.cs	813	preserve	-	No available items to gather	Available Items=可領取道具#Addon:11431:0;Available Items=商品列表#Addon:14645:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-9351bda46d	GatherBuddy/AutoGather/AutoGather.cs	832	preserve	-	Waiting for Gathering Point... (No Nav Mode)	Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-9806579d22	GatherBuddy/AutoGather/AutoGather.cs	850	preserve	-	Closing gathering window before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-5892535598	GatherBuddy/AutoGather/AutoGather.cs	854	preserve	-	Using aethernet...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-aba627ae3b	GatherBuddy/AutoGather/AutoGather.cs	905	preserve	-	Closing fishing before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-fefe6cf827	GatherBuddy/AutoGather/AutoGather.cs	912	preserve	-	Closing gathering window before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-63e1e76aa5	GatherBuddy/AutoGather/AutoGather.cs	917	preserve	-	Teleporting to housing ward...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+f8afad64c2	GatherBuddy/AutoGather/AutoGather.cs	740	translate	P1	Waiting in Diadem for umbral weather...		正在雲冠群島等待靈屬性天氣……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+f7a8e5a31c	GatherBuddy/AutoGather/AutoGather.cs	760	translate	P1	Traveling to Diadem for umbral items...		正在前往雲冠群島採集靈屬性天氣道具……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+92ac7cd8dc	GatherBuddy/AutoGather/AutoGather.cs	813	translate	P1	No available items to gather	!Available Items=可領取道具#Addon:11431:0;!Available Items=商品列表#Addon:14645:0	沒有可採集的道具	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+9351bda46d	GatherBuddy/AutoGather/AutoGather.cs	832	translate	P1	Waiting for Gathering Point... (No Nav Mode)	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0;gathering point=採集點#glossary	正在等待採集點……（無導航模式）	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+9806579d22	GatherBuddy/AutoGather/AutoGather.cs	850	translate	P1	Closing gathering window before teleport...		傳送前正在關閉採集視窗……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+5892535598	GatherBuddy/AutoGather/AutoGather.cs	854	translate	P1	Using aethernet...		正在使用都市傳送網……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+aba627ae3b	GatherBuddy/AutoGather/AutoGather.cs	905	translate	P1	Closing fishing before teleport...		傳送前正在結束釣魚……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+fefe6cf827	GatherBuddy/AutoGather/AutoGather.cs	912	translate	P1	Closing gathering window before teleport...		傳送前正在關閉採集視窗……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+63e1e76aa5	GatherBuddy/AutoGather/AutoGather.cs	917	translate	P1	Teleporting to housing ward...		正在傳送到住宅區……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 b43051d4ad	GatherBuddy/AutoGather/AutoGather.cs	922	preserve	-	mist 1 1			
 e406b460d8	GatherBuddy/AutoGather/AutoGather.cs	923	preserve	-	goblet 1 1			
 67d393f714	GatherBuddy/AutoGather/AutoGather.cs	924	preserve	-	lavender 1 1			
 0cd52cb63a	GatherBuddy/AutoGather/AutoGather.cs	925	preserve	-	empyreum 1 1			
 256290b149	GatherBuddy/AutoGather/AutoGather.cs	926	preserve	-	shirogane 1 1			
 bd7914de2c	GatherBuddy/AutoGather/AutoGather.cs	927	preserve	-				
-afe0245c1e	GatherBuddy/AutoGather/AutoGather.cs	952	preserve	-	Moving to aetheryte...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-08e413283d	GatherBuddy/AutoGather/AutoGather.cs	960	preserve	-	Closing gathering window before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+afe0245c1e	GatherBuddy/AutoGather/AutoGather.cs	952	translate	P1	Moving to aetheryte...		正在移動到乙太之光……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+08e413283d	GatherBuddy/AutoGather/AutoGather.cs	960	translate	P1	Closing gathering window before teleport...		傳送前正在關閉採集視窗……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 9c29c3d69d	GatherBuddy/AutoGather/AutoGather.cs	964	preserve	-	Teleporting...			
 28250020c6	GatherBuddy/AutoGather/AutoGather.cs	977	preserve	-	 			
 d555683776	GatherBuddy/AutoGather/AutoGather.cs	1007	preserve	-	SelectString			
@@ -486,68 +486,68 @@ d555683776	GatherBuddy/AutoGather/AutoGather.cs	1007	preserve	-	SelectString
 f884c09f0f	GatherBuddy/AutoGather/AutoGather.cs	1009	preserve	-	SelectYesno			
 26cf550a9f	GatherBuddy/AutoGather/AutoGather.cs	1010	preserve	-	ContentsFinderConfirm			
 95a43a183e	GatherBuddy/AutoGather/AutoGather.cs	1011	log	-	Addons: {0}, {1}, {2}, {3}			
-98e40a9a90	GatherBuddy/AutoGather/AutoGather.cs	1014	preserve	-	Moving to Diadem NPC...	NPC=NPC#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+98e40a9a90	GatherBuddy/AutoGather/AutoGather.cs	1014	translate	P1	Moving to Diadem NPC...	NPC=NPC#glossary	正在移動到雲冠群島的 NPC……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 8631d4244e	GatherBuddy/AutoGather/AutoGather.cs	1079	preserve	-	Install Lifestream or teleport to {0} manually			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-209645defb	GatherBuddy/AutoGather/AutoGather.cs	1081	preserve	-	Manual teleporting required			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-69bbefc41f	GatherBuddy/AutoGather/AutoGather.cs	1088	preserve	-	Install Lifestream to access housing wards			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-5dbcf38544	GatherBuddy/AutoGather/AutoGather.cs	1170	preserve	-	Can not teleport when bound by duty			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-0a5cd794df	GatherBuddy/AutoGather/AutoGather.cs	1186	preserve	-	Waiting in Diadem for next umbral weather...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-cc7d412e2f	GatherBuddy/AutoGather/AutoGather.cs	1204	preserve	-	Waiting for current action to complete before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-41dc07fd57	GatherBuddy/AutoGather/AutoGather.cs	1210	preserve	-	Waiting for current tasks to complete before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-bf1e451531	GatherBuddy/AutoGather/AutoGather.cs	1216	preserve	-	Waiting after recent node interaction before teleport...	node=採集點#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+209645defb	GatherBuddy/AutoGather/AutoGather.cs	1081	translate	P1	Manual teleporting required		需要手動傳送	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+69bbefc41f	GatherBuddy/AutoGather/AutoGather.cs	1088	translate	P1	Install Lifestream to access housing wards		安裝 Lifestream 才能前往住宅區	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+5dbcf38544	GatherBuddy/AutoGather/AutoGather.cs	1170	translate	P1	Can not teleport when bound by duty		任務中無法傳送	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+0a5cd794df	GatherBuddy/AutoGather/AutoGather.cs	1186	translate	P1	Waiting in Diadem for next umbral weather...		正在雲冠群島等待下一次靈屬性天氣……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+cc7d412e2f	GatherBuddy/AutoGather/AutoGather.cs	1204	translate	P1	Waiting for current action to complete before teleport...		傳送前正在等待目前的動作完成……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+41dc07fd57	GatherBuddy/AutoGather/AutoGather.cs	1210	translate	P1	Waiting for current tasks to complete before teleport...		傳送前正在等待目前的工作完成……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+bf1e451531	GatherBuddy/AutoGather/AutoGather.cs	1216	translate	P1	Waiting after recent node interaction before teleport...	node=採集點#glossary	剛與採集點互動，傳送前正在等待……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 32e6e1e3d5	GatherBuddy/AutoGather/AutoGather.cs	1220	preserve	-	Teleporting...			
 8ce09f0966	GatherBuddy/AutoGather/AutoGather.cs	1261	log	-	[Umbral] Skipping job switch in Diadem after umbral gathering (staying on {0})			
-c409a58a54	GatherBuddy/AutoGather/AutoGather.cs	1290	preserve	-	Fell out of control loop unexpectedly. Please report this error.	Out of Control=不受控制#Status:2405:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-c1c86ea687	GatherBuddy/AutoGather/AutoGather.cs	1330	preserve	-	Closing fishing before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-5e7e38344f	GatherBuddy/AutoGather/AutoGather.cs	1335	preserve	-	Teleporting to housing ward...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+c409a58a54	GatherBuddy/AutoGather/AutoGather.cs	1290	translate	P1	Fell out of control loop unexpectedly. Please report this error.	!Out of Control=不受控制#Status:2405:0	意外跳出控制迴圈。請回報此錯誤。	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+c1c86ea687	GatherBuddy/AutoGather/AutoGather.cs	1330	translate	P1	Closing fishing before teleport...		傳送前正在結束釣魚……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+5e7e38344f	GatherBuddy/AutoGather/AutoGather.cs	1335	translate	P1	Teleporting to housing ward...		正在傳送到住宅區……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 54830b7f5a	GatherBuddy/AutoGather/AutoGather.cs	1340	preserve	-	mist 1 1			
 c2fb39fe57	GatherBuddy/AutoGather/AutoGather.cs	1341	preserve	-	goblet 1 1			
 669e2d8fb8	GatherBuddy/AutoGather/AutoGather.cs	1342	preserve	-	lavender 1 1			
 d11820390b	GatherBuddy/AutoGather/AutoGather.cs	1343	preserve	-	empyreum 1 1			
 806c0eef2d	GatherBuddy/AutoGather/AutoGather.cs	1344	preserve	-	shirogane 1 1			
 c95a8f811b	GatherBuddy/AutoGather/AutoGather.cs	1345	preserve	-				
-09685c47ec	GatherBuddy/AutoGather/AutoGather.cs	1368	preserve	-	Moving to aetheryte...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-2ec2c444e8	GatherBuddy/AutoGather/AutoGather.cs	1381	preserve	-	Closing fishing before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+09685c47ec	GatherBuddy/AutoGather/AutoGather.cs	1368	translate	P1	Moving to aetheryte...		正在移動到乙太之光……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+2ec2c444e8	GatherBuddy/AutoGather/AutoGather.cs	1381	translate	P1	Closing fishing before teleport...		傳送前正在結束釣魚……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 35c7eec4f1	GatherBuddy/AutoGather/AutoGather.cs	1385	preserve	-	Teleporting...			
 b00b70d79c	GatherBuddy/AutoGather/AutoGather.cs	1388	preserve	-	 			
-b7ca1b0bd8	GatherBuddy/AutoGather/AutoGather.cs	1403	preserve	-	Can not teleport when bound by duty			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+b7ca1b0bd8	GatherBuddy/AutoGather/AutoGather.cs	1403	translate	P1	Can not teleport when bound by duty		任務中無法傳送	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 ecd2cf67b0	GatherBuddy/AutoGather/AutoGather.cs	1428	preserve	-	SelectString			
 44426c7217	GatherBuddy/AutoGather/AutoGather.cs	1429	internal-id	-	Talk			
 a27f3183fe	GatherBuddy/AutoGather/AutoGather.cs	1430	preserve	-	SelectYesno			
 b60fc892b8	GatherBuddy/AutoGather/AutoGather.cs	1431	preserve	-	ContentsFinderConfirm			
-dfc8b3243f	GatherBuddy/AutoGather/AutoGather.cs	1435	preserve	-	Moving to Diadem NPC...	NPC=NPC#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-dce9241b5a	GatherBuddy/AutoGather/AutoGather.cs	1500	preserve	-	Closing fishing before teleport...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+dfc8b3243f	GatherBuddy/AutoGather/AutoGather.cs	1435	translate	P1	Moving to Diadem NPC...	NPC=NPC#glossary	正在移動到雲冠群島的 NPC……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+dce9241b5a	GatherBuddy/AutoGather/AutoGather.cs	1500	translate	P1	Closing fishing before teleport...		傳送前正在結束釣魚……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 2d0779c67d	GatherBuddy/AutoGather/AutoGather.cs	1505	preserve	-	Teleporting...			
-cf6af163cb	GatherBuddy/AutoGather/AutoGather.cs	1523	preserve	-	Stopping fishing to change target...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+cf6af163cb	GatherBuddy/AutoGather/AutoGather.cs	1523	translate	P1	Stopping fishing to change target...		正在結束釣魚以更換目標……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 a726379801	GatherBuddy/AutoGather/AutoGather.cs	1532	translate	P0	No position data for fishing spot {0}. Auto-Fishing cannot continue. Please, manually fish at least once at {1} so GBR can know its location.	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣場 {0} 沒有位置資料。無法繼續自動釣魚。請至少在 {1} 手動釣魚一次，讓 GBR 得知其位置。	
 a6f55edae7	GatherBuddy/AutoGather/AutoGather.cs	1543	log	-	[AutoGather] Time for a new fishing spot!			
 b714778d38	GatherBuddy/AutoGather/AutoGather.cs	1555	translate	P0	No alternate position data for fishing spot {0}. Auto-Fishing cannot continue.	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣場 {0} 沒有替代位置資料。無法繼續自動釣魚。	
 4e3411ef2d	GatherBuddy/AutoGather/AutoGather.cs	1564	log	-	[AutoGather] Relocating fishing spot for '{0}' 			
 8ef635f2f4	GatherBuddy/AutoGather/AutoGather.cs	1565	log	-	from {0} to {1}, distance={2}			
-7fb12f78a3	GatherBuddy/AutoGather/AutoGather.cs	1571	preserve	-	Stopping fishing to relocate to new spot...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-4fd59a9e07	GatherBuddy/AutoGather/AutoGather.cs	1576	preserve	-	Moving to new fishing spot...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+7fb12f78a3	GatherBuddy/AutoGather/AutoGather.cs	1571	translate	P1	Stopping fishing to relocate to new spot...		正在結束釣魚以移動到新釣場……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+4fd59a9e07	GatherBuddy/AutoGather/AutoGather.cs	1576	translate	P1	Moving to new fishing spot...		正在移動到新釣場……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 8042179b01	GatherBuddy/AutoGather/AutoGather.cs	1584	preserve	-	Fishing...			
 7f57d9de39	GatherBuddy/AutoGather/AutoGather.cs	1599	log	-	[AutoGather] Failed to dismount at fishing spot for 5+ seconds, forcing unstuck to find landable spot			
-aa69653115	GatherBuddy/AutoGather/AutoGather.cs	1602	preserve	-	Can't land here, finding landable spot...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+aa69653115	GatherBuddy/AutoGather/AutoGather.cs	1602	translate	P1	Can't land here, finding landable spot...		無法在此降落，正在尋找可降落的地點……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 6b3244f419	GatherBuddy/AutoGather/AutoGather.cs	1607	preserve	-	Dismounting...			
-4841e6c44c	GatherBuddy/AutoGather/AutoGather.cs	1620	preserve	-	Adjusting rotation...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+4841e6c44c	GatherBuddy/AutoGather/AutoGather.cs	1620	translate	P1	Adjusting rotation...		正在調整朝向……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 86529fd60e	GatherBuddy/AutoGather/AutoGather.cs	1628	log	-	[AutoGather] Started fishing spot timer: {0} minutes			
 7e0f812ef3	GatherBuddy/AutoGather/AutoGather.cs	1632	log	-	Fishing Spot is valid for {0} seconds			
 3271475383	GatherBuddy/AutoGather/AutoGather.cs	1636	preserve	-	Fishing...			
-58717f7eeb	GatherBuddy/AutoGather/AutoGather.cs	1644	preserve	-	Moving to fishing spot...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-1cdd14b919	GatherBuddy/AutoGather/AutoGather.cs	1652	preserve	-	Stopping fishing to change target...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+58717f7eeb	GatherBuddy/AutoGather/AutoGather.cs	1644	translate	P1	Moving to fishing spot...		正在移動到釣場……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+1cdd14b919	GatherBuddy/AutoGather/AutoGather.cs	1652	translate	P1	Stopping fishing to change target...		正在結束釣魚以更換目標……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 5c3942ca3f	GatherBuddy/AutoGather/AutoGather.cs	1698	preserve	-	Rushing to umbral node {0} (Weather: {1}, {2:F0}y)...	node=採集點#glossary;Weather=天氣#Addon:8555:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
 8b21ae7233	GatherBuddy/AutoGather/AutoGather.cs	1760	preserve	-	Targeting umbral nodes (Weather: {0})...	Targeting=目標#Addon:1303:0;Weather=天氣#Addon:8555:0		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
 dc13e578ce	GatherBuddy/AutoGather/AutoGather.cs	1797	preserve	-	Moving to Diadem node ({0:F0}y)...	node=採集點#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-59dae6b2c8	GatherBuddy/AutoGather/AutoGather.cs	1829	preserve	-	Searching for next Diadem node...	node=採集點#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-3f14c73737	GatherBuddy/AutoGather/AutoGather.cs	1834	preserve	-	Not in Diadem, aborting...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+59dae6b2c8	GatherBuddy/AutoGather/AutoGather.cs	1829	translate	P1	Searching for next Diadem node...	node=採集點#glossary	正在搜尋下一個雲冠群島採集點……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+3f14c73737	GatherBuddy/AutoGather/AutoGather.cs	1834	translate	P1	Not in Diadem, aborting...		不在雲冠群島，正在中止……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 4129d51b24	GatherBuddy/AutoGather/AutoGather.cs	1853	preserve	-	Moving to next Diadem node ({0:F0}y)...	node=採集點#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-602d40077d	GatherBuddy/AutoGather/AutoGather.cs	1868	preserve	-	No suitable Diadem nodes found, waiting...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-c69bfab3d9	GatherBuddy/AutoGather/AutoGather.cs	1906	preserve	-	Moving to node...	node=採集點#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
-71c831a4ae	GatherBuddy/AutoGather/AutoGather.cs	1922	preserve	-	Moving to far node...	node=採集點#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+602d40077d	GatherBuddy/AutoGather/AutoGather.cs	1868	translate	P1	No suitable Diadem nodes found, waiting...		找不到合適的雲冠群島採集點，正在等待……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+c69bfab3d9	GatherBuddy/AutoGather/AutoGather.cs	1906	translate	P1	Moving to node...	node=採集點#glossary	正在移動到採集點……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
+71c831a4ae	GatherBuddy/AutoGather/AutoGather.cs	1922	translate	P1	Moving to far node...	node=採集點#glossary	正在移動到遠處的採集點……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 e8325df783	GatherBuddy/AutoGather/AutoGather.cs	1928	log	-	Far node is not targetable, distance {0}.			
 18039f2f75	GatherBuddy/AutoGather/AutoGather.cs	1938	log	-	Far node is not targetable, choosing another			
-f95cf416bd	GatherBuddy/AutoGather/AutoGather.cs	1956	preserve	-	Waiting on flag show up	flag=旗標#glossary		AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+f95cf416bd	GatherBuddy/AutoGather/AutoGather.cs	1956	translate	P1	Waiting on flag show up	flag=旗標#glossary	正在等待旗標出現	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 cd210cf3a0	GatherBuddy/AutoGather/AutoGather.cs	1978	log	-	Selected node was null and far node filters have been cleared			
 e427766bef	GatherBuddy/AutoGather/AutoGather.cs	1989	preserve	-	ContentsFinderMenu			
 c24ba53ced	GatherBuddy/AutoGather/AutoGather.cs	1994	preserve	-	SelectYesno			
@@ -579,12 +579,12 @@ dbfb48e0a7	GatherBuddy/AutoGather/AutoGather.cs	2241	preserve	-	_listsManager
 a6bd620bf5	GatherBuddy/AutoGather/AutoGather.cs	2355	preserve	-	{0}@{1}			
 71324db5dd	GatherBuddy/AutoGather/AutoGather.cs	2360	preserve	-	Waiting for retainers ({0}s remaining)...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
 2e9e731cd7	GatherBuddy/AutoGather/AutoGather.cs	2377	preserve	-	{0}@{1}			
-1475299b16	GatherBuddy/AutoGather/AutoGather.cs	2382	preserve	-	Waiting for character change to complete...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+1475299b16	GatherBuddy/AutoGather/AutoGather.cs	2382	translate	P1	Waiting for character change to complete...		正在等待角色切換完成……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 c23d791333	GatherBuddy/AutoGather/AutoGather.cs	2394	preserve	-	Relogging to {0}@{1}...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
 254db7dd1d	GatherBuddy/AutoGather/AutoGather.cs	2403	log	-	Failed to relog to {0}. Error code: {1}			
 c719d25774	GatherBuddy/AutoGather/AutoGather.cs	2409	log	-	Invalid character format: {0}			
 2e5bb82fc3	GatherBuddy/AutoGather/AutoGather.cs	2415	log	-	Cannot relog - Lifestream not available			
-141fff9f65	GatherBuddy/AutoGather/AutoGather.cs	2423	preserve	-	Waiting for player to be ready...			AutoStatus is returned by the IPC GatherBuddyIpc AutoGatherStatusText; left English
+141fff9f65	GatherBuddy/AutoGather/AutoGather.cs	2423	translate	P1	Waiting for player to be ready...		正在等待玩家準備就緒……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 2619818fdc	GatherBuddy/AutoGather/AutoGather.cs	2439	log	-	Failed to check AutoRetainer venture times: {0}			
 7f6abd46c1	GatherBuddy/AutoGather/Collectables/CollectableManager.cs	89	log	-	[CollectableManager] Already running			
 3db4ddb82c	GatherBuddy/AutoGather/Collectables/CollectableManager.cs	95	log	-	[CollectableManager] No collectables found in inventory			
@@ -723,8 +723,8 @@ eab37265ba	GatherBuddy/AutoGather/Lists/ActiveItemList.cs	455	log	-	[ActiveItemL
 a623a151dd	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.ManipPreset.cs	66	log	-	Failed to create folder: {0}			
 18f010b413	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.ManipPreset.cs	82	log	-	Failed to delete folder: {0}			
 aa7a8f7369	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.ManipPreset.cs	99	log	-	Failed to rename list: {0}			
-c2faed3047	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	20	translate	P1	Manual Order			UTF-8 ReadOnlySpan<byte> property; Loc.T returns string, left English
-12c19ec246	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	23	translate	P1	Sort by manually assigned order, with folders first.			UTF-8 ReadOnlySpan<byte> property; Loc.T returns string, left English
+c2faed3047	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	20	translate	P1	Manual Order		手動順序	
+12c19ec246	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	23	translate	P1	Sort by manually assigned order, with folders first.		依手動指定的順序排序，資料夾在前。	
 191e925453	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	40	preserve	-	auto_gather_lists.json			
 7436b3237a	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	41	preserve	-	gather_window.json			
 bb2eb13f06	GatherBuddy/AutoGather/Lists/AutoGatherListsManager.cs	201	log	-	Failed to obtain save file for auto-gather lists			
@@ -1266,6 +1266,28 @@ e3c438d211	GatherBuddy/GatherHelper/GatherWindowManager.cs	92	log	-	Error serial
 64f16bb315	GatherBuddy/GatherHelper/GatherWindowManager.cs	132	log	-	Error deserializing gather window data:\n{0}			
 5155cdcc52	GatherBuddy/GatherHelper/GatherWindowPreset.cs	68	preserve	-	ReSharper			
 4886e5e90c	GatherBuddy/GatherHelper/GatherWindowPreset.cs	68	preserve	-	ConditionIsAlwaysTrueOrFalse			
+2ba03a27ca	GatherBuddy/Gui/EnumLabels.cs	11	translate	P1	Mining	Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	採掘	
+9879fb96db	GatherBuddy/Gui/EnumLabels.cs	12	translate	P1	Quarrying	Quarrying=碎石#Addon:4846:0	碎石	
+ab2d0fdbc0	GatherBuddy/Gui/EnumLabels.cs	13	translate	P1	Logging	Logging=採伐#Addon:4842:0	採伐	
+371128dc36	GatherBuddy/Gui/EnumLabels.cs	14	translate	P1	Harvesting	Harvesting=割草#Addon:4840:0	割草	
+57abaa0925	GatherBuddy/Gui/EnumLabels.cs	15	translate	P1	Spearfishing	spearfishing=刺魚#glossary	刺魚	
+922212631f	GatherBuddy/Gui/EnumLabels.cs	16	translate	P1	Botanist	Botanist=園藝師#Addon:822:0	園藝師	
+6fb7e4fee4	GatherBuddy/Gui/EnumLabels.cs	17	translate	P1	Miner	Miner=採掘師#Addon:821:0	採掘師	
+6edeed6ac0	GatherBuddy/Gui/EnumLabels.cs	18	translate	P1	Fisher	Fisher=漁師#Addon:823:0	漁師	
+c78e7f6471	GatherBuddy/Gui/EnumLabels.cs	19	translate	P1	Multiple		多種	
+1303c7bdbf	GatherBuddy/Gui/EnumLabels.cs	20	translate	P1	Unknown		未知	
+06fe279fb8	GatherBuddy/Gui/EnumLabels.cs	26	translate	P1	Regular		一般	
+7075a6dbb3	GatherBuddy/Gui/EnumLabels.cs	27	translate	P1	Unspoiled	unspoiled=未知#glossary	未知	
+bc2a6320d8	GatherBuddy/Gui/EnumLabels.cs	28	translate	P1	Ephemeral		短暫	
+3539594bb6	GatherBuddy/Gui/EnumLabels.cs	29	translate	P1	Legendary		傳說	
+afc3ceb0f5	GatherBuddy/Gui/EnumLabels.cs	30	translate	P1	Unknown		未知	
+b9a35ae825	GatherBuddy/Gui/EnumLabels.cs	36	translate	P1	Weak	!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0	輕竿	glossary: weak tug=輕竿
+4cbe864a0d	GatherBuddy/Gui/EnumLabels.cs	37	translate	P1	Strong	!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0	重竿	glossary: strong tug=重竿
+46bda0d034	GatherBuddy/Gui/EnumLabels.cs	38	translate	P1	Legendary		傳說	
+7ca1f16bb4	GatherBuddy/Gui/EnumLabels.cs	39	translate	P1	None		無	
+27e8949fe2	GatherBuddy/Gui/EnumLabels.cs	40	translate	P1	Unknown		未知	
+9c2b385b1d	GatherBuddy/Gui/EnumLabels.cs	46	translate	P1	None		無	
+e297ececcc	GatherBuddy/Gui/EnumLabels.cs	47	translate	P1	Location	!Location=所在地#Addon:296:0;!Location=地點#Addon:416:0;!Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	位置	
 d429616d22	GatherBuddy/Gui/Interface.AlarmTab.cs	23	translate	P1	<Unnamed>		<未命名>	
 14296c58c9	GatherBuddy/Gui/Interface.AlarmTab.cs	26	translate	P1	<No Description>		<無說明>	
 6b92610695	GatherBuddy/Gui/Interface.AlarmTab.cs	48	internal-id	-				
@@ -2590,7 +2612,7 @@ aabd7aa3af	GatherBuddy/Gui/Interface.StatsPage.cs	391	preserve	-	{0}
 3616f1d375	GatherBuddy/Gui/Interface.StatsPage.cs	411	preserve	-	{0}-{1}			
 100e98db42	GatherBuddy/Gui/Interface.StatsPage.cs	433	translate	P1	Size		尺寸	
 f0edbdc121	GatherBuddy/Gui/Interface.StatsPage.cs	434	translate	P1	Count		數量	
-d40fb2fb48	GatherBuddy/Gui/Interface.StatsPage.cs	444	translate	P1	Average	Average=中型#Addon:3844:0;Average=一般#Addon:12484:0;Average=一般尺寸#Addon:13619:0;Average=普普通通#Addon:15179:0	一般尺寸	
+d40fb2fb48	GatherBuddy/Gui/Interface.StatsPage.cs	444	translate	P1	Average	Average=中型#Addon:3844:0;Average=一般#Addon:12484:0;Average=一般尺寸#Addon:13619:0;Average=普普通通#Addon:15179:0	一般	
 c055843d45	GatherBuddy/Gui/Interface.StatsPage.cs	445	translate	P1	Large	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0	大尺寸	
 1273cd4b5b	GatherBuddy/Gui/Interface.StatsPage.cs	446	translate	P1	Big Game Fishing	!Big=大型#Addon:3845:0;!Fishing=釣魚考察#Addon:2342:0;!Fishing=釣魚#ContentType:34:0	大魚的知識	
 d4ade709a3	GatherBuddy/Gui/Interface.StatsPage.cs	448	preserve	-	{0}			

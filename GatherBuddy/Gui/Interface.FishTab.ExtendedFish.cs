@@ -148,7 +148,7 @@ public partial class Interface
                 [
                     new BaitOrder
                     {
-                        Name    = string.Intern(Loc.F("{0} and {1}", fish.Size.ToName(), fish.Speed.ToName())),
+                        Name    = string.Intern(Loc.F("{0} and {1}", Loc.T(fish.Size.ToName()), Loc.T(fish.Speed.ToName()))),
                         Fish    = null,
                         Icon    = Icons.FromSize(fish.Size),
                         Bite    = Bites.Unknown,

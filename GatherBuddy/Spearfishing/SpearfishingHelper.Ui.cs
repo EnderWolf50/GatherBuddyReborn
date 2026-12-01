@@ -51,7 +51,7 @@ public partial class SpearfishingHelper : Window
         if (GatherBuddy.Config.ShowSpearfishSpeed)
         {
             ImGui.SameLine();
-            ImGui.Text(info.Speed.ToName());
+            ImGui.Text(Loc.T(info.Speed.ToName()));
         }
     }
 
@@ -73,7 +73,7 @@ public partial class SpearfishingHelper : Window
             var name = fish.Name[GatherBuddy.Language];
             if (GatherBuddy.Config.ShowSpearfishListIconsAsText)
             {
-                name = Loc.F("{0} ({1} and {2})", name, fish.Size.ToName(), fish.Speed.ToName());
+                name = Loc.F("{0} ({1} and {2})", name, Loc.T(fish.Size.ToName()), Loc.T(fish.Speed.ToName()));
             }
             else
             {
@@ -140,7 +140,7 @@ public partial class SpearfishingHelper : Window
         var xText = padding.X * 2
           + spacing.X
           + _iconSize
-          + _currentSpot.Items.Max(i => ImGui.CalcTextSize(Loc.F("{0} ({1} and {2})", i.Name[GatherBuddy.Language], i.Size.ToName(), i.Speed.ToName())).X)
+          + _currentSpot.Items.Max(i => ImGui.CalcTextSize(Loc.F("{0} ({1} and {2})", i.Name[GatherBuddy.Language], Loc.T(i.Size.ToName()), Loc.T(i.Speed.ToName()))).X)
           / ImGuiHelpers.GlobalScale;
         _listSizeIcons = new Vector2(xIcons, y);
         _listSizeText  = new Vector2(xText,  y);

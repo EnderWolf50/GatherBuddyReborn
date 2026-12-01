@@ -34,7 +34,7 @@ namespace GatherBuddy.AutoGather
                 GatherBuddy.AutoGather.Enabled = enabled;
             }
 
-            ImGui.Text(Loc.F("Status: {0}", GatherBuddy.AutoGather.AutoStatus));
+            ImGui.Text(Loc.F("Status: {0}", Loc.T(GatherBuddy.AutoGather.AutoStatus)));
             var lastNavString = GatherBuddy.AutoGather.LastNavigationResult.HasValue
                 ? GatherBuddy.AutoGather.LastNavigationResult.Value
                     ? Loc.T("Successful")

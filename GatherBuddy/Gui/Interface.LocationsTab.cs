@@ -98,7 +98,7 @@ public partial class Interface
             public override void DrawColumn(ILocation location, int _)
             {
                 ImGui.AlignTextToFramePadding();
-                ImGui.Text(location.GatheringType.ToString());
+                ImGui.Text(EnumLabels.Name(location.GatheringType));
             }
 
             public override int Compare(ILocation a, ILocation b)

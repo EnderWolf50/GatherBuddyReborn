@@ -238,7 +238,7 @@ public partial class Interface
                 => lhs.Tug.CompareTo(rhs.Tug);
 
             public override void DrawColumn(FishRecord item, int idx)
-                => ImGui.Text(item.Tug.ToString());
+                => ImGui.Text(EnumLabels.Name(item.Tug));
 
             private TugTypeFilter _filter;
 
@@ -299,7 +299,7 @@ public partial class Interface
                 => lhs.Hook.CompareTo(rhs.Hook);
 
             public override void DrawColumn(FishRecord item, int idx)
-                => ImGui.Text(item.Hook.ToName());
+                => ImGui.Text(Loc.T(item.Hook.ToName()));
 
             private HookSetFilter _filter;
 
