@@ -123,37 +123,37 @@ d828016dae	GatherBuddy.GameData/Enums/HookSet.cs	30	translate	P1	Stellar		華麗
 9dbd660559	GatherBuddy.GameData/Enums/HookSet.cs	32	translate	P1	Invalid		無效	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
 548c861808	GatherBuddy.GameData/Enums/Patch.cs	101	preserve	-	???			
 ae8f48bd7b	GatherBuddy.GameData/Enums/Patch.cs	101	preserve	-	{0}.{1}			
-b90f2569b8	GatherBuddy.GameData/Enums/Patch.cs	107	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0	新生之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+b90f2569b8	GatherBuddy.GameData/Enums/Patch.cs	107	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0	新生艾奧傑亞	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 b00894d0e3	GatherBuddy.GameData/Enums/Patch.cs	108	translate	P1	A Realm Awoken	A Realm Awoken=覺醒之境#Achievement:898:1	覺醒之境	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 f4e341a5ae	GatherBuddy.GameData/Enums/Patch.cs	109	translate	P1	Through The Maelstrom	Through the Maelstrom=混沌的漩渦#Achievement:899:1	混沌的漩渦	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 f31dc226fa	GatherBuddy.GameData/Enums/Patch.cs	110	translate	P1	Defenders Of Eorzea	Defenders Of Eorzea=艾奧傑亞的守護者#Item:41117:8	艾奧傑亞的守護者	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 8eb2d42b44	GatherBuddy.GameData/Enums/Patch.cs	111	translate	P1	Dreams Of Ice	Dreams of Ice=寒冰的幻想#Action:2461:0	寒冰的幻想	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 3c04074760	GatherBuddy.GameData/Enums/Patch.cs	112	translate	P1	Before The Fall	Before The Fall=希望的燈火#Item:41119:8	希望的燈火	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
-ba4d12802c	GatherBuddy.GameData/Enums/Patch.cs	113	translate	P1	Heavensward	Heavensward=蒼天伊修加爾德#Addon:5753:0;Heavensward=蒼天之章#Addon:8138:0	蒼天之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+ba4d12802c	GatherBuddy.GameData/Enums/Patch.cs	113	translate	P1	Heavensward	Heavensward=蒼天伊修加爾德#Addon:5753:0;Heavensward=蒼天之章#Addon:8138:0	蒼天伊修加爾德	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 531449700c	GatherBuddy.GameData/Enums/Patch.cs	114	translate	P1	As Goes Light, So Goes Darkness	As Goes Light, So Goes Darkness=光與暗的分界#Quest:67699:0	光與暗的分界	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 c9ce23abde	GatherBuddy.GameData/Enums/Patch.cs	115	translate	P1	The Gears Of Change	The Gears Of Change=命運的齒輪#Item:41121:8	命運的齒輪	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 0d2bc937ee	GatherBuddy.GameData/Enums/Patch.cs	116	translate	P1	Revenge Of The Horde	Revenge of the Horde=絕命怒嚎#Action:26402:0	絕命怒嚎	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 9450e5afb9	GatherBuddy.GameData/Enums/Patch.cs	117	translate	P1	Soul Surrender	Soul Surrender=靈魂繼承者#Item:41123:8	靈魂繼承者	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 ad696d70b9	GatherBuddy.GameData/Enums/Patch.cs	118	translate	P1	The Far Edge Of Fate	The Far Edge of Fate=命運的止境#Quest:67895:0	命運的止境	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
-093c2aac59	GatherBuddy.GameData/Enums/Patch.cs	119	translate	P1	Stormblood	Stormblood=紅蓮解放者#Addon:5754:0;Stormblood=紅蓮之章#Addon:8137:0	紅蓮之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+093c2aac59	GatherBuddy.GameData/Enums/Patch.cs	119	translate	P1	Stormblood	Stormblood=紅蓮解放者#Addon:5754:0;Stormblood=紅蓮之章#Addon:8137:0	紅蓮解放者	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 cc9f117546	GatherBuddy.GameData/Enums/Patch.cs	120	translate	P1	The Legend Returns	!The Legend Returns=英雄歸來海報#Item:27307:9	英雄歸來	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip); glossary: The Legend Returns=英雄歸來 (Item:27307:9 英雄歸來海報 without 海報, as 曙光微明海報/月下芳華海報 pair with Quest 曙光微明/月下芳華)
 ac15723c2e	GatherBuddy.GameData/Enums/Patch.cs	121	translate	P1	Rise Of A New Sun	Rise of a New Sun=曙光微明海報#Item:27308:9;Rise of a New Sun=曙光微明#Quest:68565:0	曙光微明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 d8bebac970	GatherBuddy.GameData/Enums/Patch.cs	122	translate	P1	Under The Moonlight	Under the Moonlight=月下芳華海報#Item:27309:9;Under the Moonlight=月下芳華#Quest:68611:0;Under the Moonlight=月下彼岸花#Title:392:0	月下芳華	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 1b6b6d487b	GatherBuddy.GameData/Enums/Patch.cs	123	translate	P1	Prelude In Violet	Prelude in Violet=狂亂前奏海報#Item:27310:9;Prelude in Violet=狂亂前奏#Quest:68685:0	狂亂前奏	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 6cf5ab90ce	GatherBuddy.GameData/Enums/Patch.cs	124	translate	P1	A Requiem For Heroes	a Requiem for Heroes=英雄輓歌#ContentFinderCondition:648:43	英雄輓歌	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
-979b65e754	GatherBuddy.GameData/Enums/Patch.cs	125	translate	P1	Shadowbringers	Shadowbringers=漆黑之章#Addon:8156:0	漆黑之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+979b65e754	GatherBuddy.GameData/Enums/Patch.cs	125	translate	P1	Shadowbringers	!Shadowbringers=漆黑之章#Addon:8156:0	漆黑反叛者	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip); reject the game term: the user's rendering from the kept-English decisions
 11b40a02eb	GatherBuddy.GameData/Enums/Patch.cs	126	translate	P1	Vows Of Virtue, Deeds Of Cruelty	Vows of Virtue, Deeds of Cruelty=純白誓約、漆黑密約#ContentFinderCondition:702:43	純白誓約、漆黑密約	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 edf6f8169c	GatherBuddy.GameData/Enums/Patch.cs	127	translate	P1	Echoes Of A Fallen Star	Echoes of a Fallen Star=追憶的凶星#Quest:69306:0	追憶的凶星	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 53edd75ac4	GatherBuddy.GameData/Enums/Patch.cs	128	translate	P1	Reflections In Crystal	Reflections in Crystal=水晶的殘光#Quest:69318:0	水晶的殘光	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 8c3f2052f9	GatherBuddy.GameData/Enums/Patch.cs	129	translate	P1	Futures Rewritten	Futures Rewritten=另一個未來#Quest:69552:0	另一個未來	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
-bec3637fab	GatherBuddy.GameData/Enums/Patch.cs	130	translate	P1	Death Unto Dawn	Death Unto Dawn=死鬥至黎明#ContentFinderCondition:780:43	死鬥至黎明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
-cf24f649cf	GatherBuddy.GameData/Enums/Patch.cs	131	translate	P1	Endwalker	Endwalker=曉月之章#Addon:8160:0	曉月之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+bec3637fab	GatherBuddy.GameData/Enums/Patch.cs	130	preserve	-	Death Unto Dawn	Death Unto Dawn=死鬥至黎明#ContentFinderCondition:780:43		kept English: the user's rendering is the English title; GameDataText.PatchName (Gui/GameDataText.cs:15) finds no catalog key and draws the English
+cf24f649cf	GatherBuddy.GameData/Enums/Patch.cs	131	translate	P1	Endwalker	!Endwalker=曉月之章#Addon:8160:0	曉月之終途	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip); reject the game term: the user's rendering from the kept-English decisions
 fec01cb998	GatherBuddy.GameData/Enums/Patch.cs	132	translate	P1	Newfound Adventure	Newfound Adventure=嶄新的冒險#Achievement:3075:1	嶄新的冒險	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 9307aa615f	GatherBuddy.GameData/Enums/Patch.cs	133	translate	P1	Buried Memory	Buried Memory=禁斷的記憶#Quest:70136:0	禁斷的記憶	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 227837d513	GatherBuddy.GameData/Enums/Patch.cs	134	translate	P1	Gods Revel, Lands Tremble	Gods Revel, Lands Tremble=天之祝祭，地之鳴動#Quest:70214:0	天之祝祭，地之鳴動	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 dd5b279c59	GatherBuddy.GameData/Enums/Patch.cs	135	translate	P1	The Dark Throne	The Dark Throne=負罪的王座#Quest:70279:0	負罪的王座	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 a9e3713fd2	GatherBuddy.GameData/Enums/Patch.cs	136	translate	P1	Growing Light	Growing Light=光明的起點#Quest:70286:0	光明的起點	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
-4c6a3241a2	GatherBuddy.GameData/Enums/Patch.cs	137	translate	P1	Dawntrail	Dawntrail=黃金之章#Addon:8175:0	黃金之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+4c6a3241a2	GatherBuddy.GameData/Enums/Patch.cs	137	translate	P1	Dawntrail	!Dawntrail=黃金之章#Addon:8175:0	黃金遺產	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip); reject the game term: the user's rendering from the kept-English decisions
 b1c57979fa	GatherBuddy.GameData/Enums/Patch.cs	138	translate	P1	Crossroads	Crossroads=與未知的邂逅#Quest:70786:0	與未知的邂逅	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 565a3a8566	GatherBuddy.GameData/Enums/Patch.cs	139	translate	P1	Seekers of Eternity	Seekers of Eternity=探究永久之人#Achievement:3633:1	探究永久之人	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 9d3374535d	GatherBuddy.GameData/Enums/Patch.cs	140	translate	P1	The Promise of Tomorrow	The Promise of Tomorrow=迎向明日的路標#Quest:70909:0	迎向明日的路標	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
@@ -218,7 +218,7 @@ e2315672f6	GatherBuddy.GameData/Time/TimeInterval.cs	119	preserve	-	>{0}h
 40ab8c4f4a	GatherBuddy.GameData/Time/TimeInterval.cs	120	translate	P1	{0:D2}:{1:D2} Hours		{0:D2}:{1:D2} 小時	wrapped at use: GatherBuddy/Gui/GameDataText.cs:22 (Duration)
 d463707946	GatherBuddy.GameData/Time/TimeInterval.cs	122	preserve	-	{0}:{1:D2}m			
 0c796947bc	GatherBuddy.GameData/Time/TimeInterval.cs	123	translate	P1	{0:D2}:{1:D2} Minutes		{0:D2}:{1:D2} 分鐘	wrapped at use: GatherBuddy/Gui/GameDataText.cs:22 (Duration)
-6475da8304	GatherBuddy.GameData/Time/TimeInterval.cs	132	translate	P1	Always		一直	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
+6475da8304	GatherBuddy.GameData/Time/TimeInterval.cs	132	translate	P1	Always		總是	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
 46328ae163	GatherBuddy.GameData/Time/TimeInterval.cs	138	translate	P1	Never		永不	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
 d1c6d60845	GatherBuddy.GameData/Time/TimeInterval.cs	144	translate	P1	Unknown		不明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
 f076347947	GatherBuddy.GameData/Time/TimeInterval.cs	152	translate	P1	Never		永不	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
@@ -441,7 +441,7 @@ bc3544b88e	GatherBuddy/AutoGather/AutoGather.cs	244	log	-	Lifestream not found o
 26a54e2a4f	GatherBuddy/AutoGather/AutoGather.cs	301	log	-	Re-enabled AutoRetainer integration after leaving Diadem/Firmament			
 0d00a50e83	GatherBuddy/AutoGather/AutoGather.cs	380	translate	P1	Waiting for Navmesh...		正在等待 Navmesh……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 4473c19d91	GatherBuddy/AutoGather/AutoGather.cs	387	translate	P1	vnavmesh communication failed. Do you have it installed??		與 vnavmesh 通訊失敗。你有安裝它嗎？？	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
-23c8ca8882	GatherBuddy/AutoGather/AutoGather.cs	403	translate	P0	You are not on your home world, some items will not be gatherable.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	你不在原始 World，部分道具將無法採集。	
+23c8ca8882	GatherBuddy/AutoGather/AutoGather.cs	403	translate	P0	You are not on your home world, some items will not be gatherable.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	你不在原始伺服器，部分道具將無法採集。	reject Home World: the game's 原始 World keeps World in Latin letters; the user's glossary entry World=伺服器 applies
 8d1acbf433	GatherBuddy/AutoGather/AutoGather.cs	409	translate	P1	Refreshing timers...		正在重新整理計時器……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 d1bf9748e7	GatherBuddy/AutoGather/AutoGather.cs	416	translate	P1	Gathering...	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	正在採集……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
 31120d32ab	GatherBuddy/AutoGather/AutoGather.cs	416	translate	P1	Player is busy...	Player=玩家#Addon:973:0	玩家忙碌中……	AutoStatus text; IPC GatherBuddyIpc AutoGatherStatusText keeps English; wrapped at use: GatherBuddy/AutoGather/AutoGather.Ui.cs:37, GatherBuddy/GatherHelper/GatherWindow.Ui.cs:372
@@ -1449,7 +1449,7 @@ dec51c44cb	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	383	translate	P1	Close	
 254e333e0b	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	387	translate	P1	Close		關閉	
 2e1ab4267d	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	393	translate	P1	Presets are checked against the current target item in order from top to bottom.\n	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0	預設組會依由上而下的順序與目前的目標道具比對。\n	
 75997493d4	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	394	translate	P1	Only the first matched preset is used, the rest are ignored.\n	!The First=第一世界#PlaceName:3701:0	只會使用第一個符合的預設組，其餘的會被忽略。\n	
-b0c802b722	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	395	translate	P1	The Default preset is always last and is used if no other preset matches the item.		「Default」預設組一律排在最後，在沒有其他預設組符合該道具時使用。	
+b0c802b722	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	395	translate	P1	The Default preset is always last and is used if no other preset matches the item.		「預設」預設組一律排在最後，在沒有其他預設組符合該道具時使用。	
 1a399be62d	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	414	translate	P1	Enabled		已啟用	
 0ade5d8940	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	425	internal-id	-				
 3d1c6ac0eb	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	435	internal-id	-				
@@ -1457,7 +1457,7 @@ b0c802b722	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	395	translate	P1	The De
 e4c22758bb	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	467	translate	P1	Minimum and maximum item		道具的最小與最大	
 bb1255b04e	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	470	translate	P1	level		等級	
 3970766be8	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	472	translate	P1	Level as shown in the gathering log and the gathering window.	!The Gathering=群狼大廳#PlaceName:1357:0	採集筆記與採集視窗中顯示的等級。	
-1048ab7da4	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	474	translate	P1	glv		glv	
+1048ab7da4	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	474	translate	P1	glv		採集等級	
 e4f7576e38	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	476	translate	P1	Gathering level (hidden stat). Use it to distinguish between different tiers of legendary nodes.	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	採集等級（隱藏數值）。用來區分不同階級的傳說採集點。	glossary: legendary node=傳說採集點
 48c441f8f8	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	512	translate	P1	Node types:	node=採集點#glossary	採集點類型：	
 4d2e1c1575	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	514	translate	P1	Regular		一般	
@@ -1634,8 +1634,8 @@ c83124f7ba	GatherBuddy/Gui/Interface.ConfigTab.cs	406	translate	P1	Print the upt
 48fff19876	GatherBuddy/Gui/Interface.ConfigTab.cs	411	translate	P1	Skips teleports if you are in the same map and closer to the target than the selected aetheryte already.		若你在同一張地圖中，且已比所選的乙太之光更接近目標，則略過傳送。	
 2dc059c5b5	GatherBuddy/Gui/Interface.ConfigTab.cs	415	translate	P1	Show Status Line		顯示狀態列	
 c286cfa9b8	GatherBuddy/Gui/Interface.ConfigTab.cs	416	translate	P1	Show a status line below the gatherables and fish tables.		在採集品與魚的表格下方顯示狀態列。	
-e3e9c5a1bd	GatherBuddy/Gui/Interface.ConfigTab.cs	420	translate	P1	Hide GatherClippy Button		隱藏 GatherClippy 按鈕	
-7f2d9b6598	GatherBuddy/Gui/Interface.ConfigTab.cs	421	translate	P1	Permanently hide the GatherClippy Button in the Gatherables and Fish tabs.	!Fish=觀賞魚#Addon:6801:0	永久隱藏採集品與魚分頁中的 GatherClippy 按鈕。	
+e3e9c5a1bd	GatherBuddy/Gui/Interface.ConfigTab.cs	420	translate	P1	Hide GatherClippy Button		隱藏採集硬直按鈕	
+7f2d9b6598	GatherBuddy/Gui/Interface.ConfigTab.cs	421	translate	P1	Permanently hide the GatherClippy Button in the Gatherables and Fish tabs.	!Fish=觀賞魚#Addon:6801:0	永久隱藏採集品與魚分頁中的採集硬直按鈕。	
 b3b40a92cd	GatherBuddy/Gui/Interface.ConfigTab.cs	425	translate	P1	Note that the message only gets printed to your chat log, regardless of the selected channel	Chat Log=訊息視窗#glossary	請注意，不論選擇哪個頻道，訊息都只會輸出到你的訊息視窗	
 bb5bf962a9	GatherBuddy/Gui/Interface.ConfigTab.cs	426	translate	P1	 - other people will not see your 'Say' message.	Say=說話#Addon:653:0	——其他人不會看到你的「說話」訊息。	
 3b36bffcc3	GatherBuddy/Gui/Interface.ConfigTab.cs	429	translate	P1	Chat Type for Messages	Chat=聊天#Addon:1212:0;Messages=訊息#Addon:2581:0	訊息的聊天類型	
@@ -1643,7 +1643,7 @@ bb5bf962a9	GatherBuddy/Gui/Interface.ConfigTab.cs	426	translate	P1	 - other peop
 15f54b13a9	GatherBuddy/Gui/Interface.ConfigTab.cs	435	translate	P1	Chat Type for Errors	Chat=聊天#Addon:1212:0	錯誤的聊天類型	
 b7478c9a30	GatherBuddy/Gui/Interface.ConfigTab.cs	436	translate	P1	The chat type used to print error messages issued by GatherBuddy.\n	!Error Messages=錯誤資訊#Addon:1916:0	輸出 GatherBuddy 錯誤訊息時使用的聊天類型。\n	
 d42d772dea	GatherBuddy/Gui/Interface.ConfigTab.cs	441	translate	P1	Add In-Game Context Menus		新增遊戲內右鍵選單	
-accd51e628	GatherBuddy/Gui/Interface.ConfigTab.cs	442	translate	P1	Add a 'Gather' entry to in-game right-click context menus for gatherable items.		在可採集道具的遊戲內右鍵選單中新增「Gather」項目。	
+accd51e628	GatherBuddy/Gui/Interface.ConfigTab.cs	442	translate	P1	Add a 'Gather' entry to in-game right-click context menus for gatherable items.		在可採集道具的遊戲內右鍵選單中新增「採集」項目。	
 60b2c82276	GatherBuddy/Gui/Interface.ConfigTab.cs	455	translate	P1	No Preference		無偏好	
 8383163fd4	GatherBuddy/Gui/Interface.ConfigTab.cs	457	translate	P1	Preferred Job	!Job=特職技能#Addon:684:0;!Job=特職#Addon:804:0	偏好職業	
 2f4a806819	GatherBuddy/Gui/Interface.ConfigTab.cs	459	translate	P1	Choose your job preference when gathering items that can be gathered by miners as well as botanists.\n		採集採掘師與園藝師都能採集的道具時，選擇你偏好的職業。\n	
@@ -1790,10 +1790,10 @@ c775b8b46c	GatherBuddy/Gui/Interface.ConfigTab.cs	950	translate	P1	Enable bite t
 1871fb9e20	GatherBuddy/Gui/Interface.ConfigTab.cs	964	translate	P1	Diadem Auto-Aethercannon		雲冠群島自動發射乙太鑽孔機	
 882fc7c763	GatherBuddy/Gui/Interface.ConfigTab.cs	965	translate	P1	Automatically target and fire aethercannon at nearby enemies when gauge is ready (≥200).\n		量表就緒時（≥200）自動瞄準附近敵人並發射乙太鑽孔機。\n	
 af8125c360	GatherBuddy/Gui/Interface.ConfigTab.cs	966	translate	P1	Only fires while not pathing/navigating. 2-second cooldown between uses.		只在未尋路／導航時發射。每次使用間隔 2 秒冷卻。	
-c8370f17a6	GatherBuddy/Gui/Interface.ConfigTab.cs	971	translate	P1	Turn in collectables when AutoGather stops	turn in=繳交#glossary	AutoGather 停止時繳交收藏品	
-946d1a92e8	GatherBuddy/Gui/Interface.ConfigTab.cs	972	translate	P1	Automatically turn in collectables when AutoGather is disabled	turn in=繳交#glossary	AutoGather 停用時自動繳交收藏品	
-55a2c1597d	GatherBuddy/Gui/Interface.ConfigTab.cs	977	translate	P1	Re-enable AutoGather after turning in		繳交後重新啟用 AutoGather	
-13c6c3d1b4	GatherBuddy/Gui/Interface.ConfigTab.cs	978	translate	P1	Automatically re-enable AutoGather after collectable turn-in completes		收藏品繳交完成後自動重新啟用 AutoGather	
+c8370f17a6	GatherBuddy/Gui/Interface.ConfigTab.cs	971	translate	P1	Turn in collectables when AutoGather stops	turn in=繳交#glossary	自動採集停止時繳交收藏品	
+946d1a92e8	GatherBuddy/Gui/Interface.ConfigTab.cs	972	translate	P1	Automatically turn in collectables when AutoGather is disabled	turn in=繳交#glossary	自動採集停用時自動繳交收藏品	
+55a2c1597d	GatherBuddy/Gui/Interface.ConfigTab.cs	977	translate	P1	Re-enable AutoGather after turning in		繳交後重新啟用自動採集	
+13c6c3d1b4	GatherBuddy/Gui/Interface.ConfigTab.cs	978	translate	P1	Automatically re-enable AutoGather after collectable turn-in completes		收藏品繳交完成後自動重新啟用自動採集	
 629e3469ce	GatherBuddy/Gui/Interface.ConfigTab.cs	983	translate	P1	Buy scrip shop items after each turn-in	scrip=工票#glossary	每次繳交後購買工票商店道具	
 adfdb83243	GatherBuddy/Gui/Interface.ConfigTab.cs	984	translate	P1	Automatically purchase scrip shop items after turning in collectables	scrip=工票#glossary	繳交收藏品後自動購買工票商店道具	
 62a579854d	GatherBuddy/Gui/Interface.ConfigTab.cs	993	translate	P1	Items in purchase queue:	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	購買佇列中的道具：	
@@ -2066,7 +2066,7 @@ d3d005750b	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Aetheryte	Aeth
 68b00919a3	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Folklore	folklore=傳承錄#glossary		
 0e4cba56b8	GatherBuddy/Gui/Interface.DebugTab.cs	645	translate	P2	Times			
 0bca335dc4	GatherBuddy/Gui/Interface.DebugTab.cs	646	translate	P2	Items	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0		
-5ce0e592a4	GatherBuddy/Gui/Interface.DebugTab.cs	646	translate	P2	World Coords	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
+5ce0e592a4	GatherBuddy/Gui/Interface.DebugTab.cs	646	translate	P2	World Coords	World=伺服器#glossary		
 74d71d6a4a	GatherBuddy/Gui/Interface.DebugTab.cs	647	translate	P2	Fish ({0})	Fish=觀賞魚#Addon:6801:0		
 578f9ed4dd	GatherBuddy/Gui/Interface.DebugTab.cs	648	preserve	-	ItemId			
 49f7c527d8	GatherBuddy/Gui/Interface.DebugTab.cs	648	preserve	-	FishId			
@@ -2119,12 +2119,12 @@ daecd24319	GatherBuddy/Gui/Interface.DebugTab.cs	759	translate	P2	Subscribe to {
 fbaa05d21b	GatherBuddy/Gui/Interface.DebugTab.cs	784	preserve	-	{0}			
 d46b916618	GatherBuddy/Gui/Interface.DebugTab.cs	784	translate	P2	{0}s ago (value: {1})			
 1d1aded325	GatherBuddy/Gui/Interface.DebugTab.cs	784	translate	P2	Never			
-f494cc14ca	GatherBuddy/Gui/Interface.DebugTab.cs	788	translate	P2	World Objects	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
+f494cc14ca	GatherBuddy/Gui/Interface.DebugTab.cs	788	translate	P2	World Objects	World=伺服器#glossary		
 8787b02320	GatherBuddy/Gui/Interface.DebugTab.cs	791	translate	P2	Gatherables within 200 yalms			
 9df4c03bb1	GatherBuddy/Gui/Interface.DebugTab.cs	797	translate	P2	{0}: {1} - DataId: {2}			
 b9231484a9	GatherBuddy/Gui/Interface.DebugTab.cs	797	translate	P2	Unknown			
 d8bf4c25e4	GatherBuddy/Gui/Interface.DebugTab.cs	799	preserve	-	NavTo			
-c44f6e10ae	GatherBuddy/Gui/Interface.DebugTab.cs	808	translate	P2	Saved World Objects	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
+c44f6e10ae	GatherBuddy/Gui/Interface.DebugTab.cs	808	translate	P2	Saved World Objects	World=伺服器#glossary		
 4f9733ebb4	GatherBuddy/Gui/Interface.DebugTab.cs	811	translate	P2	Saved Gatherables			
 bffda7608f	GatherBuddy/Gui/Interface.DebugTab.cs	815	preserve	-	{0}			
 43e697d4e9	GatherBuddy/Gui/Interface.DebugTab.cs	819	preserve	-	{0}			
@@ -2377,7 +2377,7 @@ a19efc92f9	GatherBuddy/Gui/Interface.Header.cs	131	translate	P1	Next Othard Ocea
 0862d4e9f4	GatherBuddy/Gui/Interface.Header.cs	185	translate	P1	ET {0:D2}:{1:D2}	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:{1:D2}	
 78d720d808	GatherBuddy/Gui/Interface.Header.cs	187	translate	P1	{0:D2}:{1:D2} Min to next hour.		距下個整點 {0:D2}:{1:D2} 分。	
 e27a770077	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	32	preserve	-	\n			
-248b3ba5bc	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	41	translate	P1	Always		一直	
+248b3ba5bc	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	41	translate	P1	Always		總是	
 fc40e6acd3	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	42	translate	P1	Unknown		不明	
 d5190be7ad	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	46	preserve	-	\n			
 8e7fd4eee2	GatherBuddy/Gui/Interface.ItemTab.ExtendedGatherable.cs	52	preserve	-	ARR			expansion abbreviation, kept as players write it
@@ -2410,12 +2410,12 @@ ef9d0360ca	GatherBuddy/Gui/Interface.ItemTab.cs	148	translate	P1	Currently Avail
 69b859a421	GatherBuddy/Gui/Interface.ItemTab.cs	148	translate	P1	Currently Unavailable	!Unavailable=該部位無法穿戴裝備#Addon:10590:0	目前無法採集	
 d436e62501	GatherBuddy/Gui/Interface.ItemTab.cs	169	translate	P1	None		無	
 de74bfeee1	GatherBuddy/Gui/Interface.ItemTab.cs	179	translate	P1	None		無	
-6ff0841130	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0;A Realm Reborn=新生之章#Addon:8161:0	新生之章	
-d5e01aaf52	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Heavensward	Heavensward=蒼天伊修加爾德#Addon:5753:0;Heavensward=蒼天之章#Addon:8138:0;Heavensward=蒼天之章#Addon:8138:0	蒼天之章	
-31a8fadd3e	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Stormblood	Stormblood=紅蓮解放者#Addon:5754:0;Stormblood=紅蓮之章#Addon:8137:0	紅蓮之章	
-1e85d55281	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Shadowbringers	Shadowbringers=漆黑之章#Addon:8156:0	漆黑之章	
-1a4cd74a8e	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Endwalker	Endwalker=曉月之章#Addon:8160:0	曉月之章	
-098f12a7bf	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Dawntrail	Dawntrail=黃金之章#Addon:8175:0	黃金之章	
+6ff0841130	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0;A Realm Reborn=新生之章#Addon:8161:0	新生艾奧傑亞	
+d5e01aaf52	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Heavensward	Heavensward=蒼天伊修加爾德#Addon:5753:0;Heavensward=蒼天之章#Addon:8138:0;Heavensward=蒼天之章#Addon:8138:0	蒼天伊修加爾德	
+31a8fadd3e	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Stormblood	Stormblood=紅蓮解放者#Addon:5754:0;Stormblood=紅蓮之章#Addon:8137:0	紅蓮解放者	
+1e85d55281	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Shadowbringers	!Shadowbringers=漆黑之章#Addon:8156:0	漆黑反叛者	reject the game term: the user's rendering from the kept-English decisions
+1a4cd74a8e	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Endwalker	!Endwalker=曉月之章#Addon:8160:0	曉月之終途	reject the game term: the user's rendering from the kept-English decisions
+098f12a7bf	GatherBuddy/Gui/Interface.ItemTab.cs	282	translate	P1	Dawntrail	!Dawntrail=黃金之章#Addon:8175:0	黃金遺產	reject the game term: the user's rendering from the kept-English decisions
 3a97109b93	GatherBuddy/Gui/Interface.ItemTab.cs	383	preserve	-	{0}			
 7c75c208b4	GatherBuddy/Gui/Interface.ItemTab.cs	395	preserve	-	{0}			
 31908297ef	GatherBuddy/Gui/Interface.ItemTab.cs	399	preserve	-	ItemTable			
