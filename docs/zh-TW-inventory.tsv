@@ -201,16 +201,16 @@ f46a08170d	GatherBuddy.GameData/Structs/CumulativeWeatherRates.cs	23	log	-	Inval
 98fcb1eb1f	GatherBuddy.GameData/Time/BitfieldUptime.cs	136	preserve	-	|			
 42e449a58e	GatherBuddy.GameData/Time/BitfieldUptime.cs	138	preserve	-				
 f28af434b1	GatherBuddy.GameData/Time/BitfieldUptime.cs	145	preserve	-	{0:D2}-{1:D2}			
-1e98cd4dd8	GatherBuddy.GameData/Time/BitfieldUptime.cs	145	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:00 - {1:D2}:00	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours)
+1e98cd4dd8	GatherBuddy.GameData/Time/BitfieldUptime.cs	145	translate	P1	{0:D2}:00 - {1:D2}:00 ET	!ET=艾#Addon:1132:0	{0:D2}:00 - {1:D2}:00 ET	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours); user: keep ET English (kept-English sheet rows 591, 594)
 839722a35e	GatherBuddy.GameData/Time/BitfieldUptime.cs	161	parser	-	 and 			
 ba9a5d7bb0	GatherBuddy.GameData/Time/BitfieldUptime.cs	161	parser	-	, 			
 6f68cefaf8	GatherBuddy.GameData/Time/BitfieldUptime.cs	162	translate	P1	 and 		 和 	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours)
 bcb76a899a	GatherBuddy.GameData/Time/BitfieldUptime.cs	167	preserve	-	{0:D2}-{1:D2}			
-ac796a0336	GatherBuddy.GameData/Time/BitfieldUptime.cs	169	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:00 - {1:D2}:00	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours)
+ac796a0336	GatherBuddy.GameData/Time/BitfieldUptime.cs	169	translate	P1	{0:D2}:00 - {1:D2}:00 ET	!ET=艾#Addon:1132:0	{0:D2}:00 - {1:D2}:00 ET	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours); user: keep ET English (kept-English sheet rows 591, 594)
 932d4f6757	GatherBuddy.GameData/Time/RepeatingInterval.cs	157	preserve	-	{0:D2}:{1:D2}			
 2d212e187b	GatherBuddy.GameData/Time/RepeatingInterval.cs	158	preserve	-	{0:D2}:{1:D2}			
 6d02c0a2dc	GatherBuddy.GameData/Time/RepeatingInterval.cs	160	preserve	-	{0}-{1}			
-625bb20ab4	GatherBuddy.GameData/Time/RepeatingInterval.cs	160	translate	P1	{0} - {1} ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0} - {1}	wrapped at use: GatherBuddy/Gui/GameDataText.cs:73 (Hours)
+625bb20ab4	GatherBuddy.GameData/Time/RepeatingInterval.cs	160	translate	P1	{0} - {1} ET	!ET=艾#Addon:1132:0	{0} - {1} ET	wrapped at use: GatherBuddy/Gui/GameDataText.cs:73 (Hours); user: keep ET English (kept-English sheet rows 591, 594)
 9381019961	GatherBuddy.GameData/Time/TimeInterval.cs	116	preserve	-	>{0}d			
 89e94153aa	GatherBuddy.GameData/Time/TimeInterval.cs	117	translate	P1	{0} Days	!Days=天內#Addon:12861:0;!Days=探索日數#Addon:14346:0	{0} 天	wrapped at use: GatherBuddy/Gui/GameDataText.cs:22 (Duration)
 66b8d54716	GatherBuddy.GameData/Time/TimeInterval.cs	117	preserve	-	F2			
@@ -1294,10 +1294,10 @@ ba5c64220f	GatherBuddy/Gui/GameDataText.cs	32	preserve	-	F2
 602715fe44	GatherBuddy/Gui/GameDataText.cs	33	translate	P1	{0:D2}:{1:D2} Hours		{0:D2}:{1:D2} 小時	
 ed3e4485ff	GatherBuddy/Gui/GameDataText.cs	34	translate	P1	{0:D2}:{1:D2} Minutes		{0:D2}:{1:D2} 分鐘	
 6a075bf3e0	GatherBuddy/Gui/GameDataText.cs	57	preserve	-	|			
-e721981b88	GatherBuddy/Gui/GameDataText.cs	64	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:00 - {1:D2}:00	
+e721981b88	GatherBuddy/Gui/GameDataText.cs	64	translate	P1	{0:D2}:00 - {1:D2}:00 ET	!ET=艾#Addon:1132:0	{0:D2}:00 - {1:D2}:00 ET	user: keep ET English (kept-English sheet rows 591, 594)
 f5a05fef12	GatherBuddy/Gui/GameDataText.cs	69	preserve	-	, 			
 15786a218b	GatherBuddy/Gui/GameDataText.cs	69	translate	P1	 and 		 和 	
-c5cebab43e	GatherBuddy/Gui/GameDataText.cs	76	translate	P1	{0} - {1} ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0} - {1}	
+c5cebab43e	GatherBuddy/Gui/GameDataText.cs	76	translate	P1	{0} - {1} ET	!ET=艾#Addon:1132:0	{0} - {1} ET	user: keep ET English (kept-English sheet rows 591, 594)
 d429616d22	GatherBuddy/Gui/Interface.AlarmTab.cs	23	translate	P1	<Unnamed>		<未命名>	
 14296c58c9	GatherBuddy/Gui/Interface.AlarmTab.cs	26	translate	P1	<No Description>		<無說明>	
 6b92610695	GatherBuddy/Gui/Interface.AlarmTab.cs	48	internal-id	-				
