@@ -154,10 +154,11 @@ public partial class Interface
         private sealed class BaitHeader : ColumnString<FishRecord>
         {
             public override string ToName(FishRecord item)
-                => item.Bait.Name;
+                => GameDataText.BaitName(item.Bait);
 
-            public override void DrawColumn(FishRecord item, int _)
-                => ImGui.TextUnformatted(GameDataText.BaitName(item.Bait));
+            public override bool FilterFunc(FishRecord item)
+                => base.FilterFunc(item)
+                    || (item.Bait.Id == 0 && MatchesLocalizedFallback(item.Bait.Name, FilterValue, FilterRegex));
 
             public override float Width
                 => 150 * ImGuiHelpers.GlobalScale;
@@ -577,12 +578,12 @@ public partial class Interface
                     weather    = weathers[1].Weather.Name;
                 }
 
-                sb.Append(_catchHeader.ToName(record)).Append('\t')
+                sb.Append(record.Catch?.Name[GatherBuddy.Language] ?? "None").Append('\t')
                     .Append(record.CatchId).Append('\t')
                     .Append(_durationHeader.ToName(record)).Append('\t')
-                    .Append(_baitHeader.ToName(record)).Append('\t')
+                    .Append(record.Bait.Name).Append('\t')
                     .Append(record.BaitId).Append('\t')
-                    .Append(_spotHeader.ToName(record)).Append('\t')
+                    .Append(spot?.Name ?? "Unknown").Append('\t')
                     .Append(record.SpotId).Append('\t')
                     .Append(record.Tug.ToString()).Append('\t')
                     .Append(record.Hook.ToString()).Append('\t')

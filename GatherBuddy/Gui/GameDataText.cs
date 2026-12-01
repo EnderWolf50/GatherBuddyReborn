@@ -1,6 +1,7 @@
 using System;
 using System.Globalization;
 using System.Linq;
+using GatherBuddy.Data;
 using GatherBuddy.Enums;
 using GatherBuddy.Structs;
 using GatherBuddy.Time;
@@ -13,6 +14,15 @@ internal static class GameDataText
 {
     public static string PatchName(Patch patch)
         => Loc.T(patch.ToPatchName());
+
+    public static string UmbralWeatherName(UmbralNodes.UmbralWeatherType weather) => weather switch
+    {
+        UmbralNodes.UmbralWeatherType.UmbralFlare => Loc.T("Umbral Flare"),
+        UmbralNodes.UmbralWeatherType.UmbralDuststorms => Loc.T("Umbral Duststorms"),
+        UmbralNodes.UmbralWeatherType.UmbralLevin => Loc.T("Umbral Levin"),
+        UmbralNodes.UmbralWeatherType.UmbralTempest => Loc.T("Umbral Tempest"),
+        _ => weather.ToString(),
+    };
 
     // Bait.Unknown and a bait read from item row 0 carry the English "Unknown".
     public static string BaitName(Bait bait)

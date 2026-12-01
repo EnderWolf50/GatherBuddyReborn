@@ -7,6 +7,8 @@ using System.Globalization;
 using System.Linq;
 using System.Text.Json;
 using Dalamud.Plugin;
+using GatherBuddy.Gui;
+using UmbralWeatherType = GatherBuddy.Data.UmbralNodes.UmbralWeatherType;
 
 namespace GatherBuddy;
 
@@ -60,7 +62,11 @@ internal static class Loc
         {
             if (!Deferred.TryGetValue(key, out var deferred) || !translations.TryGetValue(deferred.Template, out var template))
                 return english;
-            translated = string.Format(CultureInfo.CurrentCulture, template, deferred.Args);
+            var args = deferred.Args;
+            if (Array.Exists(args, static arg => arg is UmbralWeatherType))
+                args = Array.ConvertAll(args, static arg => arg is UmbralWeatherType weather ? GameDataText.UmbralWeatherName(weather) : arg);
+
+            translated = string.Format(CultureInfo.CurrentCulture, template, args);
         }
 
         return suffix < 0 ? translated : translated + english[suffix..];

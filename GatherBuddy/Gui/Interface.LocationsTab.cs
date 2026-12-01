@@ -184,6 +184,10 @@ public partial class Interface
             public override string ToName(ILocation location)
                 => location.ClosestAetheryte?.Name ?? Loc.T("None");
 
+            public override bool FilterFunc(ILocation location)
+                => base.FilterFunc(location)
+                    || (location.ClosestAetheryte == null && MatchesLocalizedFallback("None", FilterValue, FilterRegex));
+
             public override float Width
                 => _aetheryteColumnWidth * ImGuiHelpers.GlobalScale;
 

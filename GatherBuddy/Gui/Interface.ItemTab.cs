@@ -191,7 +191,8 @@ public partial class Interface
                 if (FilterValue.Length == 0)
                     return true;
 
-                return FilterRegex?.IsMatch(name) ?? name.Contains(FilterValue, StringComparison.InvariantCultureIgnoreCase);
+                return (FilterRegex?.IsMatch(name) ?? name.Contains(FilterValue, StringComparison.InvariantCultureIgnoreCase))
+                    || (MatchesLocalizedFallback("None", FilterValue, FilterRegex) && item.Uptime.Item1.ClosestAetheryte == null);
             }
         }
 

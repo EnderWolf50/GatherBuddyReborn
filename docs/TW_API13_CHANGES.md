@@ -9,6 +9,8 @@
 
 ## Changes
 
+- Fish Records TSV exports the English `None` and `Unknown` fallbacks for missing fish and spots. The bait and aetheryte columns sort by the displayed text and accept both English and Traditional Chinese fallbacks in `tw`. Diadem statuses display the Taiwan weather names in `tw` and keep the original enum names for IPC.
+
 Ten commits on top of the base (`git log f77e7a44..HEAD`), all pushed to `origin/api13`. Commits are listed oldest first where a path has several.
 
 - `Directory.Build.props`, `GatherBuddy/GatherBuddy.csproj`, `GatherBuddy.GameData/GatherBuddy.GameData.csproj`, `GatherBuddy.Levenshtein/GatherBuddy.Levenshtein.csproj`, `GatherBuddy/packages.lock.json`: no net change. `18ebe661` switched to `Dalamud.CN.NET.Sdk/13.1.0` with `Use_Dalamud_CN`. `bd1ce703` restored the official `Dalamud.NET.Sdk`, which builds against the Taiwan API 13 Dalamud without a CN SDK.
@@ -79,6 +81,8 @@ The manifest must stay at API 13 on this branch. This build supersedes the earli
 Deploy: copy the Release output to `<deployRoot>/GatherBuddyReborn` without the `Release/GatherBuddyReborn` package folder, which would nest a duplicate, and verify every file by SHA-256. An earlier deploy (date not recorded) verified 18 files; none was made on 2026-11-27. `<deployRoot>` is the machine's plugin collection folder, recorded in the home repo's gitignored `.local/dalamud.json`.
 
 ## Runtime verification
+
+- Pending in-game check: In Fish Records, export a row with no catch, spot or bait and check for `None`, `Unknown` and `Unknown` in the TSV under `tw` and English. With `tw`, filter unknown bait using `Unknown` or `不明`. In the Item, Fish and Locations tabs, filter missing aetherytes using `None` or `無`. Sort those columns under both languages and check that they use the displayed text. While targeting or approaching an umbral node, check the weather labels in the Auto-Gather tab and gathering window. Expect the Taiwan Weather names in `tw` and the enum names in English and through IPC.
 
 Confirmed in game:
 

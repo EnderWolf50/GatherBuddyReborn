@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
+using System.Text.RegularExpressions;
 using Dalamud.Bindings.ImGui;
 using Dalamud.Interface.Windowing;
 using GatherBuddy.Time;
@@ -24,6 +25,17 @@ public partial class Interface : Window, IDisposable
         => _extendedFishList ??= GatherBuddy.GameData.Fishes.Values
             .Where(f => f.FishingSpots.Count > 0)
             .Select(f => new ExtendedFish(f)).ToList();
+
+    private static bool MatchesLocalizedFallback(string english, string filter, Regex? regex)
+    {
+        var display = Loc.T(english);
+        if (display == english)
+            return false;
+
+        return regex is not null
+            ? regex.IsMatch(english) || regex.IsMatch(display)
+            : english.Contains(filter, StringComparison.OrdinalIgnoreCase) || display.Contains(filter, StringComparison.OrdinalIgnoreCase);
+    }
 
     public Interface(GatherBuddy plugin)
         : base(GatherBuddy.Version.Length > 0 ? $"{PluginName} v{GatherBuddy.Version}###GatherBuddyMain" : PluginName)
