@@ -1781,12 +1781,12 @@ c775b8b46c	GatherBuddy/Gui/Interface.ConfigTab.cs	950	translate	P1	Enable bite t
 1871fb9e20	GatherBuddy/Gui/Interface.ConfigTab.cs	964	translate	P1	Diadem Auto-Aethercannon		雲冠群島自動發射乙太鑽孔機	
 882fc7c763	GatherBuddy/Gui/Interface.ConfigTab.cs	965	translate	P1	Automatically target and fire aethercannon at nearby enemies when gauge is ready (≥200).\n		量表就緒時（≥200）自動瞄準附近敵人並發射乙太鑽孔機。\n	
 af8125c360	GatherBuddy/Gui/Interface.ConfigTab.cs	966	translate	P1	Only fires while not pathing/navigating. 2-second cooldown between uses.		只在未尋路／導航時發射。每次使用間隔 2 秒冷卻。	
-c8370f17a6	GatherBuddy/Gui/Interface.ConfigTab.cs	971	translate	P1	Turn in collectables when AutoGather stops	turn in=遞交#glossary	AutoGather 停止時遞交收藏品	
-946d1a92e8	GatherBuddy/Gui/Interface.ConfigTab.cs	972	translate	P1	Automatically turn in collectables when AutoGather is disabled	turn in=遞交#glossary	AutoGather 停用時自動遞交收藏品	
-55a2c1597d	GatherBuddy/Gui/Interface.ConfigTab.cs	977	translate	P1	Re-enable AutoGather after turning in		遞交後重新啟用 AutoGather	
-13c6c3d1b4	GatherBuddy/Gui/Interface.ConfigTab.cs	978	translate	P1	Automatically re-enable AutoGather after collectable turn-in completes		收藏品遞交完成後自動重新啟用 AutoGather	
-629e3469ce	GatherBuddy/Gui/Interface.ConfigTab.cs	983	translate	P1	Buy scrip shop items after each turn-in	scrip=工票#glossary	每次遞交後購買工票商店道具	
-adfdb83243	GatherBuddy/Gui/Interface.ConfigTab.cs	984	translate	P1	Automatically purchase scrip shop items after turning in collectables	scrip=工票#glossary	遞交收藏品後自動購買工票商店道具	
+c8370f17a6	GatherBuddy/Gui/Interface.ConfigTab.cs	971	translate	P1	Turn in collectables when AutoGather stops	turn in=繳交#glossary	AutoGather 停止時繳交收藏品	
+946d1a92e8	GatherBuddy/Gui/Interface.ConfigTab.cs	972	translate	P1	Automatically turn in collectables when AutoGather is disabled	turn in=繳交#glossary	AutoGather 停用時自動繳交收藏品	
+55a2c1597d	GatherBuddy/Gui/Interface.ConfigTab.cs	977	translate	P1	Re-enable AutoGather after turning in		繳交後重新啟用 AutoGather	
+13c6c3d1b4	GatherBuddy/Gui/Interface.ConfigTab.cs	978	translate	P1	Automatically re-enable AutoGather after collectable turn-in completes		收藏品繳交完成後自動重新啟用 AutoGather	
+629e3469ce	GatherBuddy/Gui/Interface.ConfigTab.cs	983	translate	P1	Buy scrip shop items after each turn-in	scrip=工票#glossary	每次繳交後購買工票商店道具	
+adfdb83243	GatherBuddy/Gui/Interface.ConfigTab.cs	984	translate	P1	Automatically purchase scrip shop items after turning in collectables	scrip=工票#glossary	繳交收藏品後自動購買工票商店道具	
 62a579854d	GatherBuddy/Gui/Interface.ConfigTab.cs	993	translate	P1	Items in purchase queue:	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	購買佇列中的道具：	
 caf8a25a47	GatherBuddy/Gui/Interface.ConfigTab.cs	998	translate	P1	No items in queue. Add items below.		佇列中沒有道具。請在下方新增道具。	
 1a78f8b3ce	GatherBuddy/Gui/Interface.ConfigTab.cs	1006	internal-id	-	{0}			
