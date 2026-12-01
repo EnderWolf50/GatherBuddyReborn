@@ -1481,7 +1481,7 @@ b191fb0289	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	531	translate	P1	Collec
 3b1f28929b	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	531	preserve	-				
 fe7ab81632	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	534	translate	P1	Other		其他	
 f78862a0d5	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	534	preserve	-				
-3457657249	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	537	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
+3457657249	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	537	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	釣/刺魚	
 fdad3a2c39	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	537	preserve	-				
 10b727c2f5	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	541	internal-id	-	ConfigPresetSettings			
 811b3d974c	GatherBuddy/Gui/Interface.ConfigPresetsTab.cs	545	translate	P1	General Settings	General Settings=基本設定#Addon:7790:0;General Settings=整體設定#Addon:14019:0;General Settings=通用#Addon:15802:0	基本設定	
@@ -2253,12 +2253,12 @@ c494f59d94	GatherBuddy/Gui/Interface.FishTab.cs	59	preserve	-	99999
 731df1b65e	GatherBuddy/Gui/Interface.FishTab.cs	79	translate	P1	Log		筆記	
 91df4399b9	GatherBuddy/Gui/Interface.FishTab.cs	80	translate	P1	Next Uptime		下次出現	
 be16976847	GatherBuddy/Gui/Interface.FishTab.cs	81	translate	P1	Up%		出現率	
-352857a2d1	GatherBuddy/Gui/Interface.FishTab.cs	82	preserve	-	Bait...			
-43ed638756	GatherBuddy/Gui/Interface.FishTab.cs	83	preserve	-	Aetheryte...			
+352857a2d1	GatherBuddy/Gui/Interface.FishTab.cs	82	translate	P1	Bait...	bait=釣餌#glossary	釣餌...	
+43ed638756	GatherBuddy/Gui/Interface.FishTab.cs	83	translate	P1	Aetheryte...	Aetheryte=乙太之光#Addon:8511:0	乙太之光...	
 26cd6e5193	GatherBuddy/Gui/Interface.FishTab.cs	84	translate	P1	Fish Type	!Fish=觀賞魚#Addon:6801:0	魚類型	
-6e12e91e79	GatherBuddy/Gui/Interface.FishTab.cs	85	preserve	-	Coll.			
+6e12e91e79	GatherBuddy/Gui/Interface.FishTab.cs	85	translate	P1	Coll.		收藏品	
 93d5c3e755	GatherBuddy/Gui/Interface.FishTab.cs	86	translate	P1	Patch		版本	
-cb244d9454	GatherBuddy/Gui/Interface.FishTab.cs	87	preserve	-	Folklore...			
+cb244d9454	GatherBuddy/Gui/Interface.FishTab.cs	87	translate	P1	Folklore...	folklore=傳承錄#glossary	傳承錄...	
 10a024f03b	GatherBuddy/Gui/Interface.FishTab.cs	88	translate	P1	Best Spot...		最佳釣場...	
 6e6e8e0a2d	GatherBuddy/Gui/Interface.FishTab.cs	89	translate	P1	Best Zone...	zone=區域#glossary	最佳區域...	
 a5ac25b69c	GatherBuddy/Gui/Interface.FishTab.cs	90	translate	P1	Item Id	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	道具 ID	
@@ -2286,11 +2286,11 @@ c8d17cd9d4	GatherBuddy/Gui/Interface.FishTab.cs	465	translate	P1	No Dependencies
 63ad2cdbf3	GatherBuddy/Gui/Interface.FishTab.cs	570	preserve	-	{0}{1}			
 0e0e005086	GatherBuddy/Gui/Interface.FishTab.cs	570	translate	P1	 (sf)		 (sf)	
 b78325e21e	GatherBuddy/Gui/Interface.FishTab.cs	603	internal-id	-	Fish			
-5cd72ff1f9	GatherBuddy/Gui/Interface.FishTab.cs	604	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
+5cd72ff1f9	GatherBuddy/Gui/Interface.FishTab.cs	604	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	釣/刺魚	user: 釣/刺魚 (the tab covers fishing and spearfishing)
 2cccfb7ff6	GatherBuddy/Gui/Interface.FishTab.cs	605	translate	P1	There are plenty of fish in the sea. And the air. And the sand. And the lava. And space, for some reason.\n		海裡有很多魚。空中、沙裡、熔岩裡也有。不知為何連太空也有。\n	
 493195d16b	GatherBuddy/Gui/Interface.FishTab.cs	606	translate	P1	 Gotta catch'em all!\n		 通通釣起來吧！\n	
 ce341f5bd0	GatherBuddy/Gui/Interface.FishTab.cs	607	translate	P1	Enough information about fish to get you started, and for everything else there's TeamCraft!		這裡的魚類資訊足以讓你入門，其他的就交給 TeamCraft 吧！	
-b781aac7de	GatherBuddy/Gui/Interface.FishTab.cs	613	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
+b781aac7de	GatherBuddy/Gui/Interface.FishTab.cs	613	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	釣/刺魚	user: 釣/刺魚 (the tab covers fishing and spearfishing)
 31dc6187a1	GatherBuddy/Gui/Interface.GatherGroupTab.cs	101	log	-	Could not move node from group {0} to group {1}.			
 7fb10233c0	GatherBuddy/Gui/Interface.GatherGroupTab.cs	119	preserve	-	AllGatherables			
 eb4f129c74	GatherBuddy/Gui/Interface.GatherGroupTab.cs	165	translate	P1	Restore the gather groups provided by default if they have been deleted or changed in any way.\n	Restore=恢復預設#Addon:4117:0;Restore=開始復原#Addon:4768:0	若預設提供的採集群組已被刪除或有任何變更，可將其恢復預設。\n	
@@ -2396,10 +2396,10 @@ f0995538ff	GatherBuddy/Gui/Interface.ItemTab.cs	47	parser	-	Spearfishing
 0687535512	GatherBuddy/Gui/Interface.ItemTab.cs	60	translate	P1	Item Name...	item name=道具名#Addon:3635:0	道具名稱...	
 427941c35e	GatherBuddy/Gui/Interface.ItemTab.cs	61	translate	P1	Next Uptime		下次出現	
 d6ffe15ad6	GatherBuddy/Gui/Interface.ItemTab.cs	62	translate	P1	Aetheryte	Aetheryte=乙太之光#Addon:8511:0	乙太之光	
-433591fa4e	GatherBuddy/Gui/Interface.ItemTab.cs	63	preserve	-	Lvl...			
+433591fa4e	GatherBuddy/Gui/Interface.ItemTab.cs	63	translate	P1	Lvl...		等級...	
 adfa2e1bf8	GatherBuddy/Gui/Interface.ItemTab.cs	64	translate	P1	Gathering	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	採集	
 65adc286b4	GatherBuddy/Gui/Interface.ItemTab.cs	65	translate	P1	Node Type	node=採集點#glossary	採集點類型	
-224b2bbadc	GatherBuddy/Gui/Interface.ItemTab.cs	66	preserve	-	Exp.			
+224b2bbadc	GatherBuddy/Gui/Interface.ItemTab.cs	66	translate	P1	Exp.		資料片	
 d5744b1bff	GatherBuddy/Gui/Interface.ItemTab.cs	67	translate	P1	Folklore	folklore=傳承錄#glossary	傳承錄	glossary: folklore=傳承錄
 c6e5b73f20	GatherBuddy/Gui/Interface.ItemTab.cs	68	translate	P1	Uptimes		出現時間	
 480ee1bcd2	GatherBuddy/Gui/Interface.ItemTab.cs	69	translate	P1	Best Node	node=採集點#glossary	最佳採集點	

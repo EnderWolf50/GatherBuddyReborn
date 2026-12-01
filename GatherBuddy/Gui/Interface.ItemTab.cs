@@ -60,10 +60,10 @@ public partial class Interface
         private static readonly NameColumn        _nameColumn        = new() { Label = Loc.T("Item Name...") };
         private static readonly NextUptimeColumn  _nextUptimeColumn  = new() { Label = Loc.T("Next Uptime") };
         private static readonly AetheryteColumn   _aetheryteColumn   = new() { Label = Loc.T("Aetheryte") };
-        private static readonly LevelColumn       _levelColumn       = new() { Label = "Lvl..." };
+        private static readonly LevelColumn       _levelColumn       = new() { Label = Loc.T("Lvl...") };
         private static readonly JobColumn         _jobColumn         = new() { Label = Loc.T("Gathering") };
         private static readonly TypeColumn        _typeColumn        = new() { Label = Loc.T("Node Type") };
-        private static readonly ExpansionColumn   _expansionColumn   = new() { Label = "Exp." };
+        private static readonly ExpansionColumn   _expansionColumn   = new() { Label = Loc.T("Exp.") };
         private static readonly FolkloreColumn    _folkloreColumn    = new() { Label = Loc.T("Folklore") };
         private static readonly UptimesColumn     _uptimesColumn     = new() { Label = Loc.T("Uptimes") };
         private static readonly BestNodeColumn    _bestNodeColumn    = new() { Label = Loc.T("Best Node") };

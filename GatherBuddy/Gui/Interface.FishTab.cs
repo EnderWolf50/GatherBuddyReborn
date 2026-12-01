@@ -79,12 +79,12 @@ public partial class Interface
         private static readonly CaughtColumn      _caughtColumn      = new() { Label = Loc.T("Log") };
         private static readonly NextUptimeColumn  _nextUptimeColumn  = new() { Label = Loc.T("Next Uptime") };
         private static readonly UptimesColumn     _uptimeColumn      = new() { Label = Loc.T("Up%") };
-        private static readonly BaitColumn        _baitColumn        = new() { Label = "Bait..." };
-        private static readonly AetheryteColumn   _aetheryteColumn   = new() { Label = "Aetheryte..." };
+        private static readonly BaitColumn        _baitColumn        = new() { Label = Loc.T("Bait...") };
+        private static readonly AetheryteColumn   _aetheryteColumn   = new() { Label = Loc.T("Aetheryte...") };
         private static readonly TypeColumn        _typeColumn        = new() { Label = Loc.T("Fish Type") };
-        private static readonly CollectibleColumn _collectibleColumn = new() { Label = "Coll." };
+        private static readonly CollectibleColumn _collectibleColumn = new() { Label = Loc.T("Coll.") };
         private static readonly PatchColumn       _patchColumn       = new() { Label = Loc.T("Patch") };
-        private static readonly FolkloreColumn    _folkloreColumn    = new() { Label = "Folklore..." };
+        private static readonly FolkloreColumn    _folkloreColumn    = new() { Label = Loc.T("Folklore...") };
         private static readonly BestSpotColumn    _bestSpotColumn    = new() { Label = Loc.T("Best Spot...") };
         private static readonly BestZoneColumn    _bestZoneColumn    = new() { Label = Loc.T("Best Zone...") };
         private static readonly ItemIdColumn      _itemIdColumn      = new() { Label = Loc.T("Item Id") };
