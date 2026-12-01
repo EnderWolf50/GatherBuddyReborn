@@ -62,7 +62,7 @@ public partial class Interface
 
     internal static void DrawTimeInterval(TimeInterval uptime, bool uptimeDependency = false, bool rightAligned = true)
     {
-        var active = uptime.ToTimeString(GatherBuddy.Time.ServerTime, false, out var timeString);
+        var active = GameDataText.ToTimeString(uptime, GatherBuddy.Time.ServerTime, false, out var timeString);
         var colorId = (active, uptimeDependency) switch
         {
             (true, true)   => ColorId.DependentAvailableFish.Value(),
@@ -84,7 +84,7 @@ public partial class Interface
                 ImUtf8.TextFramed(Loc.T("Uptime Dependency"), 0xFF202080);
 
             if (!char.IsLetter(timeString[0]))
-                ImUtf8.Text($"{uptime.Start}\n{uptime.End}\n{uptime.DurationString()}");
+                ImUtf8.Text($"{uptime.Start}\n{uptime.End}\n{GameDataText.Duration(uptime)}");
         }
     }
 

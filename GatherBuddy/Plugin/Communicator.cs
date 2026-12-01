@@ -10,6 +10,7 @@ using GatherBuddy.Alarms;
 using GatherBuddy.Classes;
 using GatherBuddy.Config;
 using GatherBuddy.Enums;
+using GatherBuddy.Gui;
 using GatherBuddy.Interfaces;
 using GatherBuddy.Structs;
 using GatherBuddy.Time;
@@ -52,11 +53,11 @@ internal static class SeStringBuilderExtension
     {
         if (uptime.Start > GatherBuddy.Time.ServerTime)
             return builder.AddText(Loc.T("will be up in "))
-                .AddColoredText(TimeInterval.DurationString(uptime.Start, GatherBuddy.Time.ServerTime, false),
+                .AddColoredText(GameDataText.Duration(uptime.Start, GatherBuddy.Time.ServerTime, false),
                     GatherBuddy.Config.SeColorArguments);
 
         return builder.AddText(Loc.T("will be up for the next "))
-            .AddColoredText(TimeInterval.DurationString(uptime.End, GatherBuddy.Time.ServerTime, false), GatherBuddy.Config.SeColorArguments);
+            .AddColoredText(GameDataText.Duration(uptime.End, GatherBuddy.Time.ServerTime, false), GatherBuddy.Config.SeColorArguments);
     }
 }
 
@@ -129,10 +130,10 @@ public static class Communicator
             return;
 
         if (uptime.Start > GatherBuddy.Time.ServerTime)
-            Print(Loc.T("Next up in "),                     TimeInterval.DurationString(uptime.Start, GatherBuddy.Time.ServerTime, false),
+            Print(Loc.T("Next up in "),                     GameDataText.Duration(uptime.Start, GatherBuddy.Time.ServerTime, false),
                 GatherBuddy.Config.SeColorArguments, ".");
         else
-            Print(Loc.T("Currently up for the next "),      TimeInterval.DurationString(uptime.End, GatherBuddy.Time.ServerTime, false),
+            Print(Loc.T("Currently up for the next "),      GameDataText.Duration(uptime.End, GatherBuddy.Time.ServerTime, false),
                 GatherBuddy.Config.SeColorArguments, ".");
     }
 

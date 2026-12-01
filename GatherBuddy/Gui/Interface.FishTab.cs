@@ -341,7 +341,8 @@ public partial class Interface
                 => AllFlags = Enum.GetValues<PatchFlag>().Aggregate((l, r) => l | r);
 
             private static readonly string[] FlagNames = Enum.GetValues<PatchFlag>()
-                .Select(p => $"{p.ToPatch().ToVersionString()} - {p.ToPatch().ToPatchName()}")
+                .Select(p => Loc.WithId($"{p.ToPatch().ToVersionString()} - {GameDataText.PatchName(p.ToPatch())}",
+                    $"{p.ToPatch().ToVersionString()} - {p.ToPatch().ToPatchName()}"))
                 .ToArray();
 
             protected override string[] Names
@@ -369,7 +370,7 @@ public partial class Interface
             public override void DrawColumn(ExtendedFish item, int _)
             {
                 ImGui.Text(item.Data.Patch.ToVersionString());
-                ImGuiUtil.HoverTooltip(item.Data.Patch.ToPatchName());
+                ImGuiUtil.HoverTooltip(GameDataText.PatchName(item.Data.Patch));
             }
 
             public override int Compare(ExtendedFish lhs, ExtendedFish rhs)

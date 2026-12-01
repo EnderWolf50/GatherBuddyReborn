@@ -289,7 +289,7 @@ public partial class Interface
                     ? PrintOceanTime(Data.OceanTime)
                     : Data.Interval.AlwaysUp()
                         ? Loc.T("Unknown Uptime")
-                        : string.Intern(Data.Interval.PrintHours());
+                        : string.Intern(GameDataText.Hours(Data.Interval));
 
             UptimePercent = SetUptime(Data);
             UptimeString  = string.Intern($"{(UptimePercent / 100f).ToString("F1", CultureInfo.InvariantCulture)}%");

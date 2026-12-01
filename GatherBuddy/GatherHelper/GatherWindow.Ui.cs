@@ -69,7 +69,7 @@ public class GatherWindow : Window
         };
 
         using var color = ImRaii.PushColor(ImGuiCol.Text, colorId);
-        ImGui.Text(TimeInterval.DurationString(active ? time.End : time.Start, GatherBuddy.Time.ServerTime, false));
+        ImGui.Text(GameDataText.Duration(active ? time.End : time.Start, GatherBuddy.Time.ServerTime, false));
         color.Pop();
 
         CreateTooltip(null, loc, time);
@@ -84,7 +84,7 @@ public class GatherWindow : Window
 
         sb.Append(time.Equals(TimeInterval.Always)
             ? Loc.T("Always Up")
-            : $"{time.Start}\n{time.End}\n{time.DurationString()}\n{TimeInterval.DurationString(time.Start > GatherBuddy.Time.ServerTime ? time.Start : time.End, GatherBuddy.Time.ServerTime, false)}");
+            : $"{time.Start}\n{time.End}\n{GameDataText.Duration(time)}\n{GameDataText.Duration(time.Start > GatherBuddy.Time.ServerTime ? time.Start : time.End, GatherBuddy.Time.ServerTime, false)}");
 
         return sb.ToString();
     }

@@ -229,7 +229,7 @@ public partial class Interface
         var now  = GatherBuddy.Time.ServerTime.AddSeconds(alarm.SecondOffset);
         var size = Vector2.UnitX * 150 * ImGuiHelpers.GlobalScale;
         if (time.Start > now)
-            ImGuiUtil.DrawTextButton(TimeInterval.DurationString(time.Start, now, false), size, ColorId.WarningBg.Value());
+            ImGuiUtil.DrawTextButton(GameDataText.Duration(time.Start, now, false), size, ColorId.WarningBg.Value());
         else
             ImGuiUtil.DrawTextButton(Loc.T("Currently Triggered"), size, ColorId.ChangedLocationBg.Value());
     }

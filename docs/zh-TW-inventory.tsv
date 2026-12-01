@@ -100,10 +100,10 @@ c16d621d77	GatherBuddy.GameData/Data/ForcedAetherytes.cs	63	log	-	Could not find
 81cb91e037	GatherBuddy.GameData/Data/ForcedAetherytes.cs	69	log	-	Could not find aetheryte {0}.			
 f7961d9ec3	GatherBuddy.GameData/Data/HiddenMaps.cs	35	log	-	Could not find map item {0}.			
 900408eaa1	GatherBuddy.GameData/Data/HiddenMaps.cs	43	log	-	Could not find gathering node {0}.			
-0377fc7022	GatherBuddy.GameData/Data/UmbralNodes.cs	41	translate	P1	Clouded Rocky Outcrop	clouded rocky outcrop=夢幻的石場#GatheringPointName:24:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-970da1509e	GatherBuddy.GameData/Data/UmbralNodes.cs	42	translate	P1	Clouded Mineral Deposit	clouded mineral deposit=夢幻的礦脈#GatheringPointName:23:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-edf33b6374	GatherBuddy.GameData/Data/UmbralNodes.cs	43	translate	P1	Clouded Mature Tree	clouded mature tree=夢幻的良材#GatheringPointName:25:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-6aa14421d8	GatherBuddy.GameData/Data/UmbralNodes.cs	44	translate	P1	Clouded Lush Vegetation			in GatherBuddy.GameData, which cannot reference Loc; left English
+0377fc7022	GatherBuddy.GameData/Data/UmbralNodes.cs	41	preserve	-	Clouded Rocky Outcrop	clouded rocky outcrop=夢幻的石場#GatheringPointName:24:0		never drawn: UmbralNodes.NodeNames has no reader
+970da1509e	GatherBuddy.GameData/Data/UmbralNodes.cs	42	preserve	-	Clouded Mineral Deposit	clouded mineral deposit=夢幻的礦脈#GatheringPointName:23:0		never drawn: UmbralNodes.NodeNames has no reader
+edf33b6374	GatherBuddy.GameData/Data/UmbralNodes.cs	43	preserve	-	Clouded Mature Tree	clouded mature tree=夢幻的良材#GatheringPointName:25:0		never drawn: UmbralNodes.NodeNames has no reader
+6aa14421d8	GatherBuddy.GameData/Data/UmbralNodes.cs	44	preserve	-	Clouded Lush Vegetation			never drawn: UmbralNodes.NodeNames has no reader
 93a95b3066	GatherBuddy.GameData/Data/UmbralNodes.cs	94	log	-	Validating umbral system with {0} configurations...			
 da51fd41c6	GatherBuddy.GameData/Data/UmbralNodes.cs	98	log	-	Validating umbral configuration {0} ({1}) for {2} weather			
 2d0f4b978d	GatherBuddy.GameData/Data/UmbralNodes.cs	104	log	-	✓ Umbral item found: {0} (ID: {1})			
@@ -123,41 +123,41 @@ d828016dae	GatherBuddy.GameData/Enums/HookSet.cs	30	translate	P1	Stellar		華麗
 9dbd660559	GatherBuddy.GameData/Enums/HookSet.cs	32	translate	P1	Invalid		無效	wrapped at use: GatherBuddy/Gui/Interface.RecordTab.cs:302
 548c861808	GatherBuddy.GameData/Enums/Patch.cs	101	preserve	-	???			
 ae8f48bd7b	GatherBuddy.GameData/Enums/Patch.cs	101	preserve	-	{0}.{1}			
-b90f2569b8	GatherBuddy.GameData/Enums/Patch.cs	107	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-b00894d0e3	GatherBuddy.GameData/Enums/Patch.cs	108	translate	P1	A Realm Awoken	A Realm Awoken=覺醒之境#Achievement:898:1		in GatherBuddy.GameData, which cannot reference Loc; left English
-f4e341a5ae	GatherBuddy.GameData/Enums/Patch.cs	109	translate	P1	Through The Maelstrom	Through the Maelstrom=混沌的漩渦#Achievement:899:1		in GatherBuddy.GameData, which cannot reference Loc; left English
-f31dc226fa	GatherBuddy.GameData/Enums/Patch.cs	110	translate	P1	Defenders Of Eorzea			in GatherBuddy.GameData, which cannot reference Loc; left English
-8eb2d42b44	GatherBuddy.GameData/Enums/Patch.cs	111	translate	P1	Dreams Of Ice	Dreams of Ice=寒冰的幻想#Action:2461:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-3c04074760	GatherBuddy.GameData/Enums/Patch.cs	112	translate	P1	Before The Fall			in GatherBuddy.GameData, which cannot reference Loc; left English
-ba4d12802c	GatherBuddy.GameData/Enums/Patch.cs	113	translate	P1	Heavensward	Heavensward=蒼天伊修加爾德#Addon:5753:0;Heavensward=蒼天之章#Addon:8138:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-531449700c	GatherBuddy.GameData/Enums/Patch.cs	114	translate	P1	As Goes Light, So Goes Darkness	As Goes Light, So Goes Darkness=光與暗的分界#Quest:67699:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-c9ce23abde	GatherBuddy.GameData/Enums/Patch.cs	115	translate	P1	The Gears Of Change			in GatherBuddy.GameData, which cannot reference Loc; left English
-0d2bc937ee	GatherBuddy.GameData/Enums/Patch.cs	116	translate	P1	Revenge Of The Horde	Revenge of the Horde=絕命怒嚎#Action:26402:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-9450e5afb9	GatherBuddy.GameData/Enums/Patch.cs	117	translate	P1	Soul Surrender			in GatherBuddy.GameData, which cannot reference Loc; left English
-ad696d70b9	GatherBuddy.GameData/Enums/Patch.cs	118	translate	P1	The Far Edge Of Fate	The Far Edge of Fate=命運的止境#Quest:67895:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-093c2aac59	GatherBuddy.GameData/Enums/Patch.cs	119	translate	P1	Stormblood	Stormblood=紅蓮解放者#Addon:5754:0;Stormblood=紅蓮之章#Addon:8137:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-cc9f117546	GatherBuddy.GameData/Enums/Patch.cs	120	translate	P1	The Legend Returns	The Legend Returns=英雄歸來海報#Item:27307:9		in GatherBuddy.GameData, which cannot reference Loc; left English
-ac15723c2e	GatherBuddy.GameData/Enums/Patch.cs	121	translate	P1	Rise Of A New Sun	Rise of a New Sun=曙光微明海報#Item:27308:9;Rise of a New Sun=曙光微明#Quest:68565:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-d8bebac970	GatherBuddy.GameData/Enums/Patch.cs	122	translate	P1	Under The Moonlight	Under the Moonlight=月下芳華海報#Item:27309:9;Under the Moonlight=月下芳華#Quest:68611:0;Under the Moonlight=月下彼岸花#Title:392:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-1b6b6d487b	GatherBuddy.GameData/Enums/Patch.cs	123	translate	P1	Prelude In Violet	Prelude in Violet=狂亂前奏海報#Item:27310:9;Prelude in Violet=狂亂前奏#Quest:68685:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-6cf5ab90ce	GatherBuddy.GameData/Enums/Patch.cs	124	translate	P1	A Requiem For Heroes	a Requiem for Heroes=英雄輓歌#ContentFinderCondition:648:43		in GatherBuddy.GameData, which cannot reference Loc; left English
-979b65e754	GatherBuddy.GameData/Enums/Patch.cs	125	translate	P1	Shadowbringers	Shadowbringers=漆黑之章#Addon:8156:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-11b40a02eb	GatherBuddy.GameData/Enums/Patch.cs	126	translate	P1	Vows Of Virtue, Deeds Of Cruelty	Vows of Virtue, Deeds of Cruelty=純白誓約、漆黑密約#ContentFinderCondition:702:43		in GatherBuddy.GameData, which cannot reference Loc; left English
-edf6f8169c	GatherBuddy.GameData/Enums/Patch.cs	127	translate	P1	Echoes Of A Fallen Star	Echoes of a Fallen Star=追憶的凶星#Quest:69306:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-53edd75ac4	GatherBuddy.GameData/Enums/Patch.cs	128	translate	P1	Reflections In Crystal	Reflections in Crystal=水晶的殘光#Quest:69318:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-8c3f2052f9	GatherBuddy.GameData/Enums/Patch.cs	129	translate	P1	Futures Rewritten	Futures Rewritten=另一個未來#Quest:69552:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-bec3637fab	GatherBuddy.GameData/Enums/Patch.cs	130	translate	P1	Death Unto Dawn	Death Unto Dawn=死鬥至黎明#ContentFinderCondition:780:43		in GatherBuddy.GameData, which cannot reference Loc; left English
-cf24f649cf	GatherBuddy.GameData/Enums/Patch.cs	131	translate	P1	Endwalker	Endwalker=曉月之章#Addon:8160:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-fec01cb998	GatherBuddy.GameData/Enums/Patch.cs	132	translate	P1	Newfound Adventure	Newfound Adventure=嶄新的冒險#Achievement:3075:1		in GatherBuddy.GameData, which cannot reference Loc; left English
-9307aa615f	GatherBuddy.GameData/Enums/Patch.cs	133	translate	P1	Buried Memory	Buried Memory=禁斷的記憶#Quest:70136:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-227837d513	GatherBuddy.GameData/Enums/Patch.cs	134	translate	P1	Gods Revel, Lands Tremble	Gods Revel, Lands Tremble=天之祝祭，地之鳴動#Quest:70214:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-dd5b279c59	GatherBuddy.GameData/Enums/Patch.cs	135	translate	P1	The Dark Throne	The Dark Throne=負罪的王座#Quest:70279:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-a9e3713fd2	GatherBuddy.GameData/Enums/Patch.cs	136	translate	P1	Growing Light	Growing Light=光明的起點#Quest:70286:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-4c6a3241a2	GatherBuddy.GameData/Enums/Patch.cs	137	translate	P1	Dawntrail	Dawntrail=黃金之章#Addon:8175:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-b1c57979fa	GatherBuddy.GameData/Enums/Patch.cs	138	translate	P1	Crossroads			in GatherBuddy.GameData, which cannot reference Loc; left English
-565a3a8566	GatherBuddy.GameData/Enums/Patch.cs	139	translate	P1	Seekers of Eternity	Seekers of Eternity=探究永久之人#Achievement:3633:1		in GatherBuddy.GameData, which cannot reference Loc; left English
-9d3374535d	GatherBuddy.GameData/Enums/Patch.cs	140	translate	P1	The Promise of Tomorrow	The Promise of Tomorrow=迎向明日的路標#Quest:70909:0		in GatherBuddy.GameData, which cannot reference Loc; left English
-56ef68f705	GatherBuddy.GameData/Enums/Patch.cs	141	translate	P1	Unknown			in GatherBuddy.GameData, which cannot reference Loc; left English
+b90f2569b8	GatherBuddy.GameData/Enums/Patch.cs	107	translate	P1	A Realm Reborn	A Realm Reborn=新生艾奧傑亞#Addon:5752:0;A Realm Reborn=新生之章#Addon:8161:0	新生之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+b00894d0e3	GatherBuddy.GameData/Enums/Patch.cs	108	translate	P1	A Realm Awoken	A Realm Awoken=覺醒之境#Achievement:898:1	覺醒之境	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+f4e341a5ae	GatherBuddy.GameData/Enums/Patch.cs	109	translate	P1	Through The Maelstrom	Through the Maelstrom=混沌的漩渦#Achievement:899:1	混沌的漩渦	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+f31dc226fa	GatherBuddy.GameData/Enums/Patch.cs	110	preserve	-	Defenders Of Eorzea			patch title not in the Taiwan client data; kept English (listed in .local/zh_tw/kept)
+8eb2d42b44	GatherBuddy.GameData/Enums/Patch.cs	111	translate	P1	Dreams Of Ice	Dreams of Ice=寒冰的幻想#Action:2461:0	寒冰的幻想	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+3c04074760	GatherBuddy.GameData/Enums/Patch.cs	112	preserve	-	Before The Fall			patch title not in the Taiwan client data; kept English (listed in .local/zh_tw/kept)
+ba4d12802c	GatherBuddy.GameData/Enums/Patch.cs	113	translate	P1	Heavensward	Heavensward=蒼天伊修加爾德#Addon:5753:0;Heavensward=蒼天之章#Addon:8138:0	蒼天之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+531449700c	GatherBuddy.GameData/Enums/Patch.cs	114	translate	P1	As Goes Light, So Goes Darkness	As Goes Light, So Goes Darkness=光與暗的分界#Quest:67699:0	光與暗的分界	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+c9ce23abde	GatherBuddy.GameData/Enums/Patch.cs	115	preserve	-	The Gears Of Change			patch title not in the Taiwan client data; kept English (listed in .local/zh_tw/kept)
+0d2bc937ee	GatherBuddy.GameData/Enums/Patch.cs	116	translate	P1	Revenge Of The Horde	Revenge of the Horde=絕命怒嚎#Action:26402:0	絕命怒嚎	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+9450e5afb9	GatherBuddy.GameData/Enums/Patch.cs	117	preserve	-	Soul Surrender			patch title not in the Taiwan client data; kept English (listed in .local/zh_tw/kept)
+ad696d70b9	GatherBuddy.GameData/Enums/Patch.cs	118	translate	P1	The Far Edge Of Fate	The Far Edge of Fate=命運的止境#Quest:67895:0	命運的止境	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+093c2aac59	GatherBuddy.GameData/Enums/Patch.cs	119	translate	P1	Stormblood	Stormblood=紅蓮解放者#Addon:5754:0;Stormblood=紅蓮之章#Addon:8137:0	紅蓮之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+cc9f117546	GatherBuddy.GameData/Enums/Patch.cs	120	translate	P1	The Legend Returns	!The Legend Returns=英雄歸來海報#Item:27307:9	英雄歸來	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip); glossary: The Legend Returns=英雄歸來 (Item:27307:9 英雄歸來海報 without 海報, as 曙光微明海報/月下芳華海報 pair with Quest 曙光微明/月下芳華)
+ac15723c2e	GatherBuddy.GameData/Enums/Patch.cs	121	translate	P1	Rise Of A New Sun	Rise of a New Sun=曙光微明海報#Item:27308:9;Rise of a New Sun=曙光微明#Quest:68565:0	曙光微明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+d8bebac970	GatherBuddy.GameData/Enums/Patch.cs	122	translate	P1	Under The Moonlight	Under the Moonlight=月下芳華海報#Item:27309:9;Under the Moonlight=月下芳華#Quest:68611:0;Under the Moonlight=月下彼岸花#Title:392:0	月下芳華	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+1b6b6d487b	GatherBuddy.GameData/Enums/Patch.cs	123	translate	P1	Prelude In Violet	Prelude in Violet=狂亂前奏海報#Item:27310:9;Prelude in Violet=狂亂前奏#Quest:68685:0	狂亂前奏	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+6cf5ab90ce	GatherBuddy.GameData/Enums/Patch.cs	124	translate	P1	A Requiem For Heroes	a Requiem for Heroes=英雄輓歌#ContentFinderCondition:648:43	英雄輓歌	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+979b65e754	GatherBuddy.GameData/Enums/Patch.cs	125	translate	P1	Shadowbringers	Shadowbringers=漆黑之章#Addon:8156:0	漆黑之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+11b40a02eb	GatherBuddy.GameData/Enums/Patch.cs	126	translate	P1	Vows Of Virtue, Deeds Of Cruelty	Vows of Virtue, Deeds of Cruelty=純白誓約、漆黑密約#ContentFinderCondition:702:43	純白誓約、漆黑密約	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+edf6f8169c	GatherBuddy.GameData/Enums/Patch.cs	127	translate	P1	Echoes Of A Fallen Star	Echoes of a Fallen Star=追憶的凶星#Quest:69306:0	追憶的凶星	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+53edd75ac4	GatherBuddy.GameData/Enums/Patch.cs	128	translate	P1	Reflections In Crystal	Reflections in Crystal=水晶的殘光#Quest:69318:0	水晶的殘光	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+8c3f2052f9	GatherBuddy.GameData/Enums/Patch.cs	129	translate	P1	Futures Rewritten	Futures Rewritten=另一個未來#Quest:69552:0	另一個未來	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+bec3637fab	GatherBuddy.GameData/Enums/Patch.cs	130	translate	P1	Death Unto Dawn	Death Unto Dawn=死鬥至黎明#ContentFinderCondition:780:43	死鬥至黎明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+cf24f649cf	GatherBuddy.GameData/Enums/Patch.cs	131	translate	P1	Endwalker	Endwalker=曉月之章#Addon:8160:0	曉月之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+fec01cb998	GatherBuddy.GameData/Enums/Patch.cs	132	translate	P1	Newfound Adventure	Newfound Adventure=嶄新的冒險#Achievement:3075:1	嶄新的冒險	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+9307aa615f	GatherBuddy.GameData/Enums/Patch.cs	133	translate	P1	Buried Memory	Buried Memory=禁斷的記憶#Quest:70136:0	禁斷的記憶	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+227837d513	GatherBuddy.GameData/Enums/Patch.cs	134	translate	P1	Gods Revel, Lands Tremble	Gods Revel, Lands Tremble=天之祝祭，地之鳴動#Quest:70214:0	天之祝祭，地之鳴動	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+dd5b279c59	GatherBuddy.GameData/Enums/Patch.cs	135	translate	P1	The Dark Throne	The Dark Throne=負罪的王座#Quest:70279:0	負罪的王座	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+a9e3713fd2	GatherBuddy.GameData/Enums/Patch.cs	136	translate	P1	Growing Light	Growing Light=光明的起點#Quest:70286:0	光明的起點	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+4c6a3241a2	GatherBuddy.GameData/Enums/Patch.cs	137	translate	P1	Dawntrail	Dawntrail=黃金之章#Addon:8175:0	黃金之章	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+b1c57979fa	GatherBuddy.GameData/Enums/Patch.cs	138	translate	P1	Crossroads	Crossroads=與未知的邂逅#Quest:70786:0	與未知的邂逅	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+565a3a8566	GatherBuddy.GameData/Enums/Patch.cs	139	translate	P1	Seekers of Eternity	Seekers of Eternity=探究永久之人#Achievement:3633:1	探究永久之人	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+9d3374535d	GatherBuddy.GameData/Enums/Patch.cs	140	translate	P1	The Promise of Tomorrow	The Promise of Tomorrow=迎向明日的路標#Quest:70909:0	迎向明日的路標	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
+56ef68f705	GatherBuddy.GameData/Enums/Patch.cs	141	translate	P1	Unknown		不明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:15 (Interface.FishTab.cs Patch column and tooltip)
 a5ca6fcdbc	GatherBuddy.GameData/Enums/SpearfishSize.cs	19	translate	P1	Unknown Size		未知大小	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
 44d4c7bcf3	GatherBuddy.GameData/Enums/SpearfishSize.cs	20	translate	P1	Small		小	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
 ae6434fa55	GatherBuddy.GameData/Enums/SpearfishSize.cs	21	translate	P1	Average		一般	wrapped at use: GatherBuddy/Gui/Interface.FishTab.ExtendedFish.cs:151, GatherBuddy/Spearfishing/SpearfishingHelper.Ui.cs:54,76,143
@@ -194,34 +194,34 @@ c83866901c	GatherBuddy.GameData/GameData.cs	170	log	-	Collected {NumFishes} diff
 8f0420c20d	GatherBuddy.GameData/GameData.cs	188	log	-	Could not fetch any fishing spots, this is certainly an error, terminating.			
 176eeaa639	GatherBuddy.GameData/GameData.cs	221	log	-	Error while setting up data:\n{0}			
 1ef7afd685	GatherBuddy.GameData/GameData.cs	270	log	-	Invalid fishing spot!			
-0e59dfd142	GatherBuddy.GameData/Structs/Bait.cs	11	translate	P1	Unknown			in GatherBuddy.GameData, which cannot reference Loc; left English
-734a0f10a2	GatherBuddy.GameData/Structs/Bait.cs	13	translate	P1	Unknown			in GatherBuddy.GameData, which cannot reference Loc; left English
+0e59dfd142	GatherBuddy.GameData/Structs/Bait.cs	11	translate	P1	Unknown		不明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:18 (BaitName: Interface.RecordTab.cs Bait column), Interface.StatsPage.cs:726
+734a0f10a2	GatherBuddy.GameData/Structs/Bait.cs	13	translate	P1	Unknown		不明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:18 (BaitName: Interface.RecordTab.cs Bait column), Interface.StatsPage.cs:726
 f46a08170d	GatherBuddy.GameData/Structs/CumulativeWeatherRates.cs	23	log	-	Invalid Weather requested.			
-1efc458d68	GatherBuddy.GameData/Structs/Weather.cs	13	translate	P1	Invalid			in GatherBuddy.GameData, which cannot reference Loc; left English
+1efc458d68	GatherBuddy.GameData/Structs/Weather.cs	13	preserve	-	Invalid			never drawn: Weather.Invalid stands in only when the territory has no weather, and the header then draws no icon or tooltip (Interface.Header.cs:49-57)
 98fcb1eb1f	GatherBuddy.GameData/Time/BitfieldUptime.cs	136	preserve	-	|			
 42e449a58e	GatherBuddy.GameData/Time/BitfieldUptime.cs	138	preserve	-				
 f28af434b1	GatherBuddy.GameData/Time/BitfieldUptime.cs	145	preserve	-	{0:D2}-{1:D2}			
-1e98cd4dd8	GatherBuddy.GameData/Time/BitfieldUptime.cs	145	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0		in GatherBuddy.GameData, which cannot reference Loc; left English
+1e98cd4dd8	GatherBuddy.GameData/Time/BitfieldUptime.cs	145	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:00 - {1:D2}:00	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours)
 839722a35e	GatherBuddy.GameData/Time/BitfieldUptime.cs	161	parser	-	 and 			
 ba9a5d7bb0	GatherBuddy.GameData/Time/BitfieldUptime.cs	161	parser	-	, 			
-6f68cefaf8	GatherBuddy.GameData/Time/BitfieldUptime.cs	162	translate	P1	 and 			in GatherBuddy.GameData, which cannot reference Loc; left English
+6f68cefaf8	GatherBuddy.GameData/Time/BitfieldUptime.cs	162	translate	P1	 and 		 和 	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours)
 bcb76a899a	GatherBuddy.GameData/Time/BitfieldUptime.cs	167	preserve	-	{0:D2}-{1:D2}			
-ac796a0336	GatherBuddy.GameData/Time/BitfieldUptime.cs	169	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0		in GatherBuddy.GameData, which cannot reference Loc; left English
+ac796a0336	GatherBuddy.GameData/Time/BitfieldUptime.cs	169	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:00 - {1:D2}:00	wrapped at use: GatherBuddy/Gui/GameDataText.cs:54 (Hours)
 932d4f6757	GatherBuddy.GameData/Time/RepeatingInterval.cs	157	preserve	-	{0:D2}:{1:D2}			
 2d212e187b	GatherBuddy.GameData/Time/RepeatingInterval.cs	158	preserve	-	{0:D2}:{1:D2}			
 6d02c0a2dc	GatherBuddy.GameData/Time/RepeatingInterval.cs	160	preserve	-	{0}-{1}			
-625bb20ab4	GatherBuddy.GameData/Time/RepeatingInterval.cs	160	translate	P1	{0} - {1} ET	ET=艾#Addon:1132:0		in GatherBuddy.GameData, which cannot reference Loc; left English
+625bb20ab4	GatherBuddy.GameData/Time/RepeatingInterval.cs	160	translate	P1	{0} - {1} ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0} - {1}	wrapped at use: GatherBuddy/Gui/GameDataText.cs:73 (Hours)
 9381019961	GatherBuddy.GameData/Time/TimeInterval.cs	116	preserve	-	>{0}d			
-89e94153aa	GatherBuddy.GameData/Time/TimeInterval.cs	117	translate	P1	{0} Days	Days=天內#Addon:12861:0;Days=探索日數#Addon:14346:0		in GatherBuddy.GameData, which cannot reference Loc; left English
+89e94153aa	GatherBuddy.GameData/Time/TimeInterval.cs	117	translate	P1	{0} Days	!Days=天內#Addon:12861:0;!Days=探索日數#Addon:14346:0	{0} 天	wrapped at use: GatherBuddy/Gui/GameDataText.cs:22 (Duration)
 66b8d54716	GatherBuddy.GameData/Time/TimeInterval.cs	117	preserve	-	F2			
 e2315672f6	GatherBuddy.GameData/Time/TimeInterval.cs	119	preserve	-	>{0}h			
-40ab8c4f4a	GatherBuddy.GameData/Time/TimeInterval.cs	120	translate	P1	{0:D2}:{1:D2} Hours			in GatherBuddy.GameData, which cannot reference Loc; left English
+40ab8c4f4a	GatherBuddy.GameData/Time/TimeInterval.cs	120	translate	P1	{0:D2}:{1:D2} Hours		{0:D2}:{1:D2} 小時	wrapped at use: GatherBuddy/Gui/GameDataText.cs:22 (Duration)
 d463707946	GatherBuddy.GameData/Time/TimeInterval.cs	122	preserve	-	{0}:{1:D2}m			
-0c796947bc	GatherBuddy.GameData/Time/TimeInterval.cs	123	translate	P1	{0:D2}:{1:D2} Minutes			in GatherBuddy.GameData, which cannot reference Loc; left English
-6475da8304	GatherBuddy.GameData/Time/TimeInterval.cs	132	translate	P1	Always			in GatherBuddy.GameData, which cannot reference Loc; left English
-46328ae163	GatherBuddy.GameData/Time/TimeInterval.cs	138	translate	P1	Never			in GatherBuddy.GameData, which cannot reference Loc; left English
-d1c6d60845	GatherBuddy.GameData/Time/TimeInterval.cs	144	translate	P1	Unknown			in GatherBuddy.GameData, which cannot reference Loc; left English
-f076347947	GatherBuddy.GameData/Time/TimeInterval.cs	152	translate	P1	Never			in GatherBuddy.GameData, which cannot reference Loc; left English
+0c796947bc	GatherBuddy.GameData/Time/TimeInterval.cs	123	translate	P1	{0:D2}:{1:D2} Minutes		{0:D2}:{1:D2} 分鐘	wrapped at use: GatherBuddy/Gui/GameDataText.cs:22 (Duration)
+6475da8304	GatherBuddy.GameData/Time/TimeInterval.cs	132	translate	P1	Always		一直	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
+46328ae163	GatherBuddy.GameData/Time/TimeInterval.cs	138	translate	P1	Never		永不	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
+d1c6d60845	GatherBuddy.GameData/Time/TimeInterval.cs	144	translate	P1	Unknown		不明	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
+f076347947	GatherBuddy.GameData/Time/TimeInterval.cs	152	translate	P1	Never		永不	wrapped at use: GatherBuddy/Gui/GameDataText.cs:42 (ToTimeString)
 ba029c34a3	GatherBuddy.GameData/Utility/MultiString.cs	42	preserve	-	{0}|{1}|{2}|{3}|{4}			
 5300e5ea76	GatherBuddy.GameData/Utility/MultiString.cs	63	log	-	Unsupported client language: {0}.			
 8c00376c9a	GatherBuddy/Alarms/AlarmGroup.cs	89	preserve	-	ReSharper			
@@ -1289,6 +1289,15 @@ b9a35ae825	GatherBuddy/Gui/EnumLabels.cs	36	translate	P1	Weak	!Weak=弱：標準
 27e8949fe2	GatherBuddy/Gui/EnumLabels.cs	40	translate	P1	Unknown		不明	
 9c2b385b1d	GatherBuddy/Gui/EnumLabels.cs	46	translate	P1	None		無	
 e297ececcc	GatherBuddy/Gui/EnumLabels.cs	47	translate	P1	Location	!Location=所在地#Addon:296:0;!Location=地點#Addon:416:0;!Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	位置	
+2dc8480445	GatherBuddy/Gui/GameDataText.cs	31	translate	P1	{0} Days	!Days=天內#Addon:12861:0;!Days=探索日數#Addon:14346:0	{0} 天	
+ba5c64220f	GatherBuddy/Gui/GameDataText.cs	32	preserve	-	F2			
+602715fe44	GatherBuddy/Gui/GameDataText.cs	33	translate	P1	{0:D2}:{1:D2} Hours		{0:D2}:{1:D2} 小時	
+ed3e4485ff	GatherBuddy/Gui/GameDataText.cs	34	translate	P1	{0:D2}:{1:D2} Minutes		{0:D2}:{1:D2} 分鐘	
+6a075bf3e0	GatherBuddy/Gui/GameDataText.cs	57	preserve	-	|			
+e721981b88	GatherBuddy/Gui/GameDataText.cs	64	translate	P1	{0:D2}:00 - {1:D2}:00 ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0:D2}:00 - {1:D2}:00	
+f5a05fef12	GatherBuddy/Gui/GameDataText.cs	69	preserve	-	, 			
+15786a218b	GatherBuddy/Gui/GameDataText.cs	69	translate	P1	 and 		 和 	
+c5cebab43e	GatherBuddy/Gui/GameDataText.cs	76	translate	P1	{0} - {1} ET	ET=艾#Addon:1132:0	艾奧傑亞時間 {0} - {1}	
 d429616d22	GatherBuddy/Gui/Interface.AlarmTab.cs	23	translate	P1	<Unnamed>		<未命名>	
 14296c58c9	GatherBuddy/Gui/Interface.AlarmTab.cs	26	translate	P1	<No Description>		<無說明>	
 6b92610695	GatherBuddy/Gui/Interface.AlarmTab.cs	48	internal-id	-				
@@ -2263,24 +2272,25 @@ f78de707c7	GatherBuddy/Gui/Interface.FishTab.cs	171	translate	P1	Not In Log		不
 8f0fe2fee9	GatherBuddy/Gui/Interface.FishTab.cs	309	translate	P1	None		無	
 8ed61d0587	GatherBuddy/Gui/Interface.FishTab.cs	319	translate	P1	None		無	
 df15013a7d	GatherBuddy/Gui/Interface.FishTab.cs	344	preserve	-	{0} - {1}			
-101bbe1784	GatherBuddy/Gui/Interface.FishTab.cs	390	translate	P1	Regular Fish	!Fish=觀賞魚#Addon:6801:0	一般魚	
-231a889b90	GatherBuddy/Gui/Interface.FishTab.cs	390	translate	P1	Big Fish	Big Fish=釣場之王#Addon:14377:0	釣場之王	
-86b8038013	GatherBuddy/Gui/Interface.FishTab.cs	390	translate	P1	Spearfishing	spearfishing=刺魚#glossary	刺魚	
-7a73ee429d	GatherBuddy/Gui/Interface.FishTab.cs	390	translate	P1	Oceanfishing		出海垂釣	
-ae220caa47	GatherBuddy/Gui/Interface.FishTab.cs	419	translate	P1	Collectible		收藏品	
-b78c934e51	GatherBuddy/Gui/Interface.FishTab.cs	419	translate	P1	Not Collectible		非收藏品	
-d65edc8f5d	GatherBuddy/Gui/Interface.FishTab.cs	464	translate	P1	Dependent on Time of Day		取決於時段	
-1b94673e7b	GatherBuddy/Gui/Interface.FishTab.cs	464	translate	P1	Dependent on Weather	Weather=天氣#Addon:8555:0	取決於天氣	
-c8d17cd9d4	GatherBuddy/Gui/Interface.FishTab.cs	464	translate	P1	No Dependencies		無條件	
-50a91abd2c	GatherBuddy/Gui/Interface.FishTab.cs	557	preserve	-	{0}			
-63ad2cdbf3	GatherBuddy/Gui/Interface.FishTab.cs	569	preserve	-	{0}{1}			
-0e0e005086	GatherBuddy/Gui/Interface.FishTab.cs	569	translate	P1	 (sf)		 (sf)	
-b78325e21e	GatherBuddy/Gui/Interface.FishTab.cs	602	internal-id	-	Fish			
-5cd72ff1f9	GatherBuddy/Gui/Interface.FishTab.cs	603	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
-2cccfb7ff6	GatherBuddy/Gui/Interface.FishTab.cs	604	translate	P1	There are plenty of fish in the sea. And the air. And the sand. And the lava. And space, for some reason.\n		海裡有很多魚。空中、沙裡、熔岩裡也有。不知為何連太空也有。\n	
-493195d16b	GatherBuddy/Gui/Interface.FishTab.cs	605	translate	P1	 Gotta catch'em all!\n		 通通釣起來吧！\n	
-ce341f5bd0	GatherBuddy/Gui/Interface.FishTab.cs	606	translate	P1	Enough information about fish to get you started, and for everything else there's TeamCraft!		這裡的魚類資訊足以讓你入門，其他的就交給 TeamCraft 吧！	
-b781aac7de	GatherBuddy/Gui/Interface.FishTab.cs	612	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
+96e54efaa1	GatherBuddy/Gui/Interface.FishTab.cs	345	preserve	-	{0} - {1}			
+101bbe1784	GatherBuddy/Gui/Interface.FishTab.cs	391	translate	P1	Regular Fish	!Fish=觀賞魚#Addon:6801:0	一般魚	
+231a889b90	GatherBuddy/Gui/Interface.FishTab.cs	391	translate	P1	Big Fish	Big Fish=釣場之王#Addon:14377:0	釣場之王	
+86b8038013	GatherBuddy/Gui/Interface.FishTab.cs	391	translate	P1	Spearfishing	spearfishing=刺魚#glossary	刺魚	
+7a73ee429d	GatherBuddy/Gui/Interface.FishTab.cs	391	translate	P1	Oceanfishing		出海垂釣	
+ae220caa47	GatherBuddy/Gui/Interface.FishTab.cs	420	translate	P1	Collectible		收藏品	
+b78c934e51	GatherBuddy/Gui/Interface.FishTab.cs	420	translate	P1	Not Collectible		非收藏品	
+d65edc8f5d	GatherBuddy/Gui/Interface.FishTab.cs	465	translate	P1	Dependent on Time of Day		取決於時段	
+1b94673e7b	GatherBuddy/Gui/Interface.FishTab.cs	465	translate	P1	Dependent on Weather	Weather=天氣#Addon:8555:0	取決於天氣	
+c8d17cd9d4	GatherBuddy/Gui/Interface.FishTab.cs	465	translate	P1	No Dependencies		無條件	
+50a91abd2c	GatherBuddy/Gui/Interface.FishTab.cs	558	preserve	-	{0}			
+63ad2cdbf3	GatherBuddy/Gui/Interface.FishTab.cs	570	preserve	-	{0}{1}			
+0e0e005086	GatherBuddy/Gui/Interface.FishTab.cs	570	translate	P1	 (sf)		 (sf)	
+b78325e21e	GatherBuddy/Gui/Interface.FishTab.cs	603	internal-id	-	Fish			
+5cd72ff1f9	GatherBuddy/Gui/Interface.FishTab.cs	604	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
+2cccfb7ff6	GatherBuddy/Gui/Interface.FishTab.cs	605	translate	P1	There are plenty of fish in the sea. And the air. And the sand. And the lava. And space, for some reason.\n		海裡有很多魚。空中、沙裡、熔岩裡也有。不知為何連太空也有。\n	
+493195d16b	GatherBuddy/Gui/Interface.FishTab.cs	606	translate	P1	 Gotta catch'em all!\n		 通通釣起來吧！\n	
+ce341f5bd0	GatherBuddy/Gui/Interface.FishTab.cs	607	translate	P1	Enough information about fish to get you started, and for everything else there's TeamCraft!		這裡的魚類資訊足以讓你入門，其他的就交給 TeamCraft 吧！	
+b781aac7de	GatherBuddy/Gui/Interface.FishTab.cs	613	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
 31dc6187a1	GatherBuddy/Gui/Interface.GatherGroupTab.cs	101	log	-	Could not move node from group {0} to group {1}.			
 7fb10233c0	GatherBuddy/Gui/Interface.GatherGroupTab.cs	119	preserve	-	AllGatherables			
 eb4f129c74	GatherBuddy/Gui/Interface.GatherGroupTab.cs	165	translate	P1	Restore the gather groups provided by default if they have been deleted or changed in any way.\n	Restore=恢復預設#Addon:4117:0;Restore=開始復原#Addon:4768:0	若預設提供的採集群組已被刪除或有任何變更，可將其恢復預設。\n	
@@ -2484,87 +2494,87 @@ d88e4fab5e	GatherBuddy/Gui/Interface.RecordTab.cs	68	translate	P1	Flags		旗標
 6204b63aa7	GatherBuddy/Gui/Interface.RecordTab.cs	134	translate	P1	Collectible!		收藏品！	
 54e3a1ed75	GatherBuddy/Gui/Interface.RecordTab.cs	145	translate	P1	Legacy	!Legacy=傳奇#Addon:3356:0	舊版	
 fbcbc70992	GatherBuddy/Gui/Interface.RecordTab.cs	145	preserve	-	X8			
-c484ac6b7d	GatherBuddy/Gui/Interface.RecordTab.cs	166	translate	P1	Unknown		不明	
-bbc17b6e6c	GatherBuddy/Gui/Interface.RecordTab.cs	181	translate	P1	None		無	
-bf97105619	GatherBuddy/Gui/Interface.RecordTab.cs	191	translate	P1	Hold Control and right-click to delete...	!Hold=按住#Addon:7793:0;!Hold=保留#Addon:8136:0;!Control=加工精度#Addon:275:0	按住 Control 並右鍵點擊以刪除...	
-ea79cd62f9	GatherBuddy/Gui/Interface.RecordTab.cs	203	preserve	-	g			
-628511cc93	GatherBuddy/Gui/Interface.RecordTab.cs	337	preserve	-	{0}.{1:D3}			
-b0dc9680e7	GatherBuddy/Gui/Interface.RecordTab.cs	409	translate	P1	Large Catch	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0;!Catch=連刺數#Addon:14361:0	大尺寸	
-ab2d3f9232	GatherBuddy/Gui/Interface.RecordTab.cs	410	translate	P1	Collectible		收藏品	
-925c142d60	GatherBuddy/Gui/Interface.RecordTab.cs	411	translate	P1	Patience		耐心	
-9a8bb05de7	GatherBuddy/Gui/Interface.RecordTab.cs	412	translate	P1	Patience II	Patience II=耐心II#Action:4106:0	耐心II	
-03ce650300	GatherBuddy/Gui/Interface.RecordTab.cs	413	translate	P1	Intuition		漁師之識	
-f51e2cbd12	GatherBuddy/Gui/Interface.RecordTab.cs	414	translate	P1	Snagging		釣組	
-a92d8f538b	GatherBuddy/Gui/Interface.RecordTab.cs	415	translate	P1	Fish Eyes	Fish Eyes=魚眼#Action:4105:0	魚眼	
-cb51b7ff3b	GatherBuddy/Gui/Interface.RecordTab.cs	416	translate	P1	Chum		撒餌	
-4b8e399b77	GatherBuddy/Gui/Interface.RecordTab.cs	417	translate	P1	Prize Catch	Prize Catch=大魚獵手#Action:26806:0;Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0	大魚獵手	
-523e6d8993	GatherBuddy/Gui/Interface.RecordTab.cs	418	translate	P1	Identical Cast	Identical Cast=專一垂釣#Action:4596:0	專一垂釣	
-ab8124455e	GatherBuddy/Gui/Interface.RecordTab.cs	419	translate	P1	Surface Slap	Surface Slap=拍擊水面#Action:4595:0	拍擊水面	
-f4746c2c05	GatherBuddy/Gui/Interface.RecordTab.cs	420	translate	P1	Big Game Fishing	!Big=大型#Addon:3845:0;!Fishing=釣魚考察#Addon:2342:0;!Fishing=釣魚#ContentType:34:0	大魚的知識	
-7a502a2b6e	GatherBuddy/Gui/Interface.RecordTab.cs	421	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
-165a3bac56	GatherBuddy/Gui/Interface.RecordTab.cs	422	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
-29199b7355	GatherBuddy/Gui/Interface.RecordTab.cs	539	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
-c75bee350a	GatherBuddy/Gui/Interface.RecordTab.cs	543	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
-b9cf14602e	GatherBuddy/Gui/Interface.RecordTab.cs	544	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
-a56cd6ef27	GatherBuddy/Gui/Interface.RecordTab.cs	545	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
-d42581302f	GatherBuddy/Gui/Interface.RecordTab.cs	546	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
-4c1796175a	GatherBuddy/Gui/Interface.RecordTab.cs	550	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
-d98366abba	GatherBuddy/Gui/Interface.RecordTab.cs	551	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
-e11882315b	GatherBuddy/Gui/Interface.RecordTab.cs	552	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
-992c12806c	GatherBuddy/Gui/Interface.RecordTab.cs	556	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
-e110f0ae34	GatherBuddy/Gui/Interface.RecordTab.cs	564	external-schema	-	Fish\tFishId\tBite\tBait\tBaitId\tSpot\tSpotId\tTug\tHookset\tTimestamp\tEorzea Time\tTransition\tWeather\tAmount\tIlm\tGathering\tPerception\tPatience\tPatience2\tIntuition\tSnagging\tFish Eyes\tChum\tPrize Catch\tIdentical Cast\tSurface Slap\tCollectible\tBig Game Fishing\tAmbitious Lure\tModest Lure\n	Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary;Eorzea Time=艾奧傑亞時間#Addon:1129:0;Weather=天氣#Addon:8555:0;Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Perception=鑑別力#Addon:278:0;Fish Eyes=魚眼#Action:4105:0;Prize Catch=大魚獵手#Action:26806:0;Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0;Identical Cast=專一垂釣#Action:4596:0;Surface Slap=拍擊水面#Action:4595:0;Big=大型#Addon:3845:0;Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0;Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0		
-4a02e3d6ec	GatherBuddy/Gui/Interface.RecordTab.cs	569	external-schema	-	Unknown			
-a444bc1ec1	GatherBuddy/Gui/Interface.RecordTab.cs	569	external-schema	-	Unknown			
-1acd410df9	GatherBuddy/Gui/Interface.RecordTab.cs	587	preserve	-	{0}:{1:D2}			
-e1e7f72f0b	GatherBuddy/Gui/Interface.RecordTab.cs	594	preserve	-	x\t			
-4bd5c227ef	GatherBuddy/Gui/Interface.RecordTab.cs	594	preserve	-	\t			
-ab83ef793c	GatherBuddy/Gui/Interface.RecordTab.cs	595	preserve	-	x\t			
-aa6f0fdaed	GatherBuddy/Gui/Interface.RecordTab.cs	595	preserve	-	\t			
-138225f940	GatherBuddy/Gui/Interface.RecordTab.cs	596	preserve	-	x\t			
-33056db11e	GatherBuddy/Gui/Interface.RecordTab.cs	596	preserve	-	\t			
-7467223d71	GatherBuddy/Gui/Interface.RecordTab.cs	597	preserve	-	x\t			
-63288d08a6	GatherBuddy/Gui/Interface.RecordTab.cs	597	preserve	-	\t			
-2a8852b3d4	GatherBuddy/Gui/Interface.RecordTab.cs	598	preserve	-	x\t			
-99aa9b7e19	GatherBuddy/Gui/Interface.RecordTab.cs	598	preserve	-	\t			
-3f30180875	GatherBuddy/Gui/Interface.RecordTab.cs	599	preserve	-	x\t			
-15ac8edb7f	GatherBuddy/Gui/Interface.RecordTab.cs	599	preserve	-	\t			
-7b54a04ebc	GatherBuddy/Gui/Interface.RecordTab.cs	600	preserve	-	x\t			
-1b9b0be70f	GatherBuddy/Gui/Interface.RecordTab.cs	600	preserve	-	\t			
-617d5c7096	GatherBuddy/Gui/Interface.RecordTab.cs	601	preserve	-	x\t			
-41c82e1399	GatherBuddy/Gui/Interface.RecordTab.cs	601	preserve	-	\t			
-6e051bc89d	GatherBuddy/Gui/Interface.RecordTab.cs	602	preserve	-	x\t			
-2257686bb9	GatherBuddy/Gui/Interface.RecordTab.cs	602	preserve	-	\t			
-9ee3db8e39	GatherBuddy/Gui/Interface.RecordTab.cs	603	preserve	-	x\t			
-ecf3030fe6	GatherBuddy/Gui/Interface.RecordTab.cs	603	preserve	-	\t			
-626ae6a013	GatherBuddy/Gui/Interface.RecordTab.cs	604	preserve	-	x\t			
-a5c1a688aa	GatherBuddy/Gui/Interface.RecordTab.cs	604	preserve	-	\t			
-01ff52e164	GatherBuddy/Gui/Interface.RecordTab.cs	605	preserve	-	{0}\t			
-6c5c5ac4ba	GatherBuddy/Gui/Interface.RecordTab.cs	606	preserve	-	{0}\t			
-f9f19185da	GatherBuddy/Gui/Interface.RecordTab.cs	621	internal-id	-	Fish Records			
-f9a58c8ac8	GatherBuddy/Gui/Interface.RecordTab.cs	622	translate	P1	Fish Records	!Fish=觀賞魚#Addon:6801:0;Records=記錄#Addon:3805:0	釣魚記錄	
-e109672e14	GatherBuddy/Gui/Interface.RecordTab.cs	623	translate	P1	The records of my fishing prowess have been greatly exaggerated.\n		關於我釣魚本領的記錄被過度誇大了。\n	
-b17b9215b9	GatherBuddy/Gui/Interface.RecordTab.cs	624	translate	P1	Find, cleanup and share all data you have collected while fishing.		尋找、清理並分享你釣魚時收集的所有資料。	
-a0b94273bc	GatherBuddy/Gui/Interface.RecordTab.cs	630	preserve	-	00000000			
-ebe684d069	GatherBuddy/Gui/Interface.RecordTab.cs	632	preserve	-	{0}			
-b273d6a29b	GatherBuddy/Gui/Interface.RecordTab.cs	635	preserve	-	{0}			
-e0699188a5	GatherBuddy/Gui/Interface.RecordTab.cs	637	translate	P1	Cleanup		清理	
-8218ba8897	GatherBuddy/Gui/Interface.RecordTab.cs	643	translate	P1	Delete all entries that were marked as invalid for some reason,\n	!Delete All=全部刪除#Addon:11488:0;!Delete All=刪除全部貼紙#Addon:14086:0	刪除所有因故標記為無效的項目，\n	
-2af1be76a4	GatherBuddy/Gui/Interface.RecordTab.cs	644	translate	P1	as well as all entries that have a duplicate (with the same content id and timestamp).\n		以及所有重複的項目（內容 ID 與時間戳記相同）。\n	
-a1a26c5f6b	GatherBuddy/Gui/Interface.RecordTab.cs	645	translate	P1	Usually, there should be none such entries.\n		通常不應該有這類項目。\n	
-bf6b72e845	GatherBuddy/Gui/Interface.RecordTab.cs	646	translate	P1	Use at your own risk, no backup will be created automatically.		使用風險自負，不會自動建立備份。	
-49149d6b55	GatherBuddy/Gui/Interface.RecordTab.cs	651	translate	P1	Copy to Clipboard		複製到剪貼簿	
-6425f1d36b	GatherBuddy/Gui/Interface.RecordTab.cs	653	translate	P1	Export all fish records to your clipboard, to share them with other people. This may be a lot		將所有釣魚記錄匯出到剪貼簿以分享給其他人。資料量可能很大	
-35a6037236	GatherBuddy/Gui/Interface.RecordTab.cs	663	translate	P1	Import from Clipboard		從剪貼簿匯入	
-8134f97f39	GatherBuddy/Gui/Interface.RecordTab.cs	665	translate	P1	Import a set of fish records shared with you from your clipboard. Should automatically skip duplicates.		從剪貼簿匯入別人分享給你的一組釣魚記錄。應會自動略過重複項目。	
-cef9353109	GatherBuddy/Gui/Interface.RecordTab.cs	675	translate	P1	Export JSON		匯出 JSON	
-205a42ac79	GatherBuddy/Gui/Interface.RecordTab.cs	681	translate	P1	Given a path, export all records as a single JSON file.		指定路徑後，將所有記錄匯出為單一 JSON 檔案。	
-c5cd6db1be	GatherBuddy/Gui/Interface.RecordTab.cs	691	translate	P1	Export TSV		匯出 TSV	
-4c1b88290a	GatherBuddy/Gui/Interface.RecordTab.cs	697	translate	P1	Given a path, export all records as a single TSV file.		指定路徑後，將所有記錄匯出為單一 TSV 檔案。	
-884f1369e6	GatherBuddy/Gui/Interface.RecordTab.cs	707	translate	P1	Copy Caught Fish JSON	!Caught=釣魚數#Addon:13635:0;!Fish=觀賞魚#Addon:6801:0	複製已釣到的魚 JSON	
-be8a107d26	GatherBuddy/Gui/Interface.RecordTab.cs	711	translate	P0	List of 		清單：	
-2a15af212c	GatherBuddy/Gui/Interface.RecordTab.cs	711	translate	P0	{0}/{1} caught fish 		{0}/{1} 條已釣到的魚	
-5f0efac5ab	GatherBuddy/Gui/Interface.RecordTab.cs	745	log	-	Exported {0} fish records to {1}.			
-19a403fa86	GatherBuddy/Gui/Interface.RecordTab.cs	749	log	-	Could not export tsv file to {0}:\n{1}			
+c484ac6b7d	GatherBuddy/Gui/Interface.RecordTab.cs	169	translate	P1	Unknown		不明	
+bbc17b6e6c	GatherBuddy/Gui/Interface.RecordTab.cs	184	translate	P1	None		無	
+bf97105619	GatherBuddy/Gui/Interface.RecordTab.cs	194	translate	P1	Hold Control and right-click to delete...	!Hold=按住#Addon:7793:0;!Hold=保留#Addon:8136:0;!Control=加工精度#Addon:275:0	按住 Control 並右鍵點擊以刪除...	
+ea79cd62f9	GatherBuddy/Gui/Interface.RecordTab.cs	206	preserve	-	g			
+628511cc93	GatherBuddy/Gui/Interface.RecordTab.cs	340	preserve	-	{0}.{1:D3}			
+b0dc9680e7	GatherBuddy/Gui/Interface.RecordTab.cs	412	translate	P1	Large Catch	Large=大型#Addon:5654:0;Large=大#Addon:6371:0;Large=較大#Addon:7976:0;Large=大圖#Addon:13554:0;Large=大尺寸#Addon:13620:0;!Catch=連刺數#Addon:14361:0	大尺寸	
+ab2d3f9232	GatherBuddy/Gui/Interface.RecordTab.cs	413	translate	P1	Collectible		收藏品	
+925c142d60	GatherBuddy/Gui/Interface.RecordTab.cs	414	translate	P1	Patience		耐心	
+9a8bb05de7	GatherBuddy/Gui/Interface.RecordTab.cs	415	translate	P1	Patience II	Patience II=耐心II#Action:4106:0	耐心II	
+03ce650300	GatherBuddy/Gui/Interface.RecordTab.cs	416	translate	P1	Intuition		漁師之識	
+f51e2cbd12	GatherBuddy/Gui/Interface.RecordTab.cs	417	translate	P1	Snagging		釣組	
+a92d8f538b	GatherBuddy/Gui/Interface.RecordTab.cs	418	translate	P1	Fish Eyes	Fish Eyes=魚眼#Action:4105:0	魚眼	
+cb51b7ff3b	GatherBuddy/Gui/Interface.RecordTab.cs	419	translate	P1	Chum		撒餌	
+4b8e399b77	GatherBuddy/Gui/Interface.RecordTab.cs	420	translate	P1	Prize Catch	Prize Catch=大魚獵手#Action:26806:0;Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0	大魚獵手	
+523e6d8993	GatherBuddy/Gui/Interface.RecordTab.cs	421	translate	P1	Identical Cast	Identical Cast=專一垂釣#Action:4596:0	專一垂釣	
+ab8124455e	GatherBuddy/Gui/Interface.RecordTab.cs	422	translate	P1	Surface Slap	Surface Slap=拍擊水面#Action:4595:0	拍擊水面	
+f4746c2c05	GatherBuddy/Gui/Interface.RecordTab.cs	423	translate	P1	Big Game Fishing	!Big=大型#Addon:3845:0;!Fishing=釣魚考察#Addon:2342:0;!Fishing=釣魚#ContentType:34:0	大魚的知識	
+7a502a2b6e	GatherBuddy/Gui/Interface.RecordTab.cs	424	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
+165a3bac56	GatherBuddy/Gui/Interface.RecordTab.cs	425	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
+29199b7355	GatherBuddy/Gui/Interface.RecordTab.cs	542	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
+c75bee350a	GatherBuddy/Gui/Interface.RecordTab.cs	546	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
+b9cf14602e	GatherBuddy/Gui/Interface.RecordTab.cs	547	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
+a56cd6ef27	GatherBuddy/Gui/Interface.RecordTab.cs	548	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
+d42581302f	GatherBuddy/Gui/Interface.RecordTab.cs	549	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
+4c1796175a	GatherBuddy/Gui/Interface.RecordTab.cs	553	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
+d98366abba	GatherBuddy/Gui/Interface.RecordTab.cs	554	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
+e11882315b	GatherBuddy/Gui/Interface.RecordTab.cs	555	translate	P1	Ambitious Lure	Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0	雄心之餌	
+992c12806c	GatherBuddy/Gui/Interface.RecordTab.cs	559	translate	P1	Modest Lure	Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0	謙遜之餌	
+e110f0ae34	GatherBuddy/Gui/Interface.RecordTab.cs	567	external-schema	-	Fish\tFishId\tBite\tBait\tBaitId\tSpot\tSpotId\tTug\tHookset\tTimestamp\tEorzea Time\tTransition\tWeather\tAmount\tIlm\tGathering\tPerception\tPatience\tPatience2\tIntuition\tSnagging\tFish Eyes\tChum\tPrize Catch\tIdentical Cast\tSurface Slap\tCollectible\tBig Game Fishing\tAmbitious Lure\tModest Lure\n	Fish=觀賞魚#Addon:6801:0;bite=咬鉤#glossary;bait=釣餌#glossary;Eorzea Time=艾奧傑亞時間#Addon:1129:0;Weather=天氣#Addon:8555:0;Gathering=採集特性#Addon:276:0;Gathering=獲得力#Addon:277:0;Gathering=採集資訊#Addon:1922:0;Gathering=大地使者#Addon:13234:0;Gathering=開拓採集#Addon:15391:0;Perception=鑑別力#Addon:278:0;Fish Eyes=魚眼#Action:4105:0;Prize Catch=大魚獵手#Action:26806:0;Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0;Identical Cast=專一垂釣#Action:4596:0;Surface Slap=拍擊水面#Action:4595:0;Big=大型#Addon:3845:0;Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;Ambitious Lure=雄心之餌#Action:37594:0;Ambitious Lure=大型魚類機率提升#Status:3972:0;Modest Lure=謙遜之餌#Action:37595:0;Modest Lure=小型魚類機率提升#Status:3973:0		
+4a02e3d6ec	GatherBuddy/Gui/Interface.RecordTab.cs	572	external-schema	-	Unknown			
+a444bc1ec1	GatherBuddy/Gui/Interface.RecordTab.cs	572	external-schema	-	Unknown			
+1acd410df9	GatherBuddy/Gui/Interface.RecordTab.cs	590	preserve	-	{0}:{1:D2}			
+e1e7f72f0b	GatherBuddy/Gui/Interface.RecordTab.cs	597	preserve	-	x\t			
+4bd5c227ef	GatherBuddy/Gui/Interface.RecordTab.cs	597	preserve	-	\t			
+ab83ef793c	GatherBuddy/Gui/Interface.RecordTab.cs	598	preserve	-	x\t			
+aa6f0fdaed	GatherBuddy/Gui/Interface.RecordTab.cs	598	preserve	-	\t			
+138225f940	GatherBuddy/Gui/Interface.RecordTab.cs	599	preserve	-	x\t			
+33056db11e	GatherBuddy/Gui/Interface.RecordTab.cs	599	preserve	-	\t			
+7467223d71	GatherBuddy/Gui/Interface.RecordTab.cs	600	preserve	-	x\t			
+63288d08a6	GatherBuddy/Gui/Interface.RecordTab.cs	600	preserve	-	\t			
+2a8852b3d4	GatherBuddy/Gui/Interface.RecordTab.cs	601	preserve	-	x\t			
+99aa9b7e19	GatherBuddy/Gui/Interface.RecordTab.cs	601	preserve	-	\t			
+3f30180875	GatherBuddy/Gui/Interface.RecordTab.cs	602	preserve	-	x\t			
+15ac8edb7f	GatherBuddy/Gui/Interface.RecordTab.cs	602	preserve	-	\t			
+7b54a04ebc	GatherBuddy/Gui/Interface.RecordTab.cs	603	preserve	-	x\t			
+1b9b0be70f	GatherBuddy/Gui/Interface.RecordTab.cs	603	preserve	-	\t			
+617d5c7096	GatherBuddy/Gui/Interface.RecordTab.cs	604	preserve	-	x\t			
+41c82e1399	GatherBuddy/Gui/Interface.RecordTab.cs	604	preserve	-	\t			
+6e051bc89d	GatherBuddy/Gui/Interface.RecordTab.cs	605	preserve	-	x\t			
+2257686bb9	GatherBuddy/Gui/Interface.RecordTab.cs	605	preserve	-	\t			
+9ee3db8e39	GatherBuddy/Gui/Interface.RecordTab.cs	606	preserve	-	x\t			
+ecf3030fe6	GatherBuddy/Gui/Interface.RecordTab.cs	606	preserve	-	\t			
+626ae6a013	GatherBuddy/Gui/Interface.RecordTab.cs	607	preserve	-	x\t			
+a5c1a688aa	GatherBuddy/Gui/Interface.RecordTab.cs	607	preserve	-	\t			
+01ff52e164	GatherBuddy/Gui/Interface.RecordTab.cs	608	preserve	-	{0}\t			
+6c5c5ac4ba	GatherBuddy/Gui/Interface.RecordTab.cs	609	preserve	-	{0}\t			
+f9f19185da	GatherBuddy/Gui/Interface.RecordTab.cs	624	internal-id	-	Fish Records			
+f9a58c8ac8	GatherBuddy/Gui/Interface.RecordTab.cs	625	translate	P1	Fish Records	!Fish=觀賞魚#Addon:6801:0;Records=記錄#Addon:3805:0	釣魚記錄	
+e109672e14	GatherBuddy/Gui/Interface.RecordTab.cs	626	translate	P1	The records of my fishing prowess have been greatly exaggerated.\n		關於我釣魚本領的記錄被過度誇大了。\n	
+b17b9215b9	GatherBuddy/Gui/Interface.RecordTab.cs	627	translate	P1	Find, cleanup and share all data you have collected while fishing.		尋找、清理並分享你釣魚時收集的所有資料。	
+a0b94273bc	GatherBuddy/Gui/Interface.RecordTab.cs	633	preserve	-	00000000			
+ebe684d069	GatherBuddy/Gui/Interface.RecordTab.cs	635	preserve	-	{0}			
+b273d6a29b	GatherBuddy/Gui/Interface.RecordTab.cs	638	preserve	-	{0}			
+e0699188a5	GatherBuddy/Gui/Interface.RecordTab.cs	640	translate	P1	Cleanup		清理	
+8218ba8897	GatherBuddy/Gui/Interface.RecordTab.cs	646	translate	P1	Delete all entries that were marked as invalid for some reason,\n	!Delete All=全部刪除#Addon:11488:0;!Delete All=刪除全部貼紙#Addon:14086:0	刪除所有因故標記為無效的項目，\n	
+2af1be76a4	GatherBuddy/Gui/Interface.RecordTab.cs	647	translate	P1	as well as all entries that have a duplicate (with the same content id and timestamp).\n		以及所有重複的項目（內容 ID 與時間戳記相同）。\n	
+a1a26c5f6b	GatherBuddy/Gui/Interface.RecordTab.cs	648	translate	P1	Usually, there should be none such entries.\n		通常不應該有這類項目。\n	
+bf6b72e845	GatherBuddy/Gui/Interface.RecordTab.cs	649	translate	P1	Use at your own risk, no backup will be created automatically.		使用風險自負，不會自動建立備份。	
+49149d6b55	GatherBuddy/Gui/Interface.RecordTab.cs	654	translate	P1	Copy to Clipboard		複製到剪貼簿	
+6425f1d36b	GatherBuddy/Gui/Interface.RecordTab.cs	656	translate	P1	Export all fish records to your clipboard, to share them with other people. This may be a lot		將所有釣魚記錄匯出到剪貼簿以分享給其他人。資料量可能很大	
+35a6037236	GatherBuddy/Gui/Interface.RecordTab.cs	666	translate	P1	Import from Clipboard		從剪貼簿匯入	
+8134f97f39	GatherBuddy/Gui/Interface.RecordTab.cs	668	translate	P1	Import a set of fish records shared with you from your clipboard. Should automatically skip duplicates.		從剪貼簿匯入別人分享給你的一組釣魚記錄。應會自動略過重複項目。	
+cef9353109	GatherBuddy/Gui/Interface.RecordTab.cs	678	translate	P1	Export JSON		匯出 JSON	
+205a42ac79	GatherBuddy/Gui/Interface.RecordTab.cs	684	translate	P1	Given a path, export all records as a single JSON file.		指定路徑後，將所有記錄匯出為單一 JSON 檔案。	
+c5cd6db1be	GatherBuddy/Gui/Interface.RecordTab.cs	694	translate	P1	Export TSV		匯出 TSV	
+4c1b88290a	GatherBuddy/Gui/Interface.RecordTab.cs	700	translate	P1	Given a path, export all records as a single TSV file.		指定路徑後，將所有記錄匯出為單一 TSV 檔案。	
+884f1369e6	GatherBuddy/Gui/Interface.RecordTab.cs	710	translate	P1	Copy Caught Fish JSON	!Caught=釣魚數#Addon:13635:0;!Fish=觀賞魚#Addon:6801:0	複製已釣到的魚 JSON	
+be8a107d26	GatherBuddy/Gui/Interface.RecordTab.cs	714	translate	P0	List of 		清單：	
+2a15af212c	GatherBuddy/Gui/Interface.RecordTab.cs	714	translate	P0	{0}/{1} caught fish 		{0}/{1} 條已釣到的魚	
+5f0efac5ab	GatherBuddy/Gui/Interface.RecordTab.cs	748	log	-	Exported {0} fish records to {1}.			
+19a403fa86	GatherBuddy/Gui/Interface.RecordTab.cs	752	log	-	Could not export tsv file to {0}:\n{1}			
 0f1c682a69	GatherBuddy/Gui/Interface.StatsPage.cs	39	preserve	-	{0} ({1})			
 5d4d7f7057	GatherBuddy/Gui/Interface.StatsPage.cs	42	preserve	-	{0}			
 9a6da39dde	GatherBuddy/Gui/Interface.StatsPage.cs	52	preserve	-	FishingSpotSelector			
@@ -2680,52 +2690,52 @@ b5afab8a67	GatherBuddy/Gui/UiHelpers.cs	237	translate	P1	You can reorder most co
 6b5661f3b5	GatherBuddy/Gui/UiHelpers.cs	240	translate	P1	You can right-click item names and a few other columns (like bait and fishing spot) to open further context menus with object-specific options.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;bait=釣餌#glossary	你可以在道具名稱與其他少數欄位（例如釣餌與釣場）上按右鍵，開啟含有該物件專屬選項的右鍵選單。	
 58d97fc3b9	GatherBuddy/Gui/UiHelpers.cs	241	translate	P1	You can also re-order the tabs themselves, though that is not stored across sessions.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你也可以重新排列分頁本身，但這不會跨使用階段保留。	
 12feef7f11	GatherBuddy/Gui/UiHelpers.cs	244	translate	P1	Understood		了解	
-1ecde84dc0	GatherBuddy/Plugin/Communicator.cs	33	preserve	-	{0} ({1}, {2})			
-e2b8aa1af6	GatherBuddy/Plugin/Communicator.cs	33	preserve	-	00.0			
-2835abb935	GatherBuddy/Plugin/Communicator.cs	33	preserve	-	00.0			
-18c5359de0	GatherBuddy/Plugin/Communicator.cs	39	preserve	-	{0}			
-4ae1ce3ad3	GatherBuddy/Plugin/Communicator.cs	54	translate	P0	will be up in 		將在此時間後出現：	
-7816d726c3	GatherBuddy/Plugin/Communicator.cs	58	translate	P0	will be up for the next 		將持續出現：	
-a0c018a6c1	GatherBuddy/Plugin/Communicator.cs	113	translate	P0	<Unnamed>		<未命名>	
-0630c87970	GatherBuddy/Plugin/Communicator.cs	114	log	-	Could not save {0}{1} to Clipboard:\n{2}			
-0f29382252	GatherBuddy/Plugin/Communicator.cs	115	translate	P0	Could not save {0}		無法將 {0}	
-64afac9278	GatherBuddy/Plugin/Communicator.cs	115	translate	P0	 to Clipboard.		 儲存到剪貼簿。	
-780572e83f	GatherBuddy/Plugin/Communicator.cs	119	translate	P0	<Unnamed>		<未命名>	
-b8201ff494	GatherBuddy/Plugin/Communicator.cs	119	translate	P0	 saved to Clipboard.		 已儲存到剪貼簿。	
-ae632ab9dc	GatherBuddy/Plugin/Communicator.cs	132	translate	P0	Next up in 		下次出現於	
-3befade69e	GatherBuddy/Plugin/Communicator.cs	133	preserve	-	.			
-01bad3a907	GatherBuddy/Plugin/Communicator.cs	135	translate	P0	Currently up for the next 		目前將持續出現	
-b40382936a	GatherBuddy/Plugin/Communicator.cs	136	preserve	-	.			
-5f2b934891	GatherBuddy/Plugin/Communicator.cs	180	translate	P0	"Could not find item corresponding to """		"找不到對應的道具："""	
-d1750c7744	GatherBuddy/Plugin/Communicator.cs	180	preserve	-	"""."			
-6076e26a20	GatherBuddy/Plugin/Communicator.cs	181	log	-	"Could not find item corresponding to ""{0}""."			
-c107f9d9f2	GatherBuddy/Plugin/Communicator.cs	202	translate	P0	No associated location or attuned aetheryte found for 		找不到相關地點或已共鳴的乙太之光：	
-bce50f05e7	GatherBuddy/Plugin/Communicator.cs	206	translate	P0	Unknown		不明	
-64e95a0841	GatherBuddy/Plugin/Communicator.cs	209	translate	P0	 with condition 	Condition=狀態#Addon:215:0;Condition=耐久度#Addon:498:0;Condition=條件#Addon:3625:0	，條件為	
-de6b086a14	GatherBuddy/Plugin/Communicator.cs	211	preserve	-	.			
-34f3d04283	GatherBuddy/Plugin/Communicator.cs	218	translate	P0	Please supply a (partial) {0} name, 		請提供（部分）{0}名稱、	
-b82782a230	GatherBuddy/Plugin/Communicator.cs	219	preserve	-	alarm			
-cfdce4e586	GatherBuddy/Plugin/Communicator.cs	220	translate	P0	 or 		 或	
-8cd8411fbb	GatherBuddy/Plugin/Communicator.cs	221	preserve	-	next			
-f884598946	GatherBuddy/Plugin/Communicator.cs	222	translate	P0	 for 		 作為下列指令的參數：	
-35c39e18cc	GatherBuddy/Plugin/Communicator.cs	224	preserve	-	.			
-47f1e3d352	GatherBuddy/Plugin/Communicator.cs	229	translate	P0	Bait 	bait=釣餌#glossary	釣餌	
-4bf40f845c	GatherBuddy/Plugin/Communicator.cs	231	translate	P0	 could not be equipped because you do not carry it.		 無法裝備，因為你沒有攜帶。	
-4cc4508c82	GatherBuddy/Plugin/Communicator.cs	235	translate	P0	The gather group 		採集群組	
-02f171bdd8	GatherBuddy/Plugin/Communicator.cs	235	translate	P0	 does not exist.		 不存在。	
-94703604ea	GatherBuddy/Plugin/Communicator.cs	240	translate	P0	The gather group 		採集群組	
-792fc52e75	GatherBuddy/Plugin/Communicator.cs	242	translate	P0	 has no item corresponding to the eorzea time 	Eorzea Time=艾奧傑亞時間#Addon:1129:0	 沒有對應此艾奧傑亞時間的道具：	
-090ce7d0f0	GatherBuddy/Plugin/Communicator.cs	243	preserve	-	{0:D2}:{1:D2}			
-403ff28c3c	GatherBuddy/Plugin/Communicator.cs	245	preserve	-	.			
-40afc0328a	GatherBuddy/Plugin/Communicator.cs	254	parser	-	{item}			
-dfa9d854d8	GatherBuddy/Plugin/Communicator.cs	255	parser	-	{input}			
-808d544700	GatherBuddy/Plugin/Communicator.cs	268	parser	-	{alarm}			
-84593a486a	GatherBuddy/Plugin/Communicator.cs	268	preserve	-	[{0}]			
-d0b8e61016	GatherBuddy/Plugin/Communicator.cs	268	translate	P0	[Alarm]	Alarm=鬧鐘#Addon:11455:0	[鬧鐘]	
-f24d71265a	GatherBuddy/Plugin/Communicator.cs	269	parser	-	{item}			
-d4324a8078	GatherBuddy/Plugin/Communicator.cs	270	parser	-	{offset}			
-8bb8fe2f0a	GatherBuddy/Plugin/Communicator.cs	271	parser	-	{delaystring}			
-7a413b6ae7	GatherBuddy/Plugin/Communicator.cs	272	parser	-	{location}			
+1ecde84dc0	GatherBuddy/Plugin/Communicator.cs	34	preserve	-	{0} ({1}, {2})			
+e2b8aa1af6	GatherBuddy/Plugin/Communicator.cs	34	preserve	-	00.0			
+2835abb935	GatherBuddy/Plugin/Communicator.cs	34	preserve	-	00.0			
+18c5359de0	GatherBuddy/Plugin/Communicator.cs	40	preserve	-	{0}			
+4ae1ce3ad3	GatherBuddy/Plugin/Communicator.cs	55	translate	P0	will be up in 		將在此時間後出現：	
+7816d726c3	GatherBuddy/Plugin/Communicator.cs	59	translate	P0	will be up for the next 		將持續出現：	
+a0c018a6c1	GatherBuddy/Plugin/Communicator.cs	114	translate	P0	<Unnamed>		<未命名>	
+0630c87970	GatherBuddy/Plugin/Communicator.cs	115	log	-	Could not save {0}{1} to Clipboard:\n{2}			
+0f29382252	GatherBuddy/Plugin/Communicator.cs	116	translate	P0	Could not save {0}		無法將 {0}	
+64afac9278	GatherBuddy/Plugin/Communicator.cs	116	translate	P0	 to Clipboard.		 儲存到剪貼簿。	
+780572e83f	GatherBuddy/Plugin/Communicator.cs	120	translate	P0	<Unnamed>		<未命名>	
+b8201ff494	GatherBuddy/Plugin/Communicator.cs	120	translate	P0	 saved to Clipboard.		 已儲存到剪貼簿。	
+ae632ab9dc	GatherBuddy/Plugin/Communicator.cs	133	translate	P0	Next up in 		下次出現於	
+3befade69e	GatherBuddy/Plugin/Communicator.cs	134	preserve	-	.			
+01bad3a907	GatherBuddy/Plugin/Communicator.cs	136	translate	P0	Currently up for the next 		目前將持續出現	
+b40382936a	GatherBuddy/Plugin/Communicator.cs	137	preserve	-	.			
+5f2b934891	GatherBuddy/Plugin/Communicator.cs	181	translate	P0	"Could not find item corresponding to """		"找不到對應的道具："""	
+d1750c7744	GatherBuddy/Plugin/Communicator.cs	181	preserve	-	"""."			
+6076e26a20	GatherBuddy/Plugin/Communicator.cs	182	log	-	"Could not find item corresponding to ""{0}""."			
+c107f9d9f2	GatherBuddy/Plugin/Communicator.cs	203	translate	P0	No associated location or attuned aetheryte found for 		找不到相關地點或已共鳴的乙太之光：	
+bce50f05e7	GatherBuddy/Plugin/Communicator.cs	207	translate	P0	Unknown		不明	
+64e95a0841	GatherBuddy/Plugin/Communicator.cs	210	translate	P0	 with condition 	Condition=狀態#Addon:215:0;Condition=耐久度#Addon:498:0;Condition=條件#Addon:3625:0	，條件為	
+de6b086a14	GatherBuddy/Plugin/Communicator.cs	212	preserve	-	.			
+34f3d04283	GatherBuddy/Plugin/Communicator.cs	219	translate	P0	Please supply a (partial) {0} name, 		請提供（部分）{0}名稱、	
+b82782a230	GatherBuddy/Plugin/Communicator.cs	220	preserve	-	alarm			
+cfdce4e586	GatherBuddy/Plugin/Communicator.cs	221	translate	P0	 or 		 或	
+8cd8411fbb	GatherBuddy/Plugin/Communicator.cs	222	preserve	-	next			
+f884598946	GatherBuddy/Plugin/Communicator.cs	223	translate	P0	 for 		 作為下列指令的參數：	
+35c39e18cc	GatherBuddy/Plugin/Communicator.cs	225	preserve	-	.			
+47f1e3d352	GatherBuddy/Plugin/Communicator.cs	230	translate	P0	Bait 	bait=釣餌#glossary	釣餌	
+4bf40f845c	GatherBuddy/Plugin/Communicator.cs	232	translate	P0	 could not be equipped because you do not carry it.		 無法裝備，因為你沒有攜帶。	
+4cc4508c82	GatherBuddy/Plugin/Communicator.cs	236	translate	P0	The gather group 		採集群組	
+02f171bdd8	GatherBuddy/Plugin/Communicator.cs	236	translate	P0	 does not exist.		 不存在。	
+94703604ea	GatherBuddy/Plugin/Communicator.cs	241	translate	P0	The gather group 		採集群組	
+792fc52e75	GatherBuddy/Plugin/Communicator.cs	243	translate	P0	 has no item corresponding to the eorzea time 	Eorzea Time=艾奧傑亞時間#Addon:1129:0	 沒有對應此艾奧傑亞時間的道具：	
+090ce7d0f0	GatherBuddy/Plugin/Communicator.cs	244	preserve	-	{0:D2}:{1:D2}			
+403ff28c3c	GatherBuddy/Plugin/Communicator.cs	246	preserve	-	.			
+40afc0328a	GatherBuddy/Plugin/Communicator.cs	255	parser	-	{item}			
+dfa9d854d8	GatherBuddy/Plugin/Communicator.cs	256	parser	-	{input}			
+808d544700	GatherBuddy/Plugin/Communicator.cs	269	parser	-	{alarm}			
+84593a486a	GatherBuddy/Plugin/Communicator.cs	269	preserve	-	[{0}]			
+d0b8e61016	GatherBuddy/Plugin/Communicator.cs	269	translate	P0	[Alarm]	Alarm=鬧鐘#Addon:11455:0	[鬧鐘]	
+f24d71265a	GatherBuddy/Plugin/Communicator.cs	270	parser	-	{item}			
+d4324a8078	GatherBuddy/Plugin/Communicator.cs	271	parser	-	{offset}			
+8bb8fe2f0a	GatherBuddy/Plugin/Communicator.cs	272	parser	-	{delaystring}			
+7a413b6ae7	GatherBuddy/Plugin/Communicator.cs	273	parser	-	{location}			
 93f58fab4b	GatherBuddy/Plugin/ContextMenu.cs	33	translate	P1	Gather Manually		手動採集	
 74bc98f1e3	GatherBuddy/Plugin/ContextMenu.cs	44	translate	P1	Add to Auto-Gather List		新增到自動採集清單	
 7aec9ef725	GatherBuddy/Plugin/ContextMenu.cs	97	parser	-	ContentsInfoDetail			

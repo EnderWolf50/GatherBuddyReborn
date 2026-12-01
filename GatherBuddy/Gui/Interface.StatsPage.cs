@@ -723,7 +723,7 @@ public partial class Interface
         foreach (var bait in baitIds)
         {
             var baitName = GatherBuddy.GameData.Bait.TryGetValue(bait, out var b) ? b.Name :
-                GatherBuddy.GameData.Fishes.TryGetValue(bait, out var f)          ? new Bait(f.ItemData).Name : Bait.Unknown.Name;
+                GatherBuddy.GameData.Fishes.TryGetValue(bait, out var f)          ? new Bait(f.ItemData).Name : Loc.T(Bait.Unknown.Name);
             var label = $"{baitName}";
             drawList.AddRectFilled(new Vector2(legendX, legendY), new Vector2(legendX + textHeight, legendY + textHeight),
                 ImGui.ColorConvertFloat4ToU32(baitColors[bait]));

@@ -156,6 +156,9 @@ public partial class Interface
             public override string ToName(FishRecord item)
                 => item.Bait.Name;
 
+            public override void DrawColumn(FishRecord item, int _)
+                => ImGui.TextUnformatted(GameDataText.BaitName(item.Bait));
+
             public override float Width
                 => 150 * ImGuiHelpers.GlobalScale;
         }
