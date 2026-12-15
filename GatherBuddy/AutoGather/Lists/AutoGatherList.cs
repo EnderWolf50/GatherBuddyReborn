@@ -188,7 +188,9 @@ public class AutoGatherList
             try
             {
                 var bytes = Functions.DecompressedBase64(data);
-                if (bytes.Length == 0 || (bytes[0] != CurrentVersion && bytes[0] != 4))
+                // Newer GatherBuddy Reborn shares lists as version 6: the same fields plus ones this version ignores, and preferred
+                // locations of a companion source flagged with 0x40000000, which match no node of the item and fall back to automatic.
+                if (bytes.Length == 0 || (bytes[0] != CurrentVersion && bytes[0] != 4 && bytes[0] != 6))
                     return false;
 
                 var json = Encoding.UTF8.GetString(bytes.AsSpan()[1..]);

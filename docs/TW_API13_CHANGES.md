@@ -9,6 +9,7 @@
 
 ## Changes
 
+- `GatherBuddy/AutoGather/Lists/AutoGatherList.cs`: `Config.FromBase64` accepts auto-gather list share strings of version 6, which newer GatherBuddy Reborn writes (`Config.CurrentVersion` 6 on upstream `main`). Version 6 keeps every version 5 field under the same name and adds `RemoveCompletedItems` and `CreatedByCraftingIpc`, which Newtonsoft skips here. Its preferred locations may carry the companion-source flag `0x40000000` (`GatherableSources.ToLocationKey`); such an id matches no node of the item, so `FromConfig` drops that preference and the item gathers from any node, as for a stale id. Before, the clipboard import rejected the string without a message. Lists this branch exports stay version 5.
 - Fish Records TSV exports the English `None` and `Unknown` fallbacks for missing fish and spots. The bait and aetheryte columns sort by the displayed text and accept both English and Traditional Chinese fallbacks in `tw`. Diadem statuses display the Taiwan weather names in `tw` and keep the original enum names for IPC.
 
 Ten commits on top of the base (`git log f77e7a44..HEAD`), all pushed to `origin/api13`. Commits are listed oldest first where a path has several.
